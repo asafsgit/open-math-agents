@@ -1,14 +1,14 @@
 # Asaf & Codex — Left to Solve tracker
 
-Updated: 29 November 2026. Refresh this page for the latest saved checkpoint; this is not a live execution monitor.
+Updated: **30 November 2026, 00:16 Israel** (29 November 22:16 UTC). Refresh this page for the latest saved checkpoint; this is not a live execution monitor.
 
 **Verified credited solves: 0 / 6. Complete proofs checked locally: 2.**
 
 | Problem | Our work | Official submission/review | Next step |
 | --- | --- | --- | --- |
 | [MO-427112 — Laguerre integral](https://lefttosolve.com/p/mo-427112) | Complete Lean proof, locally checked; covers real k ≥ n and positive n | [Statement PR #119041](https://github.com/lefttosolve2/open-math-agents/pull/119041), by SudharsanAnimations, open and unmerged when checked. This is not our PR. | Await statement review; adapt our ready proof to the actual merged definitions, recheck, then submit a separate proof PR. |
-| [MO-353659 — Constant-term inequality](https://lefttosolve.com/p/mo-353659) | Complete Lean disproof checked locally; equality at n=2 refutes strict positivity | Other contributors' [statement #116825](https://github.com/lefttosolve2/open-math-agents/pull/116825) and [disproof #117869](https://github.com/lefttosolve2/open-math-agents/pull/117869) remain open/unmerged. | Preserve our evidence; avoid duplicate submission; prioritize untouched work. |
-| [MO-362289 — Weighted beta averages](https://lefttosolve.com/p/mo-362289) | Active research: counterexample argument plus 10 compiled supporting Lean lemmas. Full proof unfinished. | No matching PR/issue found in the latest research check. No submission from us. | Complete the distribution and integral differentiation steps, then run the full official checker and axiom audit. |
+| [MO-353659 — Constant-term inequality](https://lefttosolve.com/p/mo-353659) | Complete Lean disproof checked locally; equality at n=2 refutes strict positivity | Other contributors' [statement #116825](https://github.com/lefttosolve2/open-math-agents/pull/116825) and [disproof #117869](https://github.com/lefttosolve2/open-math-agents/pull/117869) remain open/unmerged. The disproof received a workflow rejection because the statement is not yet merged; no mathematical rejection is inferred. | Preserve our evidence; avoid duplicate submission; prioritize untouched work. |
+| [MO-362289 — Weighted beta averages](https://lefttosolve.com/p/mo-362289) | Active research: Lean now proves symmetry, positivity, both integral derivatives, and logarithmic curvature ≥ 9 for the candidate integral. 27 supporting theorems compile; full distribution-level disproof unfinished. | No matching PR/issue found in the latest research check. No submission from us. | Prove this integral represents the actual weighted-average density; transfer the bound and run the full official checker and axiom audit. |
 
 ## What “checked” means
 Local Lean validation is not acceptance or credit. We count a solve only after official acceptance/merge and verified site attribution to asafsgit. The three PRs above belong to other contributors.
@@ -23,3 +23,12 @@ No upstream PR from our prepared work has opened. The connector has returned a p
 - [Candidate screening and exclusions](screening-2026-11-29/STATUS.md)
 
 The recurring research task should update this tracker after each run and send Asaf a short plain-English progress note. Detailed technical logs stay in the linked research folders.
+
+## Latest run — 30 November, 00:16 Israel
+
+| Changed this run | Next action | Current limit |
+| --- | --- | --- |
+| The integral calculus portion now passes Lean: both derivatives, positivity, symmetry and center log-curvature ≥ 9. | Connect the candidate integral to the original probability distribution and complete the disproof. | No complete third proof, new submission, acceptance or credit yet. |
+| Rechecked the three other contributors' PRs and their review timelines. | Wait for the Laguerre statement review before preparing our proof-only submission. | All three PRs remain open/unmerged; #117869 was rejected by the statement-first workflow gate. |
+
+New evidence: [checked analysis](mo-362289/IntegralAnalysis.lean), [compiler and axiom audit](mo-362289/integral-check.log), [reproduction script](mo-362289/check-support.sh).

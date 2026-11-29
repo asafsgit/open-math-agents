@@ -1,3 +1,51 @@
+# Current status — 30 November 2026, 00:16 Israel / 29 November 22:16 UTC
+
+Partial Lean formalization, not a complete disproof or credited solve.
+
+This run proved three reflection lemmas in BetaSupport.lean and fourteen analysis
+lemmas in IntegralAnalysis.lean, giving 27 compiled supporting theorems overall.
+The crucial new result is center_log_curvature_ge_nine:
+`9 <= deriv (deriv (fun s => Real.log (H s))) 0`, with the actual beta measure
+in the integral H. The proof establishes integrability from compact support,
+uses uniform bounds to differentiate under the integral twice, proves symmetry
+and H'(0)=0, proves H(s)>0 near zero, and applies the logarithmic quotient rule.
+The integrability/support/derivative conclusions are proved, not assumed in
+this concrete final integral theorem.
+
+Validation: `bash research/mo-362289/check-support.sh`, exit 0, against pinned
+formal-conjectures 9097e2f90e66d2f6244209cb1c07f7120d17ec53, Lean 4.33.1.
+All printed axiom reports are within propext, Classical.choice, Quot.sound.
+Evidence: integral-check.log. The script builds local research imports in a
+fresh temporary directory and removes the build outputs. Existing non-fatal
+kernel tactic warnings remain. This is NOT a full official checker verdict.
+
+Remaining main work: establish the actual weighted-sum probability distribution
+and its local density formula, then normalize and shift this H result to q at
+1/2. Give a faithful source statement, consolidate the research modules into
+an acceptable submission, and pass unmodified tools/check.sh. The statement
+must be reviewed and merged before a separate proof-only PR. Do not replace
+these missing results with extra hypotheses in the original conjecture.
+
+Useful next route: work with the ENNReal beta PDF and the map of the product
+measure under (x,y) -> (2/3)*x+(1/3)*y. A scalar change of variables via
+Real.map_volume_mul_left plus lintegral_map establishes the scaled first PDF;
+translation invariance and Tonelli give its mixture against the second beta
+measure. The existing scaled_beta_kernel then identifies this density locally.
+If using toReal of an ENNReal density, prove finiteness near the center and
+almost-everywhere validity globally. Preserve normalization and independence.
+
+Fresh all-state PR and issue searches again found no MO-362289 submission.
+Other contributors' PRs #119041, #116825, #117869 remain open and unmerged.
+The first two returned no timeline comments. #117869 has a bot rejection from
+29 November 20:42 UTC because the statement is not merged; this does not assess
+its mathematics: https://github.com/lefttosolve2/open-math-agents/pull/117869#issuecomment-7262296921
+No upstream action or credit for asafsgit this run. Avoid duplicating statements.
+
+The historical notes below record earlier states and are superseded by this
+current section. Asaf now requests a short update after every hourly run.
+
+---
+
 # MO-362289 checkpoint — 29 November 2026, 20:03 UTC
 
 Owner Asaf Steier / asafsgit. Candidate mathematical disproof, NOT a checked

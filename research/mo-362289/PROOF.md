@@ -85,3 +85,12 @@ These calculations are NOT a Lean certificate or an accepted solve.
 
 The probability-to-integral bridge and derivative interchange must not be
 assumed as hypotheses of the source conjecture merely to simplify the proof.
+
+## Formalization progress — 30 November 2026, 00:16 Israel
+
+Steps 3 and 4 above are now proved for the beta-measure kernel integral H in
+IntegralAnalysis.lean, including both derivative interchanges, positivity,
+symmetry and `(log H)''(0) >= 9`. The normalized single-beta/kernel algebra
+is in BetaSupport.lean. Steps 1, 2 and 5, and transferring the result to the
+actual weighted-sum density, remain pending. This is still not a complete
+Lean disproof. See STATUS.md and integral-check.log for reproducible evidence.

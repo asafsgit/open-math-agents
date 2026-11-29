@@ -1,41 +1,49 @@
-# Left to Solve research — 29 November 2026, 21:35 UTC
+# Left to Solve research — 30 November 2026, 00:16 Israel (29 November 22:16 UTC)
 
 Owner: Asaf Steier / asafsgit. Goal: one verified credited solve, then five more.
-No credited solve has been verified. Do not count local checks or statements.
+Verified credited solves: 0. Complete proofs checked locally: 2. Our upstream PRs: 0.
+User-facing tracker: [DASHBOARD.md](DASHBOARD.md).
 
 ## Current priorities
 
-1. MO-362289: finish the beta-average counterexample. Kernel.lean and
-   BetaSupport.lean now contain ten compiled supporting lemmas, all with only
-   propext, Classical.choice, Quot.sound. The exact normalized beta-density
-   connection and a positive uniform denominator margin are proved. The full
-   convolution/distribution bridge, derivative interchange and final log
-   curvature argument remain unfinished. See research/mo-362289/STATUS.md.
-   No matching PR or issue found in fresh searches this run.
-2. MO-427112: the complete real-k Laguerre proof remains locally checked at
-   72b659ba25324e0e67ad4384c821585caf4a0316. Immutable original status is
-   f254a1a07c1903b3dc42cc9c49be1abc6d4d7534. Another contributor now has
-   statement-only PR https://github.com/lefttosolve2/open-math-agents/pull/119041,
-   open/unmerged when fetched. It uses natural k and an explicit polynomial sum.
-   Do not duplicate the statement. Monitor review/merge, then prove the required
-   recurrence/sum bridge and specialize our theorem to the actual merged target.
-   Re-run the unmodified checker before a separate proof-only PR.
-3. MO-353659: our complete locally checked disproof is preserved at
-   081a515c8c7fc024eff6a9c86666f6045d4db908. Other contributors have statement
-   PR #116825 and disproof PR #117869, previously verified open/unmerged. Do not
-   duplicate their statement. No credit or copying claim is made.
+1. **MO-362289: finish the distribution bridge.** The three research modules now
+   contain 27 compiled supporting theorems. This run added measure reflection,
+   integrability, both differentiations under the beta integral, strict positivity,
+   and the logarithmic second derivative. Lean proves `(log H)''(0) >= 9` for
+   `H(s) = integral g(s+1/6-y/3) d betaMeasure(1/2,1/2)(y)`.
+   All printed axiom reports contain only propext, Classical.choice, Quot.sound.
+   This is NOT yet a source-faithful complete disproof: prove that the actual law
+   of (2/3)X+(1/3)Y for independent beta variables has the locally scaled H density,
+   then transfer the curvature result with correct normalization and center shift.
+   Do not assume this bridge in the source statement. No matching PR or issue
+   found in the all-state searches this run. See mo-362289/STATUS.md and
+   mo-362289/integral-check.log. Reproduce with bash research/mo-362289/check-support.sh.
+2. **MO-427112:** our complete real-k Laguerre proof remains locally checked at
+   72b659ba25324e0e67ad4384c821585caf4a0316; original checkpoint f254a1a07c1903b3dc42cc9c49be1abc6d4d7534.
+   Other contributor SudharsanAnimations has statement-only PR
+   https://github.com/lefttosolve2/open-math-agents/pull/119041, still open/unmerged,
+   head c3920004b4a587e674a50a6342d4191f22d99e2a, no review/comments returned.
+   Do not duplicate. Await review/merge; prove the recurrence/sum bridge and
+   specialize to natural k in the actual merged target, then re-run the unmodified
+   checker before a separate proof-only PR. n>0 is essential (n=0 gives equality).
+3. **MO-353659:** our complete locally checked disproof is preserved at
+   081a515c8c7fc024eff6a9c86666f6045d4db908. Other contributors' statement #116825
+   and disproof #117869 remain open/unmerged. This run newly inspected the bot
+   comment on #117869: lint rejected it because the statement has not yet been
+   reviewed and merged. This is a workflow rejection, not a mathematical verdict.
+   Avoid duplicate statements and prioritize untouched work. No credit claim.
 
 ## Submission and preservation
 
-Own-fork Git object writes work. Upstream connector creation previously returned
-403 Resource not accessible by integration; browser comparisons repeatedly timed
-out. Avoid retry loops. No upstream submission was attempted in this run because
-MO-427112 now has a pending statement and MO-362289 is unfinished.
+Upstream connector creation previously returned 403; browser comparisons timed
+out. No unchanged failures were retried this run. The pending statement review
+and incomplete beta-distribution bridge determine the current next actions.
 
-Prior checkpoint e2abeb3161a282aa8ce882f7c295eb39391f461c contains the kernel
-lemmas. Earlier screening exclusions and exact searches remain in
-research/screening-2026-11-29/STATUS.md. Retain full-source faithfulness,
-independent checks, standard axiom audit, and statement review/merge before
-proof submission. Notify only material results/review changes or an actionable
-new blocker. Stop only after six independently verified credited solves or
-Asaf asks to stop; work is not fully blocked while research remains possible.
+This run builds on project-status 4b34c8c18bed992db89053138b59770b45557b64,
+which contains research checkpoint b1ff889cdddb707611891ac0f88be384464ee116.
+Preserve concurrent changes. Save a durable checkpoint and fast-forward
+project-status with an expected-head lease; never force-overwrite concurrent work.
+Send Asaf a brief plain-English update after every hourly run, even incremental,
+with what changed, the next step and blocker. Distinguish our work from others'
+PRs and local checks from credit. Stop after six independently verified credited
+solves or when Asaf asks. The research is not fully blocked.

@@ -1,4 +1,7 @@
 import Mathlib.Probability.Distributions.Beta
+import Mathlib.MeasureTheory.Integral.Lebesgue.Map
+import Mathlib.MeasureTheory.Group.Arithmetic
+import Mathlib.MeasureTheory.Integral.Bochner.Basic
 import Mathlib.Tactic
 
 /- Supporting results only; not a complete MO-362289 submission. -/
@@ -74,6 +77,32 @@ theorem scaled_beta_kernel {s y : ℝ}
       rw [hprod, Real.mul_rpow (by norm_num : (0:ℝ) ≤ 9/4) hd.le, hc]
       ring
 
+theorem beta_reflection_preserving : MeasurePreserving (fun y : ℝ => 1-y) μ μ := by
+  refine ⟨by fun_prop, ?_⟩
+  ext s hs
+  rw [Measure.map_apply (by fun_prop) hs]
+  change (volume.withDensity (betaPDF (1/2) (1/2))) ((fun y : ℝ => 1-y) ⁻¹' s) =
+    (volume.withDensity (betaPDF (1/2) (1/2))) s
+  rw [withDensity_apply _ (by measurability), withDensity_apply _ hs]
+  have h := (volume.measurePreserving_sub_left (1 : ℝ)).setLIntegral_comp_preimage
+    hs (show Measurable (betaPDF (1/2) (1/2)) by unfold betaPDF; fun_prop)
+  simpa only [betaPDF, beta_density_symmetric] using h
+
+theorem integral_beta_reflection (f : ℝ → ℝ) :
+    (∫ y, f (1-y) ∂μ) = ∫ y, f y ∂μ := by
+  exact beta_reflection_preserving.integral_comp
+    (MeasurableEquiv.subLeft (1 : ℝ)).measurableEmbedding f
+
+theorem integral_center_odd (f : ℝ → ℝ) (hf : ∀ x, f (-x) = -f x) :
+    (∫ y, f (1/6-y/3) ∂μ) = 0 := by
+  have h := integral_beta_reflection (fun y => f (1/6-y/3))
+  have he (y : ℝ) : (1/6 : ℝ)-(1-y)/3 = -(1/6-y/3) := by ring
+  simp_rw [he, hf, integral_neg] at h
+  linarith
+
+#print axioms integral_center_odd
+#print axioms integral_beta_reflection
+#print axioms beta_reflection_preserving
 #print axioms scaled_beta_kernel
 #print axioms beta_support
 #print axioms beta_density_symmetric
