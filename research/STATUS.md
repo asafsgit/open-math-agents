@@ -1,4 +1,4 @@
-# Left to Solve research — 29 November 2026, 18:59 UTC
+# Left to Solve research — 29 November 2026, 20:03 UTC
 
 Asaf Steier (asafsgit), assisted by OpenAI Codex. Goal: one genuinely credited
 solve, then five more. No credited solve has been verified for this project.
@@ -19,6 +19,14 @@ solve, then five more. No credited solve has been verified for this project.
    Taylor-truncation convention and related prior art must be disclosed.
 
 ## External status
+
+Newest research: MO-362289 has a promising human counterexample with weights
+2/3 and 1/3; the center log-density curvature is >= 9 instead of <= 4.
+Symbolic and numerical cross-checks pass, but there is NO complete Lean proof
+yet. See research/mo-362289/STATUS.md and PROOF.md for the argument and concrete
+formalization route. This is the next research priority, not a third checked
+solve. Current run found no upstream PR for either ready result; a single
+connector submission attempt returned the same 403. No recognition change.
 
 Follow-up run: fresh PR/issue searches still found neither prepared target.
 No new checked proof, review, merge, or credit. Broad duplicate screening,
