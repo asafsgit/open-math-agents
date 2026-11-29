@@ -1,4 +1,4 @@
-# Left to Solve research — 29 November 2026, 18:42 UTC
+# Left to Solve research — 29 November 2026, 18:59 UTC
 
 Asaf Steier (asafsgit), assisted by OpenAI Codex. Goal: one genuinely credited
 solve, then five more. No credited solve has been verified for this project.
@@ -20,7 +20,15 @@ solve, then five more. No credited solve has been verified for this project.
 
 ## External status
 
-All-state PR searches found neither target submitted. MO-427112 statement PR
+Follow-up run: fresh PR/issue searches still found neither prepared target.
+No new checked proof, review, merge, or credit. Broad duplicate screening,
+full-source audits, recurrence observations, and exact bounded divisibility
+searches are recorded in research/screening-2026-11-29/STATUS.md. Do not repeat
+these searches as new work. The preceding ready-result checkpoint is
+081a515c8c7fc024eff6a9c86666f6045d4db908; MO-353659 statement-only commit is
+8c3b8ce452a99419bb3ea8be0c8766a0349566bc.
+
+In the preceding run, all-state PR searches found neither target submitted. MO-427112 statement PR
 creation again returned connector 403; the browser compare page still timed
 out. Stop retrying within this run. This is an unchanged submission blocker,
 not an official rejection of either proof. No upstream PR, official verdict,
