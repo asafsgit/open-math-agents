@@ -1,0 +1,69 @@
+/workspace/scratch/b468ee523fd9/open-math-agents/research/mo-362289/Kernel.lean:17:139: warning: Unused tactic linter: `ring` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/workspace/scratch/b468ee523fd9/open-math-agents/research/mo-362289/Kernel.lean:17:147: warning: Unused tactic linter: `ring` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/workspace/scratch/b468ee523fd9/open-math-agents/research/mo-362289/Kernel.lean:17:139: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/workspace/scratch/b468ee523fd9/open-math-agents/research/mo-362289/Kernel.lean:17:147: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/workspace/scratch/b468ee523fd9/open-math-agents/research/mo-362289/Kernel.lean:24:140: warning: Unused tactic linter: `left` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/workspace/scratch/b468ee523fd9/open-math-agents/research/mo-362289/Kernel.lean:24:146: warning: Unused tactic linter: `ring` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/workspace/scratch/b468ee523fd9/open-math-agents/research/mo-362289/Kernel.lean:24:162: warning: Unused tactic linter: `ring` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/workspace/scratch/b468ee523fd9/open-math-agents/research/mo-362289/Kernel.lean:24:146: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/workspace/scratch/b468ee523fd9/open-math-agents/research/mo-362289/Kernel.lean:24:162: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+'MO362289.deriv_g' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO362289.deriv_g1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO362289.curvature_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO362289.integral_curvature_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Try this:
+  [apply] ring_nf
+  
+  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.
+    
+  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.
+'MO362289.integral_center_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO362289.integral_beta_reflection' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO362289.beta_reflection_preserving' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO362289.scaled_beta_kernel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO362289.beta_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO362289.beta_density_symmetric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO362289.scaled_argument_interior' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO362289.kernel_margin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO362289.center_kernel_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO362289.integrable_shifted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO362289.deriv_integral_shifted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO362289.deriv_H' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO362289.deriv_H1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO362289.center_H1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO362289.center_curvature' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO362289.H_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO362289.center_log_second_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO362289.center_log_curvature_ge_nine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO362289.sumPDF_center' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO362289.weighted_sum_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO362289.map_weighted_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO362289.scaled_beta_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO362289.map_scaled_beta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO362289.sumPDF_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO362289.q_is_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO362289.q_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO362289.deriv_q' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO362289.deriv_log_q' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO362289.log_q_second' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO362289.q_curvature_violation' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Compile exit code 0; printed axiom audit standard-only. Research compilation, not tools/check.sh verdict.

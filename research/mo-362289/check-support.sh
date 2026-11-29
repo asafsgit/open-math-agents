@@ -10,7 +10,7 @@ cd "$repo_root/.oma/formal-conjectures"
 lake env bash -c '
   set -euo pipefail
   export LEAN_PATH="$1:${LEAN_PATH:-}"
-  for module in Kernel BetaSupport IntegralAnalysis Distribution; do
+  for module in Kernel BetaSupport IntegralAnalysis Distribution RealDensity; do
     lean -R "$2" -o "$1/$module.olean" "$2/$module.lean"
   done
 ' _ "$build_dir" "$research_dir"

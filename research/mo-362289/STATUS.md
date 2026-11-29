@@ -1,3 +1,39 @@
+## Latest run — 30 November 2026, 01:43 Israel (29 November 23:43 UTC)
+
+The concrete counterexample is now checked in RealDensity.lean. q is the real
+conversion of sumPDF. q_is_density proves the actual map of the product beta
+measure under (x,y) -> (2/3)x+y/3 equals volume.withDensity (ofReal q).
+The conversion is justified by total mass one and almost-everywhere finiteness.
+q_local proves q(x)=c*H(x-1/2) locally, with c>0. deriv_q, deriv_log_q and
+log_q_second establish the genuine derivatives, and q_curvature_violation proves
+  4 < deriv (deriv (fun x => Real.log (q x))) (1/2).
+No density, derivative-interchange or curvature conclusion is assumed as an
+extra hypothesis. All compiled against the pinned checkout, exit 0, standard
+axioms only. Evidence: real-density-check.log; reproduce check-support.sh.
+
+This is a checked concrete counterexample in research modules, NOT yet an
+accepted source-statement formalization or full tools/check.sh submission.
+Official-checker-complete proofs remain 2; credited solves remain 0.
+
+NEXT: read current source and official submission rules, formulate the full
+weighted-average conjecture faithfully (arbitrary finite family and weights,
+with genuine independent beta laws, density and appropriate local regularity),
+and instantiate the two-variable product-measure counterexample. Do not silently
+replace the universal source statement by just our chosen witness. The present
+q has local positivity and derivatives; provide the required regularity witnesses.
+Consolidate the five research modules into permitted submission imports, remove
+research print commands, pass unmodified tools/check.sh and axiom audit. Prepare
+statement-only PR first; wait for review/merge before proof-only submission.
+
+Fresh all-state PR/issue search found no 362289 match. #119041, #116825 and
+#117869 remain open/unmerged with unchanged heads/comments. They are other
+contributors' PRs, not ours. No repeated submission-permission attempts this run.
+Continue prioritizing this result before bounded Erdős candidate screening.
+
+---
+
+Earlier checkpoint (superseded where noted):
+
 ## Latest run — 30 November 2026, 00:50 Israel (29 November 22:50 UTC)
 
 Distribution.lean adds five checked theorems (32 supporting theorems total).

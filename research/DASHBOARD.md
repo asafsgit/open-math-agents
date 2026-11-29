@@ -1,6 +1,6 @@
 # Asaf & Codex — Left to Solve tracker
 
-Updated: **30 November 2026, 00:50 Israel** (29 November 22:50 UTC). Refresh this page for the latest saved checkpoint; this is not a live execution monitor.
+Updated: **30 November 2026, 01:43 Israel** (29 November 23:43 UTC). Refresh this page for the latest saved checkpoint; this is not a live execution monitor.
 
 **Verified credited solves: 0 / 6. Complete proofs checked locally: 2.**
 
@@ -8,7 +8,7 @@ Updated: **30 November 2026, 00:50 Israel** (29 November 22:50 UTC). Refresh thi
 | --- | --- | --- | --- |
 | [MO-427112 — Laguerre integral](https://lefttosolve.com/p/mo-427112) | Complete Lean proof, locally checked; covers real k ≥ n and positive n | [Statement PR #119041](https://github.com/lefttosolve2/open-math-agents/pull/119041), by SudharsanAnimations, open and unmerged when checked. This is not our PR. | Await statement review; adapt our ready proof to the actual merged definitions, recheck, then submit a separate proof PR. |
 | [MO-353659 — Constant-term inequality](https://lefttosolve.com/p/mo-353659) | Complete Lean disproof checked locally; equality at n=2 refutes strict positivity | Other contributors' [statement #116825](https://github.com/lefttosolve2/open-math-agents/pull/116825) and [disproof #117869](https://github.com/lefttosolve2/open-math-agents/pull/117869) remain open/unmerged. The disproof received a workflow rejection because the statement is not yet merged; no mathematical rejection is inferred. | Preserve our evidence; avoid duplicate submission; prioritize untouched work. |
-| [MO-362289 — Weighted beta averages](https://lefttosolve.com/p/mo-362289) | Active research: Lean now proves symmetry, positivity, both integral derivatives, and logarithmic curvature ≥ 9 for the candidate integral. 32 supporting theorems compile; the actual weighted-sum law and local density identity are now proved. Full disproof unfinished. | No matching PR/issue found in the latest research check. No submission from us. | Transfer the checked curvature bound to the real density; finalize the faithful statement and run the full official checker and axiom audit. |
+| [MO-362289 — Weighted beta averages](https://lefttosolve.com/p/mo-362289) | Active research: Lean now proves symmetry, positivity, both integral derivatives, and logarithmic curvature ≥ 9 for the candidate integral. The concrete weighted-average density and its violation of the proposed curvature bound now compile in Lean. Source-statement integration and official checking remain pending. | No matching PR/issue found in the latest research check. No submission from us. | Finalize the full source-faithful statement, instantiate this counterexample, and run the official checker and axiom audit before statement submission. |
 
 ## What “checked” means
 Local Lean validation is not acceptance or credit. We count a solve only after official acceptance/merge and verified site attribution to asafsgit. The three PRs above belong to other contributors.
@@ -41,3 +41,12 @@ New evidence: [checked analysis](mo-362289/IntegralAnalysis.lean), [compiler and
 | The three other contributors’ PRs remain open/unmerged; no beta PR/issue found. | Linked PRs above, rechecked this run | Await statement review; avoid duplicates. |
 
 Still 0 verified credited solves, 2 complete proofs locally checked, and no upstream PR from our prepared work. The new work is supporting research, not yet a complete official checker submission.
+
+## Latest run — 30 November, 01:43 Israel
+
+| Progress | Evidence | Next action |
+| --- | --- | --- |
+| Lean verifies the actual real density and its midpoint logarithmic curvature strictly above 4. | [RealDensity.lean](mo-362289/RealDensity.lean), [checked log](mo-362289/real-density-check.log) | Integrate with the full original statement and run official submission checks. |
+| Other contributors’ PRs remain open/unmerged; no beta submission found. | PR links above, freshly checked | Await review without duplicate statements. |
+
+The concrete research counterexample is checked, but this is not yet a third official-checker-complete submission or any credited solve. Verified credit remains 0/6.
