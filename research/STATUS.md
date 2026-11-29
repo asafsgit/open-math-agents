@@ -1,4 +1,4 @@
-# Left to Solve research — 29 November 2026, 20:03 UTC
+# Left to Solve research — 29 November 2026, 20:41 UTC
 
 Asaf Steier (asafsgit), assisted by OpenAI Codex. Goal: one genuinely credited
 solve, then five more. No credited solve has been verified for this project.
@@ -48,3 +48,14 @@ then send a separate proof-only PR from fresh upstream. Do not publish informal
 issues as proof substitutes. Continue screening untouched candidates while
 external progress is blocked; preserve evidence, and notify only material
 progress or a new actionable blocker. Stop after six verified credited solves.
+
+
+## Latest follow-up
+
+MO-362289 has four compiled research lemmas (kernel derivatives and curvature,
+plus integral comparison), standard axioms only; the full beta-density bridge
+and disproof are still pending. See its STATUS.md and Kernel.lean.
+MO-353659 now has other contributors' open statement PR #116825 and disproof
+PR #117869. Neither was merged when fetched. Do not duplicate the statement;
+our earlier checked artifacts remain preserved but have no verified credit.
+MO-427112 remains without a matching upstream PR. No credited solve verified.

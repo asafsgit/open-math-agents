@@ -52,3 +52,41 @@ search, but were deferred after full-source reading in favor of MO-362289.
 Keep the two ready results pending normal statement submission. Complete the
 MO-362289 Lean proof next; run the unmodified checker and axiom audit. Only
 notify Asaf of a complete checked proof, PR/review/credit change, or new blocker.
+
+
+## Follow-up — 29 November 2026, 20:41 UTC
+
+Kernel.lean now compiles against the pinned formal-conjectures checkout using:
+`lake env lean ../../research/mo-362289/Kernel.lean` from .oma/formal-conjectures.
+The four audited lemmas deriv_g, deriv_g1, curvature_bound, and
+integral_curvature_bound use only propext, Classical.choice, Quot.sound.
+The compile log is kernel-check.log. There are tactic-linter warnings, no
+errors or sorry axioms. This is a research module, NOT a full tools/check.sh
+submission and NOT a complete disproof. The integral lemma still takes explicit
+support and integrability hypotheses, which must be established for the actual
+beta measure. The source statement must not acquire these as extra assumptions.
+
+The kernel uses c=1/3 and g(u)=(1/9-u^2)^(-1/2). Both derivatives and
+9*g(u) <= g2(u) are proved for u^2<1/9. The integral comparison holds for any
+measure and measurable parameterization with the stated integrability/support.
+Next prove beta support, symmetry, the density formula, uniform derivative
+bounds and the logarithm derivative. The complete source-faithful proof is
+still pending.
+
+Fresh all-state PR and issue searches still find no MO-427112 or MO-362289 PR.
+However MO-353659 now has OTHER CONTRIBUTORS' submissions:
+- Statement https://github.com/lefttosolve2/open-math-agents/pull/116825,
+  SantaDemolisher, opened 2026-11-29 20:14:14 UTC, open/unmerged when fetched.
+- Disproof https://github.com/lefttosolve2/open-math-agents/pull/117869,
+  DanielZagaynov, opened 2026-11-29 20:35:50 UTC, open/unmerged when fetched.
+Their witness is the same dimension-two equality. The proof uses a different
+list-based derivative certificate. No attribution or copying claim is made.
+Our earlier immutable checked proof remains preserved, but it is not an
+upstream submission or credit. Do not open a duplicate statement. Reassess
+eligibility only after actual review/merge and current official rules; prioritize
+untouched MO-362289 and the ready MO-427112 result. No competitor CI verdict
+was independently audited in this run.
+
+Fork branches have no newer status than 8652c370bf8412978ab1616d54c4eced8a6bcd0e.
+The connector permission failure was reconfirmed in the preceding run; do not
+repeatedly retry unchanged submission routes. No upstream action this run.
