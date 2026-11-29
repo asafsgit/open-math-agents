@@ -1,3 +1,37 @@
+## Latest run — 30 November 2026, 00:50 Israel (29 November 22:50 UTC)
+
+Distribution.lean adds five checked theorems (32 supporting theorems total).
+map_scaled_beta proves the law of (2/3)X has scaledPDF. weighted_sum_test and
+map_weighted_sum prove that the map of the product beta measure under
+(x,y) -> (2/3)x+y/3 equals volume.withDensity sumPDF, using Tonelli and
+translation invariance. This establishes the independent weighted-sum law.
+sumPDF_center proves, for |s|<1/12:
+  sumPDF(1/2+s) = ENNReal.ofReal ((1/beta(1/2,1/2))*H(s)).
+Thus the actual distribution and local normalization bridge are now checked.
+Validation: bash research/mo-362289/check-support.sh, exit 0, all printed
+axiom reports standard-only. Evidence: distribution-check.log. Existing
+kernel linter warnings are non-fatal. No full official checker verdict yet.
+
+NEXT: define the real density as sumPDF.toReal; prove local positivity and
+transfer the second logarithmic derivative through the positive constant and
+center translation. Handle density finiteness/real conversion honestly, give
+a source-faithful statement for the original weighted-average claim, consolidate
+modules and pass unmodified tools/check.sh. Do not assume the remaining
+conclusion in the source statement. Review/merge statement before proof PR.
+
+Fresh all-state PR and issue searches for 362289 returned no results. Other
+contributors' #119041, #116825 and #117869 are still open/unmerged, same heads
+and comments. Do not duplicate their statements; no upstream PR or credit for
+asafsgit. The workflow rejection on #117869 remains unchanged.
+
+Preserve user preference: original contribution and verified public recognition
+over cash; after this proof, screen a bounded Erdős shortlist with full prior-work
+checks. No substantial Millennium effort without a concrete opening.
+
+---
+
+Earlier checkpoint (superseded where noted):
+
 # Current status — 30 November 2026, 00:16 Israel / 29 November 22:16 UTC
 
 Partial Lean formalization, not a complete disproof or credited solve.
