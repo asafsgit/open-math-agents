@@ -90,3 +90,39 @@ was independently audited in this run.
 Fork branches have no newer status than 8652c370bf8412978ab1616d54c4eced8a6bcd0e.
 The connector permission failure was reconfirmed in the preceding run; do not
 repeatedly retry unchanged submission routes. No upstream action this run.
+
+
+## Follow-up — 29 November 2026, 21:35 UTC
+
+BetaSupport.lean now compiles against the same pinned checkout. Six new lemmas
+and a probability-measure instance establish: beta support in (0,1), reflected
+density symmetry, interiority of the scaled first variable, a uniform positive
+kernel margin 7/144 on |s| <= 1/12, center kernel support, and the exact scaled
+beta-density/kernel identity. Each audited lemma uses only propext,
+Classical.choice, Quot.sound. Command: lake env lean
+../../research/mo-362289/BetaSupport.lean from .oma/formal-conjectures.
+Evidence: beta-check.log. A non-fatal ring tactic suggestion occurs; exit code
+is zero and there are no sorry axioms. The old Kernel.lean remains unchanged.
+
+The exact identity is (3/2)*betaPDFReal(1/2,1/2,(3/2)*(1/2+s-y/3))
+= (1/beta(1/2,1/2))*(1/9-(s+1/6-y/3)^2)^(-1/2), for |s|<1/12 and y in [0,1].
+This uses Mathlib's actual normalized beta PDF, not an assumed kernel. Still
+missing: the density of the independent weighted sum, symmetry of the measure
+(or the corresponding integral substitution), both differentiations under the
+integral, integrability/positivity and the log-derivative conclusion. Thus this
+is still NOT a complete source-faithful Lean disproof or checker submission.
+
+Fresh PR/issue searches found no MO-362289 submission. Fork branches had no
+newer checkpoint than e2abeb3161a282aa8ce882f7c295eb39391f461c.
+MO-427112 now has an OTHER CONTRIBUTOR'S statement-only PR #119041:
+https://github.com/lefttosolve2/open-math-agents/pull/119041
+Author SudharsanAnimations; created 2026-11-29 20:55:49 UTC; open/unmerged
+when fetched. Head c3920004b4a587e674a50a6342d4191f22d99e2a.
+It defines Laguerre via the explicit factorial coefficient sum and quantifies
+natural k,n with 1 <= n <= k. Our ready theorem covers real k >= n with a scaled
+recurrence. Do not open a duplicate statement PR. Wait for statement review;
+if it merges, adapt our proof by proving equivalence to its explicit sum and
+specializing the gamma factors and real exponent to naturals. Recheck against
+the actual merged statement and only then open a proof-only PR. Do not assert
+that this other statement is a solve, or that we have any credit for it.
+No proof PR for MO-427112 appeared in the search snapshot.
