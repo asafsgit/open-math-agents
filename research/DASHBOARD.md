@@ -1,6 +1,6 @@
 # Asaf & Codex — Left to Solve tracker
 
-Updated: **30 November 2026, 02:49 Israel**. Refresh this page for the latest saved checkpoint; this is not a live execution monitor.
+Updated: **30 November 2026, 03:43 Israel**. Refresh this page for the latest saved checkpoint; this is not a live execution monitor.
 
 **Verified credited solves: 0 / 6. Complete proofs checked locally: 3.**
 
@@ -8,7 +8,9 @@ Updated: **30 November 2026, 02:49 Israel**. Refresh this page for the latest sa
 | --- | --- | --- | --- |
 | [MO-427112 — Laguerre integral](https://lefttosolve.com/p/mo-427112) | Complete Lean proof, locally checked; covers real k ≥ n and positive n | [Statement PR #119041](https://github.com/lefttosolve2/open-math-agents/pull/119041), by SudharsanAnimations, open and unmerged when checked. This is not our PR. | Await statement review; adapt our ready proof to the actual merged definitions, recheck, then submit a separate proof PR. |
 | [MO-353659 — Constant-term inequality](https://lefttosolve.com/p/mo-353659) | Complete Lean disproof checked locally; equality at n=2 refutes strict positivity | Other contributors' [statement #116825](https://github.com/lefttosolve2/open-math-agents/pull/116825) and [disproof #117869](https://github.com/lefttosolve2/open-math-agents/pull/117869) remain open/unmerged. The disproof received a workflow rejection because the statement is not yet merged; no mathematical rejection is inferred. | Preserve our evidence; avoid duplicate submission; prioritize untouched work. |
-| [MO-362289 — Weighted beta averages](https://lefttosolve.com/p/mo-362289) | Active research: Lean now proves symmetry, positivity, both integral derivatives, and logarithmic curvature ≥ 9 for the candidate integral. Complete 480-line disproof and full finite-family statement both passed the unmodified official checker locally. | No matching PR/issue found in the latest research check. No submission from us. | Open the prepared statement PR when GitHub submission is available; await human review/merge, recheck, then submit the separate proof. |
+| [MO-362289 — Weighted beta averages](https://lefttosolve.com/p/mo-362289) | Complete 480-line disproof and full finite-family statement both passed the unmodified official checker locally. | No matching PR/issue found in the latest research check. No submission from us. | Open the prepared statement PR when GitHub submission is available; await human review/merge, recheck, then submit the separate proof. |
+
+| [MO-257538 — Power-series continuity](https://mathoverflow.net/questions/257538) | New candidate counterexample; nine supporting Lean lemmas checked. Infinite-sum and full-curve proof unfinished. | No matching PR or issue found; nothing submitted. | Prove the infinite-sum bounds and discontinuity, then formalize all original curve conditions. |
 
 ## What “checked” means
 Local Lean validation is not acceptance or credit. We count a solve only after official acceptance/merge and verified site attribution to asafsgit. The three PRs above belong to other contributors.
@@ -59,3 +61,13 @@ The concrete research counterexample is checked, but this is not yet a third off
 | Prepared a statement-only branch from fresh upstream. | [Statement](https://github.com/asafsgit/open-math-agents/blob/formalize-mo-362289/statements/mo-362289.lean), [PR text](mo-362289/PR-BODY.md) | Connector permission and browser comparison timeout prevented opening a PR. |
 
 Verified credited solves: **0/6**. Complete proofs checked locally: **3**. No upstream PR from our prepared work. Earlier entries record historical progress.
+
+## Latest run — 30 November, 03:43 Israel
+
+| Changed | Evidence | Next action / limit |
+| --- | --- | --- |
+| Screened six Erdős candidates; excluded prior work and crowded or impractical targets. | [Screening decisions](screening-2026-11-30/STATUS.md) | Continue to prefer untouched problems with a concrete complete-proof route. |
+| Developed a candidate counterexample for MO-257538 and checked nine supporting lemmas. | [Derivation and remaining work](mo-257538/PROOF-PLAN.md), [Lean audit](mo-257538/gaussian-check.log) | Complete the infinite series and the global smooth curve. This is not a full proof yet. |
+| Rechecked submissions: beta still has none; the three other contributors' PRs remain open/unmerged. | PR links above | Existing submission access blocker remains; no repeated failed attempt this run. |
+
+**Verified credit: 0/6. Complete proofs checked locally: 3. No new acceptance or recognition.**

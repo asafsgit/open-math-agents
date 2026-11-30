@@ -1,3 +1,38 @@
+## Latest run — 30 November 2026, 03:43 Israel
+
+No new full proof, upstream submission or verified credit this run. Complete
+locally checked results remain THREE; independently verified credit remains 0/6.
+MO-362289 is ready for statement-only submission, with proof on cef79db48764b905715712ae72ec4ab3673ddb5a.
+No duplicate PR or issue was found. The unchanged upstream permission/browser
+blockers were not retried. Other contributors' PRs #119041, #116825 and #117869
+remain open and unmerged with unchanged heads. Search for author:asafsgit found
+no upstream PR. The site profile could not be read this run; no fresh recognition
+claim follows from that failed read.
+
+Completed the requested bounded Erdős screen: #307 coprime variant has prior
+solution claims/certificates, and #835/#1160/#647/#677/#850 have substantial
+existing submissions or barriers. No new Erdős problem selected on prize/fame
+alone. See screening-2026-11-30/STATUS.md, including source-access limitations.
+
+New active candidate: MO-257538. No matching PR/issue found; full question with
+all edits and comments read; no source answer returned. A sparse positive-term
+power series restricts to separated Gaussian peaks on an analytic arc. The
+proposed global smooth curve includes the exact endpoints and initial zero
+segment requested by the source. Nine supporting Lean lemmas compiled with only
+propext, Classical.choice, Quot.sound. These establish the monomial/Gaussian
+identity, peak/positivity and tail bounds, NOT the infinite sum or the global
+curve. See mo-257538/PROOF-PLAN.md, GaussianCore.lean, gaussian-check.log.
+This is not a fourth complete proof or a submission. Next: prove summability,
+uniform bound and discontinuity, then the full smooth curve and faithful statement.
+Positive-coefficient and regular-curve conventions need explicit human review.
+Do not assume source conclusions as hypotheses. Recheck literature and PRs.
+
+Preserve the first three complete results and beta submission priority. Wait
+for actual statement merge/review before dependent proof PRs. No informal issue
+was posted, and no other contributor's work is counted as ours.
+
+---
+
 ## Latest run — 30 November 2026, 02:49 Israel
 
 COMPLETE LOCAL CHECKER SUCCESS: statements/mo-362289.lean and the assembled
