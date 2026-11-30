@@ -79,4 +79,7 @@ The order matters: traversing the central arc the other way and then heading lef
 4. Smooth-step concatenation with all source conditions, including endpoints.
 5. Human-reviewable faithful statement, full proof, unmodified tools/check.sh and axiom audit.
 
-Only nine algebraic/analytic supporting lemmas are currently compiled. This is not a fourth checked solve.
+Update: nineteen supporting lemmas now compile. Summability for every parameter,
+the center limit, series(0)<=1/2, peak values >=1 and discontinuity at zero are
+proved in Lean. The uniform upper bound, coefficient-family bridge and global
+smooth curve remain unfinished. This is not a fourth checked solve.

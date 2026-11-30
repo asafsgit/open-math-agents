@@ -1,6 +1,6 @@
 # Asaf & Codex — Left to Solve tracker
 
-Updated: **30 November 2026, 03:43 Israel**. Refresh this page for the latest saved checkpoint; this is not a live execution monitor.
+Updated: **30 November 2026, 04:28 Israel**. Refresh this page for the latest saved checkpoint; this is not a live execution monitor.
 
 **Verified credited solves: 0 / 6. Complete proofs checked locally: 3.**
 
@@ -10,7 +10,7 @@ Updated: **30 November 2026, 03:43 Israel**. Refresh this page for the latest sa
 | [MO-353659 — Constant-term inequality](https://lefttosolve.com/p/mo-353659) | Complete Lean disproof checked locally; equality at n=2 refutes strict positivity | Other contributors' [statement #116825](https://github.com/lefttosolve2/open-math-agents/pull/116825) and [disproof #117869](https://github.com/lefttosolve2/open-math-agents/pull/117869) remain open/unmerged. The disproof received a workflow rejection because the statement is not yet merged; no mathematical rejection is inferred. | Preserve our evidence; avoid duplicate submission; prioritize untouched work. |
 | [MO-362289 — Weighted beta averages](https://lefttosolve.com/p/mo-362289) | Complete 480-line disproof and full finite-family statement both passed the unmodified official checker locally. | No matching PR/issue found in the latest research check. No submission from us. | Open the prepared statement PR when GitHub submission is available; await human review/merge, recheck, then submit the separate proof. |
 
-| [MO-257538 — Power-series continuity](https://mathoverflow.net/questions/257538) | New candidate counterexample; nine supporting Lean lemmas checked. Infinite-sum and full-curve proof unfinished. | No matching PR or issue found; nothing submitted. | Prove the infinite-sum bounds and discontinuity, then formalize all original curve conditions. |
+| [MO-257538 — Power-series continuity](https://mathoverflow.net/questions/257538) | Nineteen supporting lemmas checked; infinite-series convergence and discontinuity proved. Uniform bound and full curve unfinished. | No matching PR or issue found; nothing submitted. | Prove the infinite-sum bounds and discontinuity, then formalize all original curve conditions. |
 
 ## What “checked” means
 Local Lean validation is not acceptance or credit. We count a solve only after official acceptance/merge and verified site attribution to asafsgit. The three PRs above belong to other contributors.
@@ -71,3 +71,12 @@ Verified credited solves: **0/6**. Complete proofs checked locally: **3**. No up
 | Rechecked submissions: beta still has none; the three other contributors' PRs remain open/unmerged. | PR links above | Existing submission access blocker remains; no repeated failed attempt this run. |
 
 **Verified credit: 0/6. Complete proofs checked locally: 3. No new acceptance or recognition.**
+
+## Latest run — 30 November, 04:28 Israel
+
+| Changed | Evidence | Next step / limit |
+| --- | --- | --- |
+| Lean now proves convergence of the infinite series and its discontinuity at zero. | [Checked research](mo-257538/GaussianCore.lean), [axiom audit](mo-257538/gaussian-check.log) | Prove the uniform bound and all global-curve conditions; this is not a complete solve. |
+| No matching beta or power-series submission found; the three other contributors' PRs remain open/unmerged. | Existing PR links above | Beta statement is ready; existing submission access blocker remains. |
+
+Complete proofs checked locally: **3**. Verified credited solves: **0/6**. No new PR or recognition this run.

@@ -1,3 +1,28 @@
+## Latest run — 30 November 2026, 04:28 Israel
+
+MO-257538: the infinite series now provably converges for every real parameter,
+and series_not_continuous proves discontinuity at zero. Nineteen supporting
+lemmas compile with only propext, Classical.choice, Quot.sound. The new argument
+uses an eventual geometric majorant away from zero, a geometric comparison at
+zero, and peak values along centers tending to zero. In particular series(0)
+<= 1/2 while each selected peak is >=1. No summability or discontinuity hypothesis
+is assumed. See mo-257538/GaussianCore.lean and gaussian-check.log.
+
+This is still NOT a complete source counterexample: uniform bound of the series,
+the full smooth curve with the required endpoint/zero-segment conditions, and the
+coefficient-family translation remain to be formalized. Next prove the disjoint-
+interval tail bound uniformly, then build and verify the global curve. Do not
+submit only the local analytic arc or count supporting lemmas as a solve.
+
+Fresh all-state PR and issue searches found no matches for MO-257538 or MO-362289.
+Other contributors' #119041, #116825 and #117869 remain open/unmerged, unchanged.
+No duplicate statements or dependent proofs were submitted. The prepared beta
+statement/proof remains the submission priority, with the existing access blocker;
+unchanged failed submission paths were not retried. No new acceptance or credit.
+Complete official-checker proofs locally: 3; independently verified credit: 0/6.
+
+---
+
 ## Latest run — 30 November 2026, 03:43 Israel
 
 No new full proof, upstream submission or verified credit this run. Complete
