@@ -1,6 +1,6 @@
 # Asaf & Codex — Left to Solve tracker
 
-Updated: **30 November 2026, 07:55 Israel**. Refresh this page for the latest saved checkpoint; this is not a live execution monitor.
+Updated: **30 November 2026, 09:14 Israel**. Refresh this page for the latest saved checkpoint; this is not a live execution monitor.
 
 **Verified credited solves: 0 / 6. Complete proofs checked locally: 3.**
 
@@ -109,3 +109,13 @@ Complete proofs checked locally: **3**. Verified credited solves: **0/6**. No ne
 | Small grid computations found no improvement over the known density. | [Reproducible probe](screening-2026-11-30/kings-probe.py) | No infinite-grid proof or Lean certificate follows from these tests. |
 
 Existing Laguerre, constant-term and beta PRs remain open/unmerged, all by other contributors. Three locally checked complete proofs; **0/6 verified credited solves**. No new submission.
+
+## Latest run — 30 November, 09:14 Israel
+
+| Changed | Evidence | Next action / limit |
+| --- | --- | --- |
+| Started bounded research on the ordinary polynomial-convolution inequality MO-512339; no matching PR or issue found. | [Research status](mo-512339/STATUS.md) | Analyze degree two; the full all-degree question is unresolved. |
+| Lean checked the degree-one baseline and its connection to the source formula. | [Proof](mo-512339/DegreeOne.lean), [axiom audit](mo-512339/degree-one-check.log) | Supporting result only; source already discusses stronger degree-one bounds. |
+| Small numerical searches found no counterexample. | [Probe results](mo-512339/probe.json) | No global bound or proof follows from numerical optimization. |
+
+Other contributors' Laguerre and beta PRs remain open/unmerged. **Three complete proofs checked locally; 0/6 verified credited solves. No new submission.**

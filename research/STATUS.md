@@ -1,3 +1,30 @@
+## Latest run — 30 November 2026, 09:14 Israel
+
+New exploratory target: MO-512339 ordinary convolution inequality, no matching
+all-state PR or issue. Full source and answer/comments read. Cyclic variant is
+already disproved by ArchiMa; do not claim it or conflate with original version.
+DegreeOne.lean proves C_1=1 for all nonnegative inputs including zeros, with
+four positive-coefficient certificates and two source-moment identities.
+Compiled pinned Lean, exit0, standard axioms only. This is supporting research,
+not a full source proof or official check.sh verdict; degree-one stronger bounds
+were already discussed in source. No novelty claim for this baseline.
+
+Forty deterministic numerical starts each at n=1,2,3 found ratios approximately
+8.41112,4.93364,3.76369; no counterexample. These do NOT prove a positive infimum.
+Next: n=2 boundary-support analysis and exact polynomial certificate attempt.
+Read research/mo-512339/STATUS.md, DegreeOne.lean and probe.py/json. Screen
+newer trinomial-factor literature before investing extensively or claiming novelty.
+Other five screened IDs: 120175/512119/298012 already have PRs;296328 has a
+source answer;108530 is permanental dominance without a tractable new opening.
+
+PR119041 and beta136579/136612 freshly checked: open/unmerged, unchanged heads,
+zero comments. All belong to others. No duplicate or dependent PR submitted.
+Three full local official-checker successes remain; credited solves0/6.
+No new submission access attempt without changed capability. Save progress
+with expected-head lease from4274cb86886c518673829a5ae22700275dbb63a3.
+
+---
+
 ## Latest run — 30 November 2026, 07:55 Israel
 
 Read immutable Laguerre checkpoint and current project status. PRs #119041,

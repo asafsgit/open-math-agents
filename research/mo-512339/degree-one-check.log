@@ -1,0 +1,27 @@
+../../research/mo-512339/DegreeOne.lean:29:92: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+../../research/mo-512339/DegreeOne.lean:29:109: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+../../research/mo-512339/DegreeOne.lean:30:92: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+../../research/mo-512339/DegreeOne.lean:30:109: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+../../research/mo-512339/DegreeOne.lean:32:92: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+../../research/mo-512339/DegreeOne.lean:32:109: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+../../research/mo-512339/DegreeOne.lean:33:92: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+../../research/mo-512339/DegreeOne.lean:33:109: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'MO512339.degree_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO512339.f2_moments' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO512339.f3_moments' depends on axioms: [propext, Classical.choice, Quot.sound]
