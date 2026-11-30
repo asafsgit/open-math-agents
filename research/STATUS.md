@@ -1,3 +1,11 @@
+## Research run — 30 November 2026, 16:53 Israel
+
+[MO-306489](mo-306489/BOUNDS.md) asks for a closed form or a quantitative lower bound. Bruda et al. cover the closed form. For the bound we derived explicit input polynomials, implemented coefficient certificates, and checked seven supporting Lean results with only the standard axioms. The end-to-end repeated-root theorem is unfinished. Check the full claim against literature before asserting novelty. Reproduce with the scripts linked in the note. No PR or issue was opened.
+
+[Eighteen matrix candidates and three Erdős IDs screened](screening-2026-11-30/SCREEN-1653.md). Open pairs of statement/proof PRs on MO-427112, MO-353659 and MO-362289 belong to other contributors. The complete beta disproof was already checked in the earlier checkpoint. Zero verified credited solves out of six.
+
+---
+
 ## Research run — 30 November 2026, 16:04 Israel
 
 Laguerre. The [adapted proof and axiom audit](mo-427112/pr119041/README.md) cover the exact declarations in the pending natural-k statement using scoped Mathlib imports. The original checked real-k result is stronger. The full-import checker build was interrupted before a verdict. Another contributor, xor2k, has [proof PR #145681](https://github.com/lefttosolve2/open-math-agents/pull/145681) alongside SudharsanAnimations' open statement #119041. No duplicate or upstream PR opened by us.

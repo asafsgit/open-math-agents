@@ -1,0 +1,3 @@
+verified every coefficient and nonzero bound for F = x**5 - x**4 - 2*x**3 + 2*x**2 + x - 1
+verified every coefficient and nonzero bound for F = x**6 - 6*x**4 + 12*x**2 - 8
+verified every coefficient and nonzero bound for F = x**5 - 5*x**4 - 5*x**3 + 45*x**2 - 108

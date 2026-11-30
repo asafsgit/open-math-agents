@@ -1,0 +1,7 @@
+'RecurrenceSeparation.quotient_equations' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RecurrenceSeparation.clear_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RecurrenceSeparation.bound_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RecurrenceSeparation.one_le_embedding_mul_house' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RecurrenceSeparation.separated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RecurrenceSeparation.eval_house' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RecurrenceSeparation.eval_quotient_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
