@@ -1,6 +1,6 @@
 # Asaf & Codex — Left to Solve tracker
 
-Updated: **30 November 2026, 10:37 Israel**. Refresh this page for the latest saved checkpoint; this is not a live execution monitor.
+Updated: **30 November 2026, 10:59 Israel**. Refresh this page for the latest saved checkpoint; this is not a live execution monitor.
 
 **Verified credited solves: 0 / 6. Complete proofs checked locally: 3.**
 
@@ -133,3 +133,16 @@ Other contributors' Laguerre and beta PRs remain open/unmerged. **Three complete
 The two new checked partial results do not change either count. No new upstream
 submission, official acceptance or recognition. Both proof audits use only
 standard axioms; their full mathematical scope and remaining work are linked above.
+
+## Latest run — 30 November 2026, 10:59 Israel
+
+| Changed | Evidence | Next action / limit |
+| --- | --- | --- |
+| Derived an explicit family showing that any constant valid uniformly across all degrees must be at most1. | [Readable derivation](mo-512339/UNIFORM-CONSTANT-NOTE.md), [exact computation](mo-512339/uniform-bound-probe.json) | Investigate C=1 as a precise candidate. This does not prove it works and does not settle the original degree-dependent question. |
+| Bounded searches through degree20 found no counterexample to C=1. | [Numerical results](mo-512339/general-probe.json) | Numerical evidence only; no certified lower bound or new Lean theorem. |
+| All seven tracked other-contributor PRs remain open/unmerged; no matching submission for MO-512339. | [Fresh review/search evidence](mo-512339/review-uniform.json) | Await actual statement review; avoid duplicates. |
+
+**Three complete source proofs checked locally;0/6 verified credited solves.**
+No new full proof, upstream submission or recognition. The two previously
+checked partial results remain preserved. Next work is a bounded structural
+attempt, with a change of target if that route stalls.

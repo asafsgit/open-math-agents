@@ -1,0 +1,78 @@
+{
+  "date": "2026-11-30",
+  "prs": [
+    {
+      "number": 119041,
+      "state": "open",
+      "merged": false,
+      "author": "SudharsanAnimations",
+      "head": "c3920004b4a587e674a50a6342d4191f22d99e2a",
+      "comments": 0
+    },
+    {
+      "number": 136579,
+      "state": "open",
+      "merged": false,
+      "author": "CydeWeys",
+      "head": "3fa07f6d71cca5a48888c10de02c6a7d45af5539",
+      "comments": 0
+    },
+    {
+      "number": 136612,
+      "state": "open",
+      "merged": false,
+      "author": "CydeWeys",
+      "head": "cbe36e594d440748faf9d76303483e71029054b6",
+      "comments": 0
+    },
+    {
+      "number": 116825,
+      "state": "open",
+      "merged": false,
+      "author": "SantaDemolisher",
+      "head": "9cca72503a3d78e560c4f2b80dad68ffda14df4d",
+      "comments": 0
+    },
+    {
+      "number": 117869,
+      "state": "open",
+      "merged": false,
+      "author": "DanielZagaynov",
+      "head": "b6d6fdb5cf696e803e2e371cd70224cb10c63580",
+      "comments": 1
+    },
+    {
+      "number": 133066,
+      "state": "open",
+      "merged": false,
+      "author": "strickvl",
+      "head": "36c52bdf29f34a91fe1a38ba5c6e564ca03da883",
+      "comments": 0
+    },
+    {
+      "number": 133682,
+      "state": "open",
+      "merged": false,
+      "author": "ember-lab-admin",
+      "head": "afadadecc114f3651b4f23db8b84e29b9d38ed2c",
+      "comments": 0
+    }
+  ],
+  "searches": [
+    {
+      "total_count": 0,
+      "incomplete_results": false,
+      "items": [],
+      "search_type": "lexical"
+    },
+    {
+      "total_count": 0,
+      "incomplete_results": false,
+      "items": [],
+      "search_type": "lexical"
+    }
+  ],
+  "credit": 0,
+  "new_upstream_submission": false,
+  "new_lean_proof": false
+}

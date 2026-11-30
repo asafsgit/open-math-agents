@@ -1,3 +1,35 @@
+## Latest run — 30 November 2026, 10:59 Israel
+
+MO-512339 structural follow-up: an explicit family x=y=(1,t,...,t),
+n=m^4 tail entries and t=m^-3, has F(x*y)/(F(x)F(y)) tending to1.
+A direct analytic sandwich proves that any constant uniform across all degrees
+must be <=1. Exact symbolic moments and small direct rational-array checks
+agree. This is a written derivation, NOT a new Lean theorem or official checker
+success. It neither proves C=1 works nor disproves the original degree-dependent
+C_n question. Read research/mo-512339/UNIFORM-CONSTANT-NOTE.md and the exact
+uniform-bound-probe.py/json. No novelty claim.
+
+A bounded numerical falsification search (12 starts each at n=3,5,10,20,
+seed512340, finite logit bounds) found no ratio below1; sampled minima roughly
+4.572,3.023,2.371,1.498. These are not lower bounds or global minima, and the
+new n=3 sample is worse than the previous search's3.764. Do not replace the
+previous better numerical result or infer monotonic convergence from these tests.
+
+The earlier degree-two and prime-cyclic Lean results are unchanged. No new
+full source proof, Lean proof, submission or recognition this run. All seven
+tracked PRs by other contributors remain open/unmerged with unchanged heads;
+no exact mo-512339 PR or issue found. See review-uniform.json.
+Counts remain three complete local official-checker successes and0/6 credit.
+
+Next: bounded search for a structural proof or counterexample to uniform C=1.
+Do not indefinitely enumerate higher-degree cases. If no defensible general
+route emerges, defer the full target and screen untouched candidates, including
+Erdos problems. Monitor statement reviews before adapting ready proofs.
+Checkpoint parent a75db7760478008519b525f1a3f6e01861445278; preserve concurrent
+work and update project-status only with expected-head lease.
+
+---
+
 ## Latest run — 30 November 2026, 10:37 Israel
 
 MO-512339: two partial results now fully checked in Lean, with standard axioms
