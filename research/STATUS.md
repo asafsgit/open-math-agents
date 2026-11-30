@@ -1,3 +1,36 @@
+## Latest run — 30 November 2026, 07:55 Israel
+
+Read immutable Laguerre checkpoint and current project status. PRs #119041,
+#116825, #117869, #136579 and #136612 remain open/unmerged, unchanged heads.
+No new review comments; #117869 still has its previously known workflow comment.
+No dependent proof or duplicate statement opened. Three complete local checker
+successes remain preserved; verified credited solves 0/6. No new Lean proof.
+
+Screened ten fresh candidates. See screening-2026-11-30/SCREEN-0755.md for
+source/literature decisions and kings-probe.py/json for a bounded computation.
+Important search lesson: bare numeric IDs can match unrelated PR numbers.
+MO-78838 and MO-296661 initially returned unrelated matches; exact mo-ID PR
+and issue searches returned zero, so these were not falsely excluded as PRs.
+
+MO-78838 initially looked promising for finite constructions/computational
+discharging. Primary paper math/0608140 leaves the 3/5 upper bound conjectural.
+However joelcanary/lattice-density-lean now claims the exact result with Lean
+certificates, registered 26 November 2026. Read primary README, not independently
+compiled/audited. Defer as prior work, not as verified official acceptance.
+Our bounded torus MILP n=3..6 found feasible maxima reported as 5,9,15,21.
+Exact feasibility checks passed; solver upper bounds are not formal certificates.
+No density improvement or infinite-grid solve claimed. Other candidates were
+duplicates, classical results, or lacked precise/consistent source statements.
+
+NEXT: change the candidate pool to precise finite algebra/combinatorial claims;
+check external formalization projects as well as upstream PR history. Monitor
+Laguerre statement review before adapting and submitting the ready proof.
+No unchanged submission errors retried. No action required from Asaf.
+Save based on project-status fb91e25a1e9843a4e3a8b2deee4d85456451f1d7
+with an expected-head lease; preserve concurrent work.
+
+---
+
 ## Latest run — 30 November 2026, 06:49 Israel
 
 MO-362289 now has CydeWeys's statement #136579 (head

@@ -1,6 +1,6 @@
 # Asaf & Codex — Left to Solve tracker
 
-Updated: **30 November 2026, 06:49 Israel**. Refresh this page for the latest saved checkpoint; this is not a live execution monitor.
+Updated: **30 November 2026, 07:55 Israel**. Refresh this page for the latest saved checkpoint; this is not a live execution monitor.
 
 **Verified credited solves: 0 / 6. Complete proofs checked locally: 3.**
 
@@ -99,3 +99,13 @@ Complete proofs checked locally: **3**. Verified credited solves: **0/6**. No ne
 | Existing Laguerre, constant-term and power-series PRs remain open/unmerged. | Links in main table | Await actual review and merge. No recognition verified. |
 
 **Three complete locally checked proofs; 0/6 verified credited solves. No PR from our prepared work was opened.** Older run entries are historical snapshots.
+
+## Latest run — 30 November, 07:55 Israel
+
+| Changed | Evidence | Next action |
+| --- | --- | --- |
+| Screened ten further candidates; found duplicates, classical results and unclear statements. | [Screening notes](screening-2026-11-30/SCREEN-0755.md) | Change the candidate pool; retain precise, untouched targets only. |
+| Grid-density candidate has a recent external Lean solution claim, despite no matching upstream PR. | [Other team's project](https://github.com/joelcanary/lattice-density-lean) | Avoid duplication; their proof was not independently audited by us. |
+| Small grid computations found no improvement over the known density. | [Reproducible probe](screening-2026-11-30/kings-probe.py) | No infinite-grid proof or Lean certificate follows from these tests. |
+
+Existing Laguerre, constant-term and beta PRs remain open/unmerged, all by other contributors. Three locally checked complete proofs; **0/6 verified credited solves**. No new submission.
