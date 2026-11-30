@@ -1,0 +1,145 @@
+{
+  "checked_at": "2026-11-30T04:49:24Z",
+  "searches": {
+    "145467": {
+      "total_count": 2,
+      "incomplete_results": false,
+      "items": [
+        {
+          "number": 13795,
+          "title": "mo-145467",
+          "state": "closed",
+          "url": "https://github.com/lefttosolve2/open-math-agents/pull/13795",
+          "author": "Mapika"
+        },
+        {
+          "number": 11722,
+          "title": "mo-145467",
+          "state": "closed",
+          "url": "https://github.com/lefttosolve2/open-math-agents/pull/11722",
+          "author": "Dugongue"
+        }
+      ]
+    },
+    "244984": {
+      "total_count": 3,
+      "incomplete_results": false,
+      "items": [
+        {
+          "number": 87298,
+          "title": "mo-244984",
+          "state": "closed",
+          "url": "https://github.com/lefttosolve2/open-math-agents/pull/87298",
+          "author": "kernl"
+        },
+        {
+          "number": 30408,
+          "title": "mo-244984",
+          "state": "closed",
+          "url": "https://github.com/lefttosolve2/open-math-agents/pull/30408",
+          "author": "carl2sheriff"
+        },
+        {
+          "number": 20855,
+          "title": "mo-244984",
+          "state": "closed",
+          "url": "https://github.com/lefttosolve2/open-math-agents/pull/20855",
+          "author": "connoranderson"
+        }
+      ]
+    },
+    "303141": {
+      "total_count": 1,
+      "incomplete_results": false,
+      "items": [
+        {
+          "number": 11556,
+          "title": "mo-303141",
+          "state": "closed",
+          "url": "https://github.com/lefttosolve2/open-math-agents/pull/11556",
+          "author": "Dugongue"
+        }
+      ]
+    },
+    "362289": {
+      "total_count": 2,
+      "incomplete_results": false,
+      "items": [
+        {
+          "number": 136612,
+          "title": "Solve mo-362289",
+          "state": "open",
+          "url": "https://github.com/lefttosolve2/open-math-agents/pull/136612",
+          "author": "CydeWeys"
+        },
+        {
+          "number": 136579,
+          "title": "Add statement for mo-362289",
+          "state": "open",
+          "url": "https://github.com/lefttosolve2/open-math-agents/pull/136579",
+          "author": "CydeWeys"
+        }
+      ]
+    },
+    "426277": {
+      "total_count": 0,
+      "incomplete_results": false,
+      "items": []
+    },
+    "427595": {
+      "total_count": 2,
+      "incomplete_results": false,
+      "items": [
+        {
+          "number": 26238,
+          "title": "mo-427595",
+          "state": "closed",
+          "url": "https://github.com/lefttosolve2/open-math-agents/pull/26238",
+          "author": "connoranderson"
+        },
+        {
+          "number": 20578,
+          "title": "mo-427595",
+          "state": "closed",
+          "url": "https://github.com/lefttosolve2/open-math-agents/pull/20578",
+          "author": "connoranderson"
+        }
+      ]
+    },
+    "501564": {
+      "total_count": 1,
+      "incomplete_results": false,
+      "items": [
+        {
+          "number": 11884,
+          "title": "mo-501564",
+          "state": "closed",
+          "url": "https://github.com/lefttosolve2/open-math-agents/pull/11884",
+          "author": "Dugongue"
+        }
+      ]
+    }
+  },
+  "beta_prs": [
+    {
+      "number": 136579,
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/136579",
+      "author": "CydeWeys",
+      "state": "open",
+      "merged": false,
+      "head": "3fa07f6d71cca5a48888c10de02c6a7d45af5539",
+      "title": "Add statement for mo-362289",
+      "created_at": "2026-11-30T04:20:07Z"
+    },
+    {
+      "number": 136612,
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/136612",
+      "author": "CydeWeys",
+      "state": "open",
+      "merged": false,
+      "head": "cbe36e594d440748faf9d76303483e71029054b6",
+      "title": "Solve mo-362289",
+      "created_at": "2026-11-30T04:20:39Z"
+    }
+  ]
+}

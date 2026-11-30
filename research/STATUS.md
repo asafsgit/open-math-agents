@@ -1,3 +1,40 @@
+## Latest run — 30 November 2026, 06:49 Israel
+
+MO-362289 now has CydeWeys's statement #136579 (head
+3fa07f6d71cca5a48888c10de02c6a7d45af5539) and proof #136612 (head
+cbe36e594d440748faf9d76303483e71029054b6), both open/unmerged. Verified
+changed-file lists contain only statements/mo-362289.lean and
+proofs/mo-362289.lean respectively. These are not our submissions or credit.
+The proof claims weights 3/5,2/5, density/convolution/derivative bridges and
+midpoint log-curvature >=100/9, refuting both source formulations. We read
+the PR descriptions; did not independently compile their proof. No acceptance
+is inferred. Do not open the formerly prepared duplicate beta statement.
+Our independent 2/3,1/3 disproof remains fully locally checker-accepted.
+
+Other contributors' #119041, #116825, #117869, #133066 and #133682 remain
+open/unmerged with unchanged heads. Existing failed submission paths were not
+repeated without changed capability. No upstream PR of ours opened this run.
+
+Screened six further MathOverflow IDs, all-state PR searches: 145467, 427595,
+303141, 244984, 501564 have prior PRs. 426277 has no matching PR or issue,
+but literature review found arXiv:2611.32244 (24 Nov 2026); its theorem covers
+the pentagon case, while classical inequalities suffice for the other n.
+Read the primary paper, source comments and related question's answers.
+See screening-2026-11-30/FRESH-SCREEN.md for our explicit corollary derivation.
+This is an informal deduction using prior work, not new mathematics established
+in Lean or a verified source-resolution/credit. Defer for novelty and geometry
+formalization cost. No new full checked proof this run.
+
+NEXT: screen a genuinely untouched candidate before investing in Lean, keeping
+the bounded Erdős screen and source-access caveats. Monitor Laguerre statement
+review: it remains the cleanest potential path for our completed proof, but
+requires adaptation to the actual merged statement and a fresh official check.
+No action required from Asaf. Counts: three complete local checker successes;
+zero independently verified credited solves. Preserve all work and tracker
+with expected-head lease based on 2dec6dca4f5ef9d62a7cf1658f4576b8030eba10.
+
+---
+
 ## Latest run — 30 November 2026, 05:25 Israel
 
 MATERIAL CHANGE: MO-257538 now has other contributors' statement PR #133066

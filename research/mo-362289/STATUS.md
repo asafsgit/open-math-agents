@@ -1,3 +1,14 @@
+## Update — 30 November 2026, 06:49 Israel
+
+Another contributor, CydeWeys, now has statement PR #136579 and proof PR #136612
+upstream, both open/unmerged. Neither is ours. Do not submit our prepared
+duplicate statement. Our complete official-checker-accepted disproof remains
+at cef79db48764b905715712ae72ec4ab3673ddb5a. No credited solve yet.
+See ../STATUS.md and ../screening-2026-11-30/fresh-screen-evidence.json.
+Older submission priorities below are superseded by this duplicate check.
+
+---
+
 ## Latest run — 30 November 2026, 02:49 Israel
 
 COMPLETE LOCAL CHECKER SUCCESS: statements/mo-362289.lean and the assembled
