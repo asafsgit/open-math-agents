@@ -1,3 +1,11 @@
+## Research run — 30 November 2026, 18:29 Israel
+
+MO-306489 is still eligible for research. All-state searches for its identifier returned zero PRs and issues. An all-state upstream PR search for asafsgit returned zero. Both members of each existing PR pair for MO-427112, MO-362289 and MO-353659 remain open and unmerged, all filed by other contributors.
+
+[The repeated-root follow-up](mo-306489/BOUNDS.md#30-november-follow-up-on-repeated-roots) reports eighteen new audited theorems. The exact integer certificate recovers each local coefficient. The local polynomials reconstruct the entire numerator given a split characteristic polynomial, and the number-field bound holds for each nonzero local coefficient. For the input recurrence the generating series is now identified with its initial-data numerator and reversed characteristic denominator. The remaining bridge is reversal of the assembled numerator, then rational rescaling and the input-height estimates. Reproduce all 25 supporting theorems with `bash research/mo-306489/check.sh`. Exact regression examples also passed. No complete source-level Lean theorem or new upstream submission this run. Verified credits 0/6.
+
+---
+
 ## Research run — 30 November 2026, 16:53 Israel
 
 [MO-306489](mo-306489/BOUNDS.md) asks for a closed form or a quantitative lower bound. Bruda et al. cover the closed form. For the bound we derived explicit input polynomials, implemented coefficient certificates, and checked seven supporting Lean results with only the standard axioms. The end-to-end repeated-root theorem is unfinished. Check the full claim against literature before asserting novelty. Reproduce with the scripts linked in the note. No PR or issue was opened.

@@ -1,18 +1,25 @@
 # Asaf & Codex — Left to Solve tracker
 
-Updated: **30 November 2026, 16:53 Israel**. Refresh this page for the latest saved checkpoint; this is not a live execution monitor.
+Updated: **30 November 2026, 18:29 Israel**. Refresh this page for the latest saved checkpoint; this is not a live execution monitor.
 
 **Verified credited solves: 0 / 6. Complete proofs checked locally: 3.**
 
 | Problem | Our work | Official submission/review | Next step |
 | --- | --- | --- | --- |
-| [MO-306489 — Recurrence coefficients](mo-306489/BOUNDS.md) | Derived an explicit lower bound. Seven supporting Lean results and exact examples checked locally. | No matching upstream PR or issue found. No submission. | Prove that the computed numerator and denominator recover every coefficient for repeated roots. |
+| [MO-306489 — Recurrence coefficients](mo-306489/BOUNDS.md) | Lean verified the bound for each repeated-root contribution and reconstructed the full numerator. [25 audited results](mo-306489/axioms.log). | No matching upstream PR or issue found. No submission. | Identify the reconstructed generating series with the input sequence and prove the rational rescaling. |
 | [MO-321392 — Polynomial prime-value test](https://mathoverflow.net/questions/321392) | Complete direct-Lean disproof, standard axioms only. Official checker rejects the unregistered problem ID. | Absent from live problem catalog; no submission or credit. | Preserve research; defer platform submission. Check actual catalog eligibility before choosing the next target. |
 | [MO-427112 — Laguerre integral](https://lefttosolve.com/p/mo-427112) | Original real-k proof passed the local repository checker. [Adaptation to proposed factorial sum](mo-427112/pr119041/README.md) passed direct Lean and the axiom audit. | Other authors have open [statement #119041](https://github.com/lefttosolve2/open-math-agents/pull/119041) and [proof #145681](https://github.com/lefttosolve2/open-math-agents/pull/145681). | Monitor both reviews and avoid a duplicate. Recheck on the actual merged statement if a proof is still needed. |
 | [MO-353659 — Constant-term inequality](https://lefttosolve.com/p/mo-353659) | Complete Lean disproof checked locally; equality at n=2 refutes strict positivity | Other contributors' [statement #116825](https://github.com/lefttosolve2/open-math-agents/pull/116825) and [disproof #117869](https://github.com/lefttosolve2/open-math-agents/pull/117869) remain open/unmerged. The disproof received a workflow rejection because the statement is not yet merged; no mathematical rejection is inferred. | Preserve our evidence; avoid duplicate submission; prioritize untouched work. |
 | [MO-362289 — Weighted beta averages](https://lefttosolve.com/p/mo-362289) | Complete 480-line disproof and full finite-family statement both passed the unmodified official checker locally. | Other contributor CydeWeys now has [statement #136579](https://github.com/lefttosolve2/open-math-agents/pull/136579) and [proof #136612](https://github.com/lefttosolve2/open-math-agents/pull/136612), both open/unmerged. Neither is ours. | Preserve our completed proof; avoid a duplicate submission. Monitor review; do not infer acceptance from their proof claim. |
 | [MO-257538 — Power-series continuity](https://mathoverflow.net/questions/257538) | Twenty supporting lemmas checked; convergence and discontinuity proved. Full counterexample unfinished; research now deferred. | Other contributors now have [statement #133066](https://github.com/lefttosolve2/open-math-agents/pull/133066) and [proof #133682](https://github.com/lefttosolve2/open-math-agents/pull/133682), both open/unmerged. | Preserve our partial proof; avoid duplicating their simpler construction and find an untouched target. |
 | [MO-512339 — Polynomial convolution](https://mathoverflow.net/questions/512339) | **Partial results checked:** ordinary degree-two bound with C₂=1; counterexample to the separate prime cyclic variant at N=7. | No matching upstream PR or issue found. Novelty and acceptance are unverified. This is not a fourth full source solve. | Full target deferred after a failed structural route; preserve partial results and screen a fresh candidate. |
+
+## Run of 30 November 2026, 18:29 Israel
+
+| Work | Result | Next action |
+| --- | --- | --- |
+| [MO-306489](mo-306489/BOUNDS.md) | Eighteen additional supporting theorems passed local Lean checking. The proof handles arbitrary root multiplicities. | Join the two verified generating-series identities for the original recurrence. |
+| Upstream | No MO-306489 PR or issue matched. The Laguerre, beta and constant-term PRs remain open under other contributors’ accounts. | Check for duplicates again before submitting. |
 
 ## Run of 30 November 2026, 16:53 Israel
 
