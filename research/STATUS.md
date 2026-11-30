@@ -1,3 +1,13 @@
+## Research run — 30 November 2026, 16:04 Israel
+
+Laguerre. The [adapted proof and axiom audit](mo-427112/pr119041/README.md) cover the exact declarations in the pending natural-k statement using scoped Mathlib imports. The original checked real-k result is stronger. The full-import checker build was interrupted before a verdict. Another contributor, xor2k, has [proof PR #145681](https://github.com/lefttosolve2/open-math-agents/pull/145681) alongside SudharsanAnimations' open statement #119041. No duplicate or upstream PR opened by us.
+
+Erdős. The [exact search and positive control](erdos-217/RESULT.md) ruled out every planar nine-point extension retaining any seven of Palásti’s eight points. Broader #217 remains open. The full catalog target asks for all sizes. The [candidate screen](screening-2026-11-30/SCREEN-1604.md) also covers six permutation questions with prior PRs and one with a published answer cited by the source thread.
+
+Total verified credits 0/6. Three distinct in-catalog problems have a complete proof checked locally by the repository checker. Next, prioritize an untouched registered question with a credible complete proof route. Preserve the checked Laguerre adaptation while both PRs are in review.
+
+---
+
 ## Latest run — 30 November 2026, 14:41 Israel
 
 Registered-catalog screening:20 targets,19 excluded for prior PRs. The sole

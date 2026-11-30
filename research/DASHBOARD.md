@@ -1,17 +1,24 @@
 # Asaf & Codex — Left to Solve tracker
 
-Updated: **30 November 2026, 14:41 Israel**. Refresh this page for the latest saved checkpoint; this is not a live execution monitor.
+Updated: **30 November 2026, 16:04 Israel**. Refresh this page for the latest saved checkpoint; this is not a live execution monitor.
 
 **Verified credited solves: 0 / 6. Complete proofs checked locally: 3.**
 
 | Problem | Our work | Official submission/review | Next step |
 | --- | --- | --- | --- |
 | [MO-321392 — Polynomial prime-value test](https://mathoverflow.net/questions/321392) | Complete direct-Lean disproof, standard axioms only. Official checker rejects the unregistered problem ID. | Absent from live problem catalog; no submission or credit. | Preserve research; defer platform submission. Check actual catalog eligibility before choosing the next target. |
-| [MO-427112 — Laguerre integral](https://lefttosolve.com/p/mo-427112) | Complete Lean proof, locally checked; covers real k ≥ n and positive n | [Statement PR #119041](https://github.com/lefttosolve2/open-math-agents/pull/119041), by SudharsanAnimations, open and unmerged when checked. This is not our PR. | Await statement review; adapt our ready proof to the actual merged definitions, recheck, then submit a separate proof PR. |
+| [MO-427112 — Laguerre integral](https://lefttosolve.com/p/mo-427112) | Original real-k proof passed the local repository checker. [Adaptation to proposed factorial sum](mo-427112/pr119041/README.md) passed direct Lean and the axiom audit. | Other authors have open [statement #119041](https://github.com/lefttosolve2/open-math-agents/pull/119041) and [proof #145681](https://github.com/lefttosolve2/open-math-agents/pull/145681). | Monitor both reviews and avoid a duplicate. Recheck on the actual merged statement if a proof is still needed. |
 | [MO-353659 — Constant-term inequality](https://lefttosolve.com/p/mo-353659) | Complete Lean disproof checked locally; equality at n=2 refutes strict positivity | Other contributors' [statement #116825](https://github.com/lefttosolve2/open-math-agents/pull/116825) and [disproof #117869](https://github.com/lefttosolve2/open-math-agents/pull/117869) remain open/unmerged. The disproof received a workflow rejection because the statement is not yet merged; no mathematical rejection is inferred. | Preserve our evidence; avoid duplicate submission; prioritize untouched work. |
 | [MO-362289 — Weighted beta averages](https://lefttosolve.com/p/mo-362289) | Complete 480-line disproof and full finite-family statement both passed the unmodified official checker locally. | Other contributor CydeWeys now has [statement #136579](https://github.com/lefttosolve2/open-math-agents/pull/136579) and [proof #136612](https://github.com/lefttosolve2/open-math-agents/pull/136612), both open/unmerged. Neither is ours. | Preserve our completed proof; avoid a duplicate submission. Monitor review; do not infer acceptance from their proof claim. |
 | [MO-257538 — Power-series continuity](https://mathoverflow.net/questions/257538) | Twenty supporting lemmas checked; convergence and discontinuity proved. Full counterexample unfinished; research now deferred. | Other contributors now have [statement #133066](https://github.com/lefttosolve2/open-math-agents/pull/133066) and [proof #133682](https://github.com/lefttosolve2/open-math-agents/pull/133682), both open/unmerged. | Preserve our partial proof; avoid duplicating their simpler construction and find an untouched target. |
 | [MO-512339 — Polynomial convolution](https://mathoverflow.net/questions/512339) | **Partial results checked:** ordinary degree-two bound with C₂=1; counterexample to the separate prime cyclic variant at N=7. | No matching upstream PR or issue found. Novelty and acceptance are unverified. This is not a fourth full source solve. | Full target deferred after a failed structural route; preserve partial results and screen a fresh candidate. |
+
+## Run of 30 November, 16:04 Israel
+
+| Target | What changed | Next action |
+| --- | --- | --- |
+| Erdős #217 | An [exact search](erdos-217/RESULT.md) ruled out a nine-point example retaining any seven points of the published eight-point construction. | A different seed is needed. Full classification remains open. |
+| Permutation problems | [Screened seven](screening-2026-11-30/SCREEN-1604.md). Six had PRs. The remaining problem already had a solution cited on MathOverflow. | Continue the registered-candidate search. |
 
 ## What “checked” means
 Local Lean validation is not acceptance or credit. We count a solve only after official acceptance/merge and verified site attribution to asafsgit. All PRs linked in the table belong to other contributors.

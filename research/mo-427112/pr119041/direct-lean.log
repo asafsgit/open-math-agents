@@ -1,0 +1,5 @@
+/tmp/tmpxg81hz2r/Preview.lean:41:8: warning: declaration uses `sorry`
+/tmp/tmpxg81hz2r/Preview.lean:334:20: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]

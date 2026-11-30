@@ -1,0 +1,2 @@
+'LaguerreBridge.coeff_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LaguerreBridge.Lneg_eq_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
