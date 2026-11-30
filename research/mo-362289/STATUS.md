@@ -1,3 +1,47 @@
+## Latest run — 30 November 2026, 02:49 Israel
+
+COMPLETE LOCAL CHECKER SUCCESS: statements/mo-362289.lean and the assembled
+480-line proofs/mo-362289.lean both passed the unmodified tools/check.sh.
+The disproof uses only propext, Classical.choice, Quot.sound. Evidence:
+statement-verdict.json and proof-verdict.json. There are now THREE complete
+locally checker-accepted results; still ZERO credited solves and zero upstream
+PRs from our prepared work.
+
+The statement formalizes alternate formulation (2) for every positive finite
+n, all nonnegative weights summing to one, the product beta law, an actual
+nonnegative measurable density and the local regularity necessary for classical
+logarithmic derivatives. It does not claim equivalence with global (1).
+The full proof instantiates n=2, weights 2/3 and 1/3 via measurePreserving_piFinTwo,
+proves the density and regularity, and obtains midpoint curvature >4.
+
+Statement-only branch formalize-mo-362289: 35642c07ba4c157df378a1f4c6fe9729c31cef70,
+based on fresh upstream 8bb77a6e35a42b9782bb6cb3c374883f3cdcfd18, contains only
+statements/mo-362289.lean. Ready companion proof branch proof-ready/mo-362289:
+cef79db48764b905715712ae72ec4ab3673ddb5a. Both files are preserved there.
+
+One connector attempt to create the upstream statement PR returned 403 Resource
+not accessible by integration. Normal browser fallback on the fresh comparison
+returned GitHub's This page is taking too long to load. No PR was opened.
+Do not loop on unchanged failures. Browser successfully displayed the saved proof.
+PR-BODY.md preserves the submission text. When submission works, recheck duplicate
+PRs, open only the statement, wait for review/merge, then revalidate the proof
+against the actual merged statement before a separate proof-only PR.
+
+Current source and join.txt reread this run; the original question still displays
+no answer. Fresh PR/issue searches found no 362289 match. Other contributors'
+#119041, #116825 and #117869 remain open/unmerged and unchanged. Human translation
+review remains essential, especially source formulation (2), independence and
+classical local regularity. Do not claim novelty or credit without verification.
+
+Next research: bounded Erdős shortlist after this ready submission can proceed
+no further. Prioritize untouched, tractable questions, full source and literature
+checks; no prize-size-driven selection. The next run must read this newer status
+rather than the older checkpoint embedded in the automation prompt.
+
+---
+
+Earlier checkpoint (superseded):
+
 ## Latest run — 30 November 2026, 01:43 Israel (29 November 23:43 UTC)
 
 The concrete counterexample is now checked in RealDensity.lean. q is the real
