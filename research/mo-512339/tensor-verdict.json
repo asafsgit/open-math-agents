@@ -1,0 +1,14 @@
+{
+  "exit_code": 0,
+  "command": "lake env lean -j1 -M6000 ../../research/mo-512339/TensorObstruction.lean",
+  "lean": "4.33.1",
+  "sha256": "a8b3ec7e78f0f2e8555da0647a7165af32a374c80e045af226174e6461946416",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "scope": "Checked obstruction to a stronger intermediate merging claim, NOT a counterexample to the source conjecture",
+  "official_checker": false,
+  "credit": false
+}

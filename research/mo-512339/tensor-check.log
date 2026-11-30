@@ -1,0 +1,3 @@
+'MO512339Tensor.tensor_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO512339Tensor.tensor_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO512339Tensor.merging_decreases' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,538 @@
+{
+  "date": "2026-11-30",
+  "tracked_prs": [
+    {
+      "number": 119041,
+      "state": "open",
+      "merged": false,
+      "author": "SudharsanAnimations",
+      "head": "c3920004b4a587e674a50a6342d4191f22d99e2a",
+      "comments": 0
+    },
+    {
+      "number": 136579,
+      "state": "open",
+      "merged": false,
+      "author": "CydeWeys",
+      "head": "3fa07f6d71cca5a48888c10de02c6a7d45af5539",
+      "comments": 0
+    },
+    {
+      "number": 136612,
+      "state": "open",
+      "merged": false,
+      "author": "CydeWeys",
+      "head": "cbe36e594d440748faf9d76303483e71029054b6",
+      "comments": 0
+    },
+    {
+      "number": 116825,
+      "state": "open",
+      "merged": false,
+      "author": "SantaDemolisher",
+      "head": "9cca72503a3d78e560c4f2b80dad68ffda14df4d",
+      "comments": 0
+    },
+    {
+      "number": 117869,
+      "state": "open",
+      "merged": false,
+      "author": "DanielZagaynov",
+      "head": "b6d6fdb5cf696e803e2e371cd70224cb10c63580",
+      "comments": 1
+    },
+    {
+      "number": 133066,
+      "state": "open",
+      "merged": false,
+      "author": "strickvl",
+      "head": "36c52bdf29f34a91fe1a38ba5c6e564ca03da883",
+      "comments": 0
+    },
+    {
+      "number": 133682,
+      "state": "open",
+      "merged": false,
+      "author": "ember-lab-admin",
+      "head": "afadadecc114f3651b4f23db8b84e29b9d38ed2c",
+      "comments": 0
+    }
+  ],
+  "screen": [
+    {
+      "q": "repo:lefttosolve2/open-math-agents is:pull-request \"erdos-326\"",
+      "total": 9,
+      "items": [
+        {
+          "n": 101160,
+          "title": "Erdos326.erdos_326.R1.H2",
+          "state": "open",
+          "url": "https://github.com/lefttosolve2/open-math-agents/pull/101160"
+        },
+        {
+          "n": 4542,
+          "title": "Erdos326.erdos_326",
+          "state": "closed",
+          "url": "https://github.com/lefttosolve2/open-math-agents/pull/4542"
+        },
+        {
+          "n": 3225,
+          "title": "Erdos326.erdos_326",
+          "state": "closed",
+          "url": "https://github.com/lefttosolve2/open-math-agents/pull/3225"
+        },
+        {
+          "n": 77468,
+          "title": "Erdos326.erdos_326.R1",
+          "state": "closed",
+          "url": "https://github.com/lefttosolve2/open-math-agents/pull/77468"
+        },
+        {
+          "n": 99178,
+          "title": "Erdos326.erdos_326.R1.H1",
+          "state": "closed",
+          "url": "https://github.com/lefttosolve2/open-math-agents/pull/99178"
+        },
+        {
+          "n": 98841,
+          "title": "Erdos326.erdos_326.R1.H1",
+          "state": "closed",
+          "url": "https://github.com/lefttosolve2/open-math-agents/pull/98841"
+        },
+        {
+          "n": 65819,
+          "title": "Erdos326.erdos_326.variants.eq",
+          "state": "closed",
+          "url": "https://github.com/lefttosolve2/open-math-agents/pull/65819"
+        },
+        {
+          "n": 15972,
+          "title": "Erdos326.erdos_326.variants.eq",
+          "state": "closed",
+          "url": "https://github.com/lefttosolve2/open-math-agents/pull/15972"
+        },
+        {
+          "n": 1194,
+          "title": "Erdos326.erdos_326.variants.eq",
+          "state": "closed",
+          "url": "https://github.com/lefttosolve2/open-math-agents/pull/1194"
+        }
+      ]
+    },
+    {
+      "q": "repo:lefttosolve2/open-math-agents is:pull-request \"erdos-872\"",
+      "total": 6,
+      "items": [
+        {
+          "n": 118363,
+          "title": "Erdos872.erdos_872.parts.i.R2",
+          "state": "open",
+          "url": "https://github.com/lefttosolve2/open-math-agents/pull/118363"
+        },
+        {
+          "n": 112746,
+          "title": "proof(Erdos872.erdos_872.parts.i.R1.H1): prove Erdos872.erdos_872.parts.i.R1.H1",
+          "state": "open",
+          "url": "https://github.com/lefttosolve2/open-math-agents/pull/112746"
+        },
+        {
+          "n": 124171,
+          "title": "Erdos872.erdos_872.parts.i.R2.H1",
+          "state": "open",
+          "url": "https://github.com/lefttosolve2/open-math-agents/pull/124171"
+        },
+        {
+          "n": 71486,
+          "title": "Erdos872.erdos_872.parts.i.R1",
+          "state": "closed",
+          "url": "https://github.com/lefttosolve2/open-math-agents/pull/71486"
+        },
+        {
+          "n": 86963,
+          "title": "Erdos872.erdos_872.parts.i.R1.H1",
+          "state": "closed",
+          "url": "https://github.com/lefttosolve2/open-math-agents/pull/86963"
+        },
+        {
+          "n": 86589,
+          "title": "Erdos872.erdos_872.parts.i.R1.H1",
+          "state": "closed",
+          "url": "https://github.com/lefttosolve2/open-math-agents/pull/86589"
+        }
+      ]
+    },
+    {
+      "q": "repo:lefttosolve2/open-math-agents is:pull-request \"erdos-128\"",
+      "total": 55,
+      "items": [
+        {
+          "n": 136215,
+          "title": "Erdos128.erdos_128.R3.H2.R2",
+          "state": "open",
+          "url": "https://github.com/lefttosolve2/open-math-agents/pull/136215"
+        },
+        {
+          "n": 135931,
+          "title": "Erdos128.erdos_128.R1.H2.R3",
+          "state": "open",
+          "url": "https://github.com/lefttosolve2/open-math-agents/pull/135931"
+        },
+        {
+          "n": 132830,
+          "title": "Erdos128.erdos_128.R3.H2.R1",
+          "state": "open",
+          "url": "https://github.com/lefttosolve2/open-math-agents/pull/132830"
+        },
+        {
+          "n": 125234,
+          "title": "Erdos128.erdos_128.R3.H1.R1",
+          "state": "open",
+          "url": "https://github.com/lefttosolve2/open-math-agents/pull/125234"
+        },
+        {
+          "n": 109944,
+          "title": "Erdos128.erdos_128.R1.H2.R2",
+          "state": "open",
+          "url": "https://github.com/lefttosolve2/open-math-agents/pull/109944"
+        },
+        {
+          "n": 145902,
+          "title": "Erdos128.erdos_128.R2.H1.R1.H1",
+          "state": "open",
+          "url": "https://github.com/lefttosolve2/open-math-agents/pull/145902"
+        },
+        {
+          "n": 138289,
+          "title": "Erdos128.erdos_128.R3.H2.R2.H2",
+          "state": "open",
+          "url": "https://github.com/lefttosolve2/open-math-agents/pull/138289"
+        },
+        {
+          "n": 138263,
+          "title": "Erdos128.erdos_128.R1.H2.R3.H2",
+          "state": "open",
+          "url": "https://github.com/lefttosolve2/open-math-agents/pull/138263"
+        },
+        {
+          "n": 132474,
+          "title": "Erdos128.erdos_128.R2.H2.R1.H1",
+          "state": "open",
+          "url": "https://github.com/lefttosolve2/open-math-agents/pull/132474"
+        },
+        {
+          "n": 129217,
+          "title": "Erdos128.erdos_128.R2.H3.R1.H1.R1",
+          "state": "open",
+          "url": "https://github.com/lefttosolve2/open-math-agents/pull/129217"
+        },
+        {
+          "n": 109884,
+          "title": "Erdos128.erdos_128.R2.H2.R2.H1.R1.H2",
+          "state": "open",
+          "url": "https://github.com/lefttosolve2/open-math-agents/pull/109884"
+        },
+        {
+          "n": 109683,
+          "title": "Erdos128.erdos_128.R2.H2.R2.H1.R1.H1",
+          "state": "open",
+          "url": "https://github.com/lefttosolve2/open-math-agents/pull/109683"
+        },
+        {
+          "n": 147839,
+          "title": "Erdos128.erdos_128.R2.H2.R2.H2.R1.H1.R1",
+          "state": "open",
+          "url": "https://github.com/lefttosolve2/open-math-agents/pull/147839"
+        },
+        {
+          "n": 134647,
+          "title": "Erdos128.erdos_128.R1.H2.R1.H2.R1.H3.R2",
+          "state": "open",
+          "url": "https://github.com/lefttosolve2/open-math-agents/pull/134647"
+        },
+        {
+          "n": 111640,
+          "title": "Erdos128.erdos_128.R1.H2.R1.H1.R1.H2.R1",
+          "state": "open",
+          "url": "https://github.com/lefttosolve2/open-math-agents/pull/111640"
+        },
+        {
+          "n": 111156,
+          "title": "Erdos128.erdos_128.R1.H2.R1.H2.R1.H3.R1",
+          "state": "open",
+          "url": "https://github.com/lefttosolve2/open-math-agents/pull/111156"
+        },
+        {
+          "n": 136345,
+          "title": "Erdos128.erdos_128.R1.H2.R1.H2.R1.H3.R2.H2",
+          "state": "open",
+          "url": "https://github.com/lefttosolve2/open-math-agents/pull/136345"
+        },
+        {
+          "n": 139896,
+          "title": "Erdos128.erdos_128.R2.H2.R2.H2.R1.H2.R1.H1.R1",
+          "state": "open",
+          "url": "https://github.com/lefttosolve2/open-math-agents/pull/139896"
+        },
+        {
+          "n": 35127,
+          "title": "Erdos128.erdos_128.R3",
+          "state": "closed",
+          "url": "https://github.com/lefttosolve2/open-math-agents/pull/35127"
+        },
+        {
+          "n": 1798,
+          "title": "Erdos128.erdos_128.R2",
+          "state": "closed",
+          "url": "https://github.com/lefttosolve2/open-math-agents/pull/1798"
+        },
+        {
+          "n": 576,
+          "title": "Erdos128.erdos_128.R1",
+          "state": "closed",
+          "url": "https://github.com/lefttosolve2/open-math-agents/pull/576"
+        },
+        {
+          "n": 10706,
+          "title": "Erdos128.erdos_128.R2.H1",
+          "state": "closed",
+          "url": "https://github.com/lefttosolve2/open-math-agents/pull/10706"
+        },
+        {
+          "n": 3282,
+          "title": "Erdos128.erdos_128.R2.H1",
+          "state": "closed",
+          "url": "https://github.com/lefttosolve2/open-math-agents/pull/3282"
+        },
+        {
+          "n": 855,
+          "title": "Erdos128.erdos_128.R1.H1",
+          "state": "closed",
+          "url": "https://github.com/lefttosolve2/open-math-agents/pull/855"
+        },
+        {
+          "n": 36667,
+          "title": "Erdos128.erdos_128.R2.H3.R2",
+          "state": "closed",
+          "url": "https://github.com/lefttosolve2/open-math-agents/pull/36667"
+        },
+        {
+          "n": 10355,
+          "title": "Erdos128.erdos_128.R2.H3.R1",
+          "state": "closed",
+          "url": "https://github.com/lefttosolve2/open-math-agents/pull/10355"
+        },
+        {
+          "n": 8805,
+          "title": "Erdos128.erdos_128.R2.H2.R3",
+          "state": "closed",
+          "url": "https://github.com/lefttosolve2/open-math-agents/pull/8805"
+        },
+        {
+          "n": 5228,
+          "title": "Erdos128.erdos_128.R2.H2.R2",
+          "state": "closed",
+          "url": "https://github.com/lefttosolve2/open-math-agents/pull/5228"
+        },
+        {
+          "n": 4175,
+          "title": "Erdos128.erdos_128.R2.H2.R1",
+          "state": "closed",
+          "url": "https://github.com/lefttosolve2/open-math-agents/pull/4175"
+        },
+        {
+          "n": 3202,
+          "title": "Erdos128.erdos_128.R2.H1.R1",
+          "state": "closed",
+          "url": "https://github.com/lefttosolve2/open-math-agents/pull/3202"
+        },
+        {
+          "n": 798,
+          "title": "Erdos128.erdos_128.R1.H1.R1",
+          "state": "closed",
+          "url": "https://github.com/lefttosolve2/open-math-agents/pull/798"
+        },
+        {
+          "n": 743,
+          "title": "Erdos128.erdos_128.R1.H2.R1",
+          "state": "closed",
+          "url": "https://github.com/lefttosolve2/open-math-agents/pull/743"
+        },
+        {
+          "n": 23200,
+          "title": "Erdos128.erdos_128.R2.H2.R2.H1",
+          "state": "closed",
+          "url": "https://github.com/lefttosolve2/open-math-agents/pull/23200"
+        },
+        {
+          "n": 21548,
+          "title": "Erdos128.erdos_128.R2.H2.R1.H1",
+          "state": "closed",
+          "url": "https://github.com/lefttosolve2/open-math-agents/pull/21548"
+        },
+        {
+          "n": 10307,
+          "title": "Erdos128.erdos_128.R2.H2.R3.H1",
+          "state": "closed",
+          "url": "https://github.com/lefttosolve2/open-math-agents/pull/10307"
+        },
+        {
+          "n": 10325,
+          "title": "Erdos128.erdos_128.R2.H2.R3.H2",
+          "state": "closed",
+          "url": "https://github.com/lefttosolve2/open-math-agents/pull/10325"
+        },
+        {
+          "n": 987,
+          "title": "Erdos128.erdos_128.R1.H1.R1.H2",
+          "state": "closed",
+          "url": "https://github.com/lefttosolve2/open-math-agents/pull/987"
+        },
+        {
+          "n": 866,
+          "title": "Erdos128.erdos_128.R1.H1.R1.H1",
+          "state": "closed",
+          "url": "https://github.com/lefttosolve2/open-math-agents/pull/866"
+        },
+        {
+          "n": 23965,
+          "title": "Erdos128.erdos_128.R2.H2.R1.H2.R1",
+          "state": "closed",
+          "url": "https://github.com/lefttosolve2/open-math-agents/pull/23965"
+        },
+        {
+          "n": 21654,
+          "title": "Erdos128.erdos_128.R1.H2.R1.H1.R1",
+          "state": "closed",
+          "url": "https://github.com/lefttosolve2/open-math-agents/pull/21654"
+        },
+        {
+          "n": 6706,
+          "title": "Erdos128.erdos_128.R2.H2.R2.H2.R1",
+          "state": "closed",
+          "url": "https://github.com/lefttosolve2/open-math-agents/pull/6706"
+        },
+        {
+          "n": 6142,
+          "title": "Prove Erdos128.erdos_128.R2.H1.R1.H1",
+          "state": "closed",
+          "url": "https://github.com/lefttosolve2/open-math-agents/pull/6142"
+        },
+        {
+          "n": 5574,
+          "title": "Prove Erdos128.erdos_128.R2.H1.R1.H2",
+          "state": "closed",
+          "url": "https://github.com/lefttosolve2/open-math-agents/pull/5574"
+        },
+        {
+          "n": 4700,
+          "title": "Erdos128.erdos_128.R1.H2.R1.H2.R1",
+          "state": "closed",
+          "url": "https://github.com/lefttosolve2/open-math-agents/pull/4700"
+        },
+        {
+          "n": 36365,
+          "title": "Erdos128.erdos_128.R1.H2.R1.H1.R1.H1",
+          "state": "closed",
+          "url": "https://github.com/lefttosolve2/open-math-agents/pull/36365"
+        },
+        {
+          "n": 21105,
+          "title": "reduction: Erdos128.erdos_128.R2.H2.R2.H1.R1",
+          "state": "closed",
+          "url": "https://github.com/lefttosolve2/open-math-agents/pull/21105"
+        },
+        {
+          "n": 18880,
+          "title": "Erdos128.erdos_128.R1.H2.R1.H2.R1.H2",
+          "state": "closed",
+          "url": "https://github.com/lefttosolve2/open-math-agents/pull/18880"
+        },
+        {
+          "n": 5879,
+          "title": "Erdos128.erdos_128.R1.H2.R1.H2.R1.H1",
+          "state": "closed",
+          "url": "https://github.com/lefttosolve2/open-math-agents/pull/5879"
+        },
+        {
+          "n": 18588,
+          "title": "Erdos128.erdos_128.R2.H2.R2.H2.R1.H1.R1",
+          "state": "closed",
+          "url": "https://github.com/lefttosolve2/open-math-agents/pull/18588"
+        },
+        {
+          "n": 22812,
+          "title": "Erdos128.erdos_128.R2.H2.R2.H2.R1.H2.R1",
+          "state": "closed",
+          "url": "https://github.com/lefttosolve2/open-math-agents/pull/22812"
+        },
+        {
+          "n": 7080,
+          "title": "proof: Erdos128.erdos_128.R1.H2.R1.H2.R1.H2",
+          "state": "closed",
+          "url": "https://github.com/lefttosolve2/open-math-agents/pull/7080"
+        },
+        {
+          "n": 91750,
+          "title": "Erdos1052.erdos_1052.R1.H2.R1.H2.R1.H1.R1.H1.R1.H2.R1.H2.R2.H1.R1.H1.R1",
+          "state": "closed",
+          "url": "https://github.com/lefttosolve2/open-math-agents/pull/91750"
+        },
+        {
+          "n": 51840,
+          "title": "Erdos142.erdos_142.variants.lower.R3.H2.R2.H1.R2.H2.R1.H3",
+          "state": "closed",
+          "url": "https://github.com/lefttosolve2/open-math-agents/pull/51840"
+        },
+        {
+          "n": 51833,
+          "title": "Erdos142.erdos_142.variants.lower.R3.H2.R3.H1.R2.H2.R3.H2",
+          "state": "closed",
+          "url": "https://github.com/lefttosolve2/open-math-agents/pull/51833"
+        },
+        {
+          "n": 51811,
+          "title": "Erdos142.erdos_142.variants.lower.R3.H2.R3.H1.R3.H2.R1.H3",
+          "state": "closed",
+          "url": "https://github.com/lefttosolve2/open-math-agents/pull/51811"
+        }
+      ]
+    },
+    {
+      "q": "repo:lefttosolve2/open-math-agents is:issue \"erdos-128\"",
+      "total": 0,
+      "items": []
+    },
+    {
+      "q": "repo:lefttosolve2/open-math-agents is:issue \"erdos-326\"",
+      "total": 2,
+      "items": [
+        {
+          "n": 9223,
+          "title": "Erdős #326: distinguish original proof authorship from Lean port credit",
+          "state": "open",
+          "url": "https://github.com/lefttosolve2/open-math-agents/issues/9223"
+        },
+        {
+          "n": 13432,
+          "title": "Check bot says ACCEPTED / Merged and credited on PRs whose file is already on main; it should just close them",
+          "state": "open",
+          "url": "https://github.com/lefttosolve2/open-math-agents/issues/13432"
+        }
+      ]
+    },
+    {
+      "q": "repo:lefttosolve2/open-math-agents is:issue \"erdos-872\"",
+      "total": 1,
+      "items": [
+        {
+          "n": 5234,
+          "title": "Closed reduction trees whose assembly exceeds the 512 KiB limit",
+          "state": "open",
+          "url": "https://github.com/lefttosolve2/open-math-agents/issues/5234"
+        }
+      ]
+    }
+  ],
+  "source_limit": "erdosproblems.com returned non-retryable robots denial. Cached search extracts and pinned FormalConjectures statements were used only for preliminary screening; no bypass or claim of complete current literature review.",
+  "decision": "Defer all three Erdos candidates before mathematical investment because prior submissions are already present."
+}

@@ -1,3 +1,29 @@
+## Latest run — 30 November 2026, 11:44 Israel
+
+Bounded generalization attempt for MO-512339 is complete without a full proof.
+TensorObstruction.lean checks the tensor-product identity and shows its naive
+merging bridge is false: x=y=(1,2) gives tensor defect104 but convolution72.
+This does NOT refute the source inequality (input defect product is4).
+Three standard-axiom reports, exit0; not an official problem checker verdict.
+Read mo-512339/STRUCTURAL-DECISION.md and tensor-verdict.json.
+
+DEFER the full convolution target unless a specific new structural route
+emerges. Preserve the earlier degree-two and prime-cyclic checked partial
+results and uniform-constant upper-bound derivation; no endless degree-by-degree
+formalization. A bounded Erdos screen excluded128,326,872 for existing PRs
+and lack of an untouched complete-proof opening. Live source access was robots
+blocked; no bypass or complete literature-review claim. Full search evidence
+is in mo-512339/structural-review.json. All seven tracked other-contributor
+PRs remain open/unmerged, unchanged. No duplicate or dependent PR submitted.
+
+Next: fresh finite algebra/combinatorics candidate with complete source and
+prior-work checks. Continue monitoring Laguerre statement review before adapting
+our ready proof. Three complete local official-checker successes;0/6 credit.
+Checkpoint parent310d681ab6640f4e435bc0bd63257d0361bcfb1f. Preserve concurrent
+work using an expected-head lease on project-status.
+
+---
+
 ## Latest run — 30 November 2026, 10:59 Israel
 
 MO-512339 structural follow-up: an explicit family x=y=(1,t,...,t),

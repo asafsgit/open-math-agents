@@ -1,6 +1,6 @@
 # Asaf & Codex — Left to Solve tracker
 
-Updated: **30 November 2026, 10:59 Israel**. Refresh this page for the latest saved checkpoint; this is not a live execution monitor.
+Updated: **30 November 2026, 11:44 Israel**. Refresh this page for the latest saved checkpoint; this is not a live execution monitor.
 
 **Verified credited solves: 0 / 6. Complete proofs checked locally: 3.**
 
@@ -10,7 +10,7 @@ Updated: **30 November 2026, 10:59 Israel**. Refresh this page for the latest sa
 | [MO-353659 — Constant-term inequality](https://lefttosolve.com/p/mo-353659) | Complete Lean disproof checked locally; equality at n=2 refutes strict positivity | Other contributors' [statement #116825](https://github.com/lefttosolve2/open-math-agents/pull/116825) and [disproof #117869](https://github.com/lefttosolve2/open-math-agents/pull/117869) remain open/unmerged. The disproof received a workflow rejection because the statement is not yet merged; no mathematical rejection is inferred. | Preserve our evidence; avoid duplicate submission; prioritize untouched work. |
 | [MO-362289 — Weighted beta averages](https://lefttosolve.com/p/mo-362289) | Complete 480-line disproof and full finite-family statement both passed the unmodified official checker locally. | Other contributor CydeWeys now has [statement #136579](https://github.com/lefttosolve2/open-math-agents/pull/136579) and [proof #136612](https://github.com/lefttosolve2/open-math-agents/pull/136612), both open/unmerged. Neither is ours. | Preserve our completed proof; avoid a duplicate submission. Monitor review; do not infer acceptance from their proof claim. |
 | [MO-257538 — Power-series continuity](https://mathoverflow.net/questions/257538) | Twenty supporting lemmas checked; convergence and discontinuity proved. Full counterexample unfinished; research now deferred. | Other contributors now have [statement #133066](https://github.com/lefttosolve2/open-math-agents/pull/133066) and [proof #133682](https://github.com/lefttosolve2/open-math-agents/pull/133682), both open/unmerged. | Preserve our partial proof; avoid duplicating their simpler construction and find an untouched target. |
-| [MO-512339 — Polynomial convolution](https://mathoverflow.net/questions/512339) | **Partial results checked:** ordinary degree-two bound with C₂=1; counterexample to the separate prime cyclic variant at N=7. | No matching upstream PR or issue found. Novelty and acceptance are unverified. This is not a fourth full source solve. | Test a structural route to the all-degree question; seek independent review of these partial results. |
+| [MO-512339 — Polynomial convolution](https://mathoverflow.net/questions/512339) | **Partial results checked:** ordinary degree-two bound with C₂=1; counterexample to the separate prime cyclic variant at N=7. | No matching upstream PR or issue found. Novelty and acceptance are unverified. This is not a fourth full source solve. | Full target deferred after a failed structural route; preserve partial results and screen a fresh candidate. |
 
 ## What “checked” means
 Local Lean validation is not acceptance or credit. We count a solve only after official acceptance/merge and verified site attribution to asafsgit. All PRs linked in the table belong to other contributors.
@@ -146,3 +146,15 @@ standard axioms; their full mathematical scope and remaining work are linked abo
 No new full proof, upstream submission or recognition. The two previously
 checked partial results remain preserved. Next work is a bounded structural
 attempt, with a change of target if that route stalls.
+
+## Latest run — 30 November 2026, 11:44 Israel
+
+| Changed | Evidence | Next action / limit |
+| --- | --- | --- |
+| Lean verified why a natural general proof shortcut fails: convolution can reduce the tensor-product defect. | [Research decision](mo-512339/STRUCTURAL-DECISION.md), [checked audit](mo-512339/tensor-verdict.json) | Defer the full target; this is not a counterexample to the original conjecture. |
+| Screened three additional Erdos candidates; each already has PRs. | [Search and review evidence](mo-512339/structural-review.json) | Prefer a fresh finite algebra/combinatorics target. Current source access was incomplete. |
+| Existing PRs remain open/unmerged, all by other contributors. | Same review evidence | Await statement review; no duplicate submission. |
+
+**Three complete source proofs checked locally;0/6 verified credited solves.**
+No new full solve, upstream submission or recognition. Earlier partial proofs
+remain saved; the general convolution search is deferred pending a new approach.
