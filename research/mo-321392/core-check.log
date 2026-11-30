@@ -1,0 +1,4 @@
+'MO321392.fixed_two' depends on axioms: [propext, Quot.sound]
+'MO321392.greatest_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO321392.values' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO321392.primes' depends on axioms: [propext, Classical.choice, Quot.sound]

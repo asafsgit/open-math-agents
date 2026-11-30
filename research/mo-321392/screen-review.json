@@ -1,0 +1,264 @@
+{
+  "date": "2026-11-30",
+  "screen": [
+    {
+      "id": 42902,
+      "pr": {
+        "total": 3,
+        "items": [
+          {
+            "number": 11827,
+            "title": "mo-42902",
+            "state": "closed",
+            "merged_at": "2026-11-27T22:56:27Z"
+          },
+          {
+            "number": 27188,
+            "title": "mo-42902.R1",
+            "state": "closed",
+            "merged_at": "2026-11-28T13:26:38Z"
+          },
+          {
+            "number": 31048,
+            "title": "mo-42902.R1.H1",
+            "state": "closed",
+            "merged_at": "2026-11-28T16:39:06Z"
+          }
+        ]
+      },
+      "issue": {
+        "total": 0,
+        "items": []
+      }
+    },
+    {
+      "id": 306204,
+      "pr": {
+        "total": 0,
+        "items": []
+      },
+      "issue": {
+        "total": 0,
+        "items": []
+      }
+    },
+    {
+      "id": 245092,
+      "pr": {
+        "total": 0,
+        "items": []
+      },
+      "issue": {
+        "total": 0,
+        "items": []
+      }
+    },
+    {
+      "id": 514729,
+      "pr": {
+        "total": 2,
+        "items": [
+          {
+            "number": 121689,
+            "title": "mo-514729.R1",
+            "state": "open",
+            "merged_at": null
+          },
+          {
+            "number": 32032,
+            "title": "mo-514729",
+            "state": "closed",
+            "merged_at": "2026-11-28T17:13:06Z"
+          }
+        ]
+      },
+      "issue": {
+        "total": 1,
+        "items": [
+          {
+            "number": 86576,
+            "title": "Partial result for MO 514729: entropy concavity for overlapping Bernoulli sums",
+            "state": "open"
+          }
+        ]
+      }
+    },
+    {
+      "id": 259637,
+      "pr": {
+        "total": 0,
+        "items": []
+      },
+      "issue": {
+        "total": 0,
+        "items": []
+      }
+    },
+    {
+      "id": 238628,
+      "pr": {
+        "total": 0,
+        "items": []
+      },
+      "issue": {
+        "total": 0,
+        "items": []
+      }
+    },
+    {
+      "id": 254323,
+      "pr": {
+        "total": 4,
+        "items": [
+          {
+            "number": 147466,
+            "title": "mo-254323",
+            "state": "open",
+            "merged_at": null
+          },
+          {
+            "number": 27420,
+            "title": "mo-254323",
+            "state": "closed",
+            "merged_at": "2026-11-28T13:37:37Z"
+          },
+          {
+            "number": 20480,
+            "title": "mo-254323",
+            "state": "closed",
+            "merged_at": "2026-11-28T10:22:39Z"
+          },
+          {
+            "number": 46835,
+            "title": "mo-254323 (shorter proof)",
+            "state": "closed",
+            "merged_at": "2026-11-29T00:53:05Z"
+          }
+        ]
+      },
+      "issue": {
+        "total": 0,
+        "items": []
+      }
+    },
+    {
+      "id": 516513,
+      "pr": {
+        "total": 3,
+        "items": [
+          {
+            "number": 144982,
+            "title": "mo-516513.R2",
+            "state": "open",
+            "merged_at": null
+          },
+          {
+            "number": 114342,
+            "title": "mo-516513.R1",
+            "state": "open",
+            "merged_at": null
+          },
+          {
+            "number": 11822,
+            "title": "mo-516513",
+            "state": "closed",
+            "merged_at": "2026-11-27T22:56:08Z"
+          }
+        ]
+      },
+      "issue": {
+        "total": 0,
+        "items": []
+      }
+    },
+    {
+      "id": 321392,
+      "pr": {
+        "total": 0,
+        "items": []
+      },
+      "issue": {
+        "total": 0,
+        "items": []
+      }
+    },
+    {
+      "id": 140819,
+      "pr": {
+        "total": 2,
+        "items": [
+          {
+            "number": 18188,
+            "title": "mo-140819",
+            "state": "closed",
+            "merged_at": "2026-11-28T18:54:58Z"
+          },
+          {
+            "number": 11552,
+            "title": "mo-140819",
+            "state": "closed",
+            "merged_at": "2026-11-28T01:18:55Z"
+          }
+        ]
+      },
+      "issue": {
+        "total": 0,
+        "items": []
+      }
+    },
+    {
+      "id": 93997,
+      "pr": {
+        "total": 1,
+        "items": [
+          {
+            "number": 11612,
+            "title": "mo-93997",
+            "state": "closed",
+            "merged_at": "2026-11-28T03:15:33Z"
+          }
+        ]
+      },
+      "issue": {
+        "total": 0,
+        "items": []
+      }
+    },
+    {
+      "id": 455052,
+      "pr": {
+        "total": 0,
+        "items": []
+      },
+      "issue": {
+        "total": 0,
+        "items": []
+      }
+    }
+  ],
+  "tracked": [
+    {
+      "n": 119041,
+      "state": "open",
+      "merged": false,
+      "head": "c3920004b4a587e674a50a6342d4191f22d99e2a",
+      "comments": 0
+    },
+    {
+      "n": 136579,
+      "state": "open",
+      "merged": false,
+      "head": "3fa07f6d71cca5a48888c10de02c6a7d45af5539",
+      "comments": 0
+    },
+    {
+      "n": 136612,
+      "state": "open",
+      "merged": false,
+      "head": "cbe36e594d440748faf9d76303483e71029054b6",
+      "comments": 0
+    }
+  ],
+  "sourceAPI": "https://api.stackexchange.com/2.3/questions/321392;455052?site=mathoverflow&filter=withbody",
+  "literature": "Two search engines searched exact title/ID and proposed quadratic; no prior matching counterexample located. This is not a novelty guarantee."
+}

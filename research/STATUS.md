@@ -1,3 +1,21 @@
+## Latest run — 30 November 2026, 12:40 Israel
+
+New priority MO-321392: concrete disproof f=X(3X+7), primitive reducible degree2,
+greatest fixed divisor2, normalized values3,5,13 at -3,1,2. Core.lean checks
+the fixed divisor and prime evaluations with standard axioms. Full polynomial
+bridges, universal source statement and official checker remain unfinished.
+Read mo-321392/STATUS.md. COMPLETE THIS ROUTE next, before further screening.
+No matching all-state PR/issue; source has0answers,2comments read. No prior
+matching counterexample located by bounded search; novelty remains unverified.
+
+Twelve candidates screened: six have prior PRs, four have accepted source
+answers despite no PR, Rowland455052 is broad and deferred,321392 selected.
+Laguerre119041 and beta136579/136612 remain others' open/unmerged PRs, sameheads.
+No duplicate submission, no new full-checker success or credit. Counts3 local,0/6.
+Save with expected-head lease from2c17303be08fbf35fb96f7835bb48efc7419f8b3.
+
+---
+
 ## Latest run — 30 November 2026, 11:44 Israel
 
 Bounded generalization attempt for MO-512339 is complete without a full proof.

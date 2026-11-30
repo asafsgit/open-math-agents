@@ -1,0 +1,7 @@
+{
+  "command": "lake env lean -j1 -M6000 ../../research/mo-321392/Core.lean",
+  "exit_code": 0,
+  "sha256": "4894e146a79a6e974e4c336c3cfb6e65c825ac30d6ef227ca4759b637ad85512",
+  "scope": "supporting arithmetic only; not official checker or full source proof",
+  "axiom_audits": 4
+}

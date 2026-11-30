@@ -1,11 +1,12 @@
 # Asaf & Codex — Left to Solve tracker
 
-Updated: **30 November 2026, 11:44 Israel**. Refresh this page for the latest saved checkpoint; this is not a live execution monitor.
+Updated: **30 November 2026, 12:40 Israel**. Refresh this page for the latest saved checkpoint; this is not a live execution monitor.
 
 **Verified credited solves: 0 / 6. Complete proofs checked locally: 3.**
 
 | Problem | Our work | Official submission/review | Next step |
 | --- | --- | --- | --- |
+| [MO-321392 — Polynomial prime-value test](https://mathoverflow.net/questions/321392) | New explicit counterexample: X(3X+7)/2 takes three distinct primes despite reducible degree-two numerator. Arithmetic checked in Lean; full source proof pending. | No matching PR or issue found; nothing submitted. | Finish polynomial bridges and faithful statement, run official checker, then statement-only submission. |
 | [MO-427112 — Laguerre integral](https://lefttosolve.com/p/mo-427112) | Complete Lean proof, locally checked; covers real k ≥ n and positive n | [Statement PR #119041](https://github.com/lefttosolve2/open-math-agents/pull/119041), by SudharsanAnimations, open and unmerged when checked. This is not our PR. | Await statement review; adapt our ready proof to the actual merged definitions, recheck, then submit a separate proof PR. |
 | [MO-353659 — Constant-term inequality](https://lefttosolve.com/p/mo-353659) | Complete Lean disproof checked locally; equality at n=2 refutes strict positivity | Other contributors' [statement #116825](https://github.com/lefttosolve2/open-math-agents/pull/116825) and [disproof #117869](https://github.com/lefttosolve2/open-math-agents/pull/117869) remain open/unmerged. The disproof received a workflow rejection because the statement is not yet merged; no mathematical rejection is inferred. | Preserve our evidence; avoid duplicate submission; prioritize untouched work. |
 | [MO-362289 — Weighted beta averages](https://lefttosolve.com/p/mo-362289) | Complete 480-line disproof and full finite-family statement both passed the unmodified official checker locally. | Other contributor CydeWeys now has [statement #136579](https://github.com/lefttosolve2/open-math-agents/pull/136579) and [proof #136612](https://github.com/lefttosolve2/open-math-agents/pull/136612), both open/unmerged. Neither is ours. | Preserve our completed proof; avoid a duplicate submission. Monitor review; do not infer acceptance from their proof claim. |
@@ -158,3 +159,12 @@ attempt, with a change of target if that route stalls.
 **Three complete source proofs checked locally;0/6 verified credited solves.**
 No new full solve, upstream submission or recognition. Earlier partial proofs
 remain saved; the general convolution search is deferred pending a new approach.
+
+## 30 November 2026, 12:40 Israel
+
+Found a concrete new candidate after screening twelve questions. Six already had
+PRs; four others had accepted source answers. MO-321392 has an explicit
+counterexample with checked arithmetic; [research notes](mo-321392/STATUS.md)
+explain the remaining formalization and [audit](mo-321392/core-check.log).
+No novelty/acceptance claim. Three monitored other-contributor PRs are unchanged.
+Next: complete this counterexample against the actual universal source statement.
