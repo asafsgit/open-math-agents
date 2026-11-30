@@ -1,3 +1,36 @@
+## Update — 30 November 2026, 13:55 Israel
+
+COMPLETE DIRECT LEAN DISPROOF: proofs/mo-321392.lean compiles against the
+faithful universal biconditional in statements/mo-321392.lean. OMA.disproof
+uses only propext, Classical.choice, Quot.sound. It includes degree2,
+coprime coefficients, nonirreducibility, exact fixed divisor2 and the finite
+set {-3,1,2} of prime-producing arguments. No source main axiom is used.
+See full-check.log and full-verdict.json. The arithmetic Core.lean is historical
+support; the assembled proof is now complete.
+
+IMPORTANT ELIGIBILITY CORRECTION: this ID appeared in data/sources/stackexchange.json,
+a source archive, but is NOT a registered Left to Solve problem. The unmodified
+checker rejects both files before compilation: statement ID not waiting for
+formalization; proof unknown problem/step. Fresh upstream extra2 (22648 rows)
+and extra3 (35608 rows) also contain no exact ID. extra.json has no match.
+This is NOT a fourth official-checker success and must not be counted as credit.
+We did not alter the catalog/checker to manufacture acceptance. No upstream
+PR or informal issue was posted. No external publication/novelty claim.
+
+Research is preserved; defer platform submission unless the problem is registered
+through an authorized official route. Next target MUST be selected from actual
+catalog/extra rows and pass catalog eligibility before mathematical investment,
+then full source/prior-work/PR checks. Do not select from source archive alone.
+Current join.txt URL returned403; read current upstream lib/join.ts instead.
+Statement human review/merge still precedes proof submission. Use Mathlib's
+Primitive definition if preparing a future submission, proving equivalence with
+the explicit common-divisor predicate used here.
+Laguerre statement119041 remains other contributor's open/unmerged PR, unchanged.
+Counts:3 complete official-checker successes;1 additional complete direct-Lean
+source disproof outside catalog;0/6 credited solves.
+
+---
+
 # MO-321392 — 30 November 2026, 12:40 Israel
 
 Owner Asaf Steier/asafsgit; research and Lean assistance OpenAI Codex (GPT-6).

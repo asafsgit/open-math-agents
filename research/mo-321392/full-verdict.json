@@ -1,0 +1,17 @@
+{
+  "date": "2026-11-30",
+  "lean_exit_code": 0,
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "proof_sha256": "a01409e313d821c51a6c2c0397ccd7c6186caa53ba9829ffebe46f8273e170d1",
+  "official_checker": "rejected: unknown catalog ID",
+  "catalog_live_counts": {
+    "extra2": 22648,
+    "extra3": 35608
+  },
+  "catalog_exact_matches": 0,
+  "eligible_submission": false
+}

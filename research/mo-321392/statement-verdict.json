@@ -1,0 +1,1 @@
+{"file": "statements/mo-321392.lean", "type": "statement", "problem": "mo-321392", "ok": false, "errors": ["mo-321392 is not a problem waiting for a statement"], "verdict": "rejected", "reason": "lint: mo-321392 is not a problem waiting for a statement", "log": ""}
