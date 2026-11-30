@@ -1,0 +1,365 @@
+import took 1.13s
+ring took 236ms
+share common exprs took 128ms
+type checking took 148ms
+ring took 269ms
+share common exprs took 131ms
+type checking took 174ms
+tactic execution of Lean.Parser.Tactic.refine took 813ms
+ring took 1.24s
+tactic execution of Lean.Parser.Tactic.case took 134ms
+interpretation of Mathlib.Meta.Positivity.evalAdd._lam_0._boxed took 11.2s
+share common exprs took 1.09s
+process pre-definitions took 437ms
+elaboration took 526ms
+type checking took 1.7s
+linting took 1.6s
+'MO512339DegreeTwo.cone_012_012' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 223ms
+tactic execution of Lean.Parser.Tactic.refine took 653ms
+ring took 1.3s
+tactic execution of Lean.Parser.Tactic.case took 132ms
+interpretation of Mathlib.Meta.Positivity.evalAdd._lam_0._boxed took 10.9s
+share common exprs took 1.29s
+process pre-definitions took 669ms
+elaboration took 618ms
+type checking took 2.07s
+linting took 1.93s
+'MO512339DegreeTwo.cone_012_021' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 243ms
+tactic execution of Lean.Parser.Tactic.refine took 1.18s
+ring took 1.19s
+tactic execution of Lean.Parser.Tactic.case took 227ms
+interpretation of Mathlib.Meta.Positivity.evalAdd._lam_0._boxed took 14.3s
+share common exprs took 1.09s
+process pre-definitions took 589ms
+elaboration took 550ms
+type checking took 2.41s
+linting took 1.58s
+'MO512339DegreeTwo.cone_012_102' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 418ms
+tactic execution of Lean.Parser.Tactic.refine took 811ms
+ring took 1.34s
+tactic execution of Lean.Parser.Tactic.case took 126ms
+interpretation of Mathlib.Meta.Positivity.evalAdd._lam_0._boxed took 12s
+share common exprs took 1.36s
+process pre-definitions took 583ms
+elaboration took 718ms
+type checking took 1.9s
+linting took 1.62s
+'MO512339DegreeTwo.cone_012_120' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 249ms
+typeclass inference of HPow took 128ms
+tactic execution of Lean.Parser.Tactic.refine took 836ms
+ring took 1.68s
+tactic execution of Lean.Parser.Tactic.case took 175ms
+interpretation of Mathlib.Meta.Positivity.evalAdd._lam_0._boxed took 11.9s
+share common exprs took 1.18s
+process pre-definitions took 534ms
+elaboration took 695ms
+type checking took 2s
+linting took 1.98s
+'MO512339DegreeTwo.cone_012_201' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 283ms
+tactic execution of Lean.Parser.Tactic.refine took 695ms
+ring took 1.62s
+tactic execution of Lean.Parser.Tactic.case took 168ms
+interpretation of Mathlib.Meta.Positivity.evalAdd._lam_0._boxed took 12.7s
+share common exprs took 1.26s
+process pre-definitions took 574ms
+elaboration took 692ms
+type checking took 2.26s
+linting took 1.96s
+'MO512339DegreeTwo.cone_012_210' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 289ms
+tactic execution of Lean.Parser.Tactic.refine took 752ms
+ring took 1.48s
+tactic execution of Lean.Parser.Tactic.case took 138ms
+interpretation of Mathlib.Meta.Positivity.evalAdd._lam_0._boxed took 12.2s
+share common exprs took 1.47s
+process pre-definitions took 675ms
+elaboration took 1.03s
+type checking took 2.11s
+linting took 2.37s
+'MO512339DegreeTwo.cone_021_021' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 261ms
+tactic execution of Lean.Parser.Tactic.refine took 988ms
+ring took 2s
+tactic execution of Lean.Parser.Tactic.case took 168ms
+interpretation of Mathlib.Meta.Positivity.evalAdd._lam_0._boxed took 12.6s
+share common exprs took 1.79s
+process pre-definitions took 822ms
+elaboration took 933ms
+type checking took 3s
+linting took 2.47s
+tactic execution of Lean.Parser.Tactic.refine took 896ms
+ring took 1.32s
+tactic execution of Lean.Parser.Tactic.case took 154ms
+interpretation of Mathlib.Meta.Positivity.evalAdd._lam_0._boxed took 10.9s
+share common exprs took 1.31s
+process pre-definitions took 700ms
+elaboration took 677ms
+type checking took 2.18s
+linting took 1.6s
+../../research/mo-512339/DegreeTwo.lean:60:26: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+../../research/mo-512339/DegreeTwo.lean:60:38: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+../../research/mo-512339/DegreeTwo.lean:62:26: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'MO512339DegreeTwo.cone_021_102' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 780ms
+tactic execution of Lean.Parser.Tactic.refine took 785ms
+ring took 2.14s
+tactic execution of Lean.Parser.Tactic.case took 185ms
+interpretation of Mathlib.Meta.Positivity.evalAdd._lam_0._boxed took 12.9s
+share common exprs took 1.78s
+process pre-definitions took 941ms
+elaboration took 1.14s
+type checking took 2.62s
+linting took 2.36s
+tactic execution of Lean.Parser.Tactic.refine took 1.18s
+ring took 1.63s
+tactic execution of Lean.Parser.Tactic.case took 256ms
+typeclass inference of LT took 110ms
+interpretation of Mathlib.Meta.Positivity.evalAdd._lam_0._boxed took 13.6s
+share common exprs took 1.23s
+process pre-definitions took 579ms
+elaboration took 670ms
+type checking took 2.19s
+linting took 1.88s
+../../research/mo-512339/DegreeTwo.lean:75:26: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+../../research/mo-512339/DegreeTwo.lean:75:38: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+../../research/mo-512339/DegreeTwo.lean:77:26: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'MO512339DegreeTwo.cone_021_120' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 752ms
+tactic execution of Lean.Parser.Tactic.refine took 780ms
+ring took 2.24s
+tactic execution of Lean.Parser.Tactic.case took 152ms
+interpretation of Mathlib.Meta.Positivity.evalAdd._lam_0._boxed took 13.1s
+share common exprs took 1.37s
+process pre-definitions took 612ms
+elaboration took 744ms
+type checking took 2.04s
+linting took 1.93s
+'MO512339DegreeTwo.cone_021_201' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 252ms
+tactic execution of Lean.Parser.Tactic.refine took 770ms
+ring took 1.4s
+tactic execution of Lean.Parser.Tactic.case took 137ms
+interpretation of Mathlib.Meta.Positivity.evalAdd._lam_0._boxed took 12.9s
+share common exprs took 1.46s
+process pre-definitions took 603ms
+elaboration took 902ms
+type checking took 1.91s
+linting took 1.98s
+'MO512339DegreeTwo.cone_102_102' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 247ms
+tactic execution of Lean.Parser.Tactic.refine took 892ms
+ring took 1.75s
+tactic execution of Lean.Parser.Tactic.case took 159ms
+interpretation of Mathlib.Meta.Positivity.evalAdd._lam_0._boxed took 11.2s
+share common exprs took 1.37s
+process pre-definitions took 650ms
+elaboration took 842ms
+type checking took 2.14s
+linting took 1.88s
+'MO512339DegreeTwo.cone_102_120' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 583ms
+'MO512339DegreeTwo.cone_021_012' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 309ms
+'MO512339DegreeTwo.cone_021_210' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 323ms
+'MO512339DegreeTwo.cone_102_012' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 310ms
+'MO512339DegreeTwo.cone_102_021' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 755ms
+'MO512339DegreeTwo.cone_102_201' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 771ms
+'MO512339DegreeTwo.cone_102_210' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 285ms
+'MO512339DegreeTwo.cone_120_012' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 310ms
+'MO512339DegreeTwo.cone_120_021' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 763ms
+'MO512339DegreeTwo.cone_120_102' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 296ms
+'MO512339DegreeTwo.cone_120_120' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 252ms
+'MO512339DegreeTwo.cone_120_201' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 661ms
+'MO512339DegreeTwo.cone_120_210' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 237ms
+'MO512339DegreeTwo.cone_201_012' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 301ms
+'MO512339DegreeTwo.cone_201_021' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 287ms
+'MO512339DegreeTwo.cone_201_102' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 684ms
+'MO512339DegreeTwo.cone_201_120' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 663ms
+'MO512339DegreeTwo.cone_201_201' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 290ms
+'MO512339DegreeTwo.cone_201_210' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 264ms
+'MO512339DegreeTwo.cone_210_012' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 316ms
+'MO512339DegreeTwo.cone_210_021' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 269ms
+'MO512339DegreeTwo.cone_210_102' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 247ms
+'MO512339DegreeTwo.cone_210_120' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 217ms
+'MO512339DegreeTwo.cone_210_201' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 276ms
+'MO512339DegreeTwo.cone_210_210' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 270ms
+../../research/mo-512339/DegreeTwo.lean:196:32: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+../../research/mo-512339/DegreeTwo.lean:199:34: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+../../research/mo-512339/DegreeTwo.lean:201:34: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+../../research/mo-512339/DegreeTwo.lean:204:32: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+../../research/mo-512339/DegreeTwo.lean:207:34: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+../../research/mo-512339/DegreeTwo.lean:209:34: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+../../research/mo-512339/DegreeTwo.lean:214:34: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+../../research/mo-512339/DegreeTwo.lean:217:36: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+../../research/mo-512339/DegreeTwo.lean:219:36: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+../../research/mo-512339/DegreeTwo.lean:222:34: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+../../research/mo-512339/DegreeTwo.lean:225:36: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+../../research/mo-512339/DegreeTwo.lean:227:36: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+../../research/mo-512339/DegreeTwo.lean:231:34: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+../../research/mo-512339/DegreeTwo.lean:234:36: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+../../research/mo-512339/DegreeTwo.lean:236:36: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+../../research/mo-512339/DegreeTwo.lean:239:34: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+../../research/mo-512339/DegreeTwo.lean:242:36: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+../../research/mo-512339/DegreeTwo.lean:244:36: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+../../research/mo-512339/DegreeTwo.lean:249:32: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+../../research/mo-512339/DegreeTwo.lean:252:34: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+../../research/mo-512339/DegreeTwo.lean:254:34: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+../../research/mo-512339/DegreeTwo.lean:257:32: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+../../research/mo-512339/DegreeTwo.lean:260:34: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+../../research/mo-512339/DegreeTwo.lean:262:34: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+../../research/mo-512339/DegreeTwo.lean:267:34: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+../../research/mo-512339/DegreeTwo.lean:270:36: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+../../research/mo-512339/DegreeTwo.lean:272:36: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+../../research/mo-512339/DegreeTwo.lean:275:34: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+../../research/mo-512339/DegreeTwo.lean:278:36: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+../../research/mo-512339/DegreeTwo.lean:280:36: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+../../research/mo-512339/DegreeTwo.lean:284:34: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+../../research/mo-512339/DegreeTwo.lean:287:36: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+../../research/mo-512339/DegreeTwo.lean:289:36: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+../../research/mo-512339/DegreeTwo.lean:292:34: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+../../research/mo-512339/DegreeTwo.lean:295:36: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+../../research/mo-512339/DegreeTwo.lean:297:36: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'MO512339DegreeTwo.degree_two_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 4.2s
+'MO512339DegreeTwo.degree_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+elaboration took 4.31s
+'MO512339DegreeTwo.f3_moments' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO512339DegreeTwo.f5_moments' depends on axioms: [propext, Classical.choice, Quot.sound]
+cumulative profiling times:
+	attribute application 0.801ms
+	blocked (unaccounted) 477s
+	compilation (IR) 0.531ms
+	compilation (LCNF base) 6.78ms
+	compilation (LCNF impure) 0.984ms
+	compilation (LCNF mono) 2.92ms
+	elaboration 33.9s
+	fix level params 947ms
+	import 1.13s
+	initialization 40.7ms
+	instantiate metavars 29.5ms
+	interpretation 177s
+	let-to-have transformation 1.05ms
+	linting 27.3s
+	module linting 0.0049ms
+	norm_num 4.03s
+	overlappingInstancesLinter 54.9ms
+	parsing 140ms
+	process pre-definitions 9.08s
+	ring 23.1s
+	share common exprs 19.4s
+	tactic execution 15.3s
+	tacticAnalysis 429ms
+	type checking 30.9s
+	typeclass inference 159s

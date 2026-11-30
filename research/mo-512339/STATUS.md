@@ -1,3 +1,84 @@
+# MO-512339 research — 30 November 2026, 10:37 Israel
+
+Two complete partial results now pass Lean 4.33.1 with only propext,
+Classical.choice and Quot.sound. Neither is the full original all-degree
+ordinary-convolution target, an official checker submission, or credited solve.
+
+1. `DegreeTwo.lean`, theorem `degree_two`: for all six nonnegative real inputs,
+   F(x*y) >= F(x)F(y) for ordinary convolution of two length-three vectors.
+   Thus C_2=1 works, including zeros and equality boundaries. The final module
+   covers all 36 order pairs using 12 symmetry representatives and 14 leaf
+   certificates. The audit has 40 standard-axiom reports, exit0, about8m24s.
+   See degree-two-check.log, degree-two-verdict.json and DEGREE-TWO-NOTE.md.
+2. `PrimeCyclic.lean`, theorem `no_prime7_constant`: the prime-modulus extension
+   raised in the source comments is false already at n=2,N=7. A root u in (1,2)
+   of u^3-u^2-2u+1 gives x=(1,u,1) and an explicit positive seven-entry y;
+   the cyclic convolution is constant, F(x)>0, F(y)=686. The complete finite
+   convolution bridge, root existence and primality/size conditions are checked.
+   Eight axiom reports, exit0, about10s. See prime-cyclic-check.log,
+   prime-cyclic-verdict.json and PRIME-CYCLIC-NOTE.md.
+
+These are checked results about subquestions. Their originality has NOT
+been established. Do not claim new mathematics, public
+acceptance, a fourth full source solve, or credit from these local results.
+The unrestricted cyclic version already has ArchiMa's answer; the ordinary
+version and its quantification over all degrees remain unresolved here.
+
+## Reproduce
+
+Use the existing pinned `.oma/formal-conjectures` checkout at
+9097e2f90e66d2f6244209cb1c07f7120d17ec53 (Lean4.33.1).
+Run `bash research/mo-512339/check-support.sh` for degree one, degree two and
+the prime cyclic module. Single-threaded Lean and a memory allowance are used
+because earlier parallel validation exhausted this environment's memory.
+This is research-module validation, not unmodified tools/check.sh acceptance
+of the full original problem. The three old complete source proofs retain
+those earlier official-checker-local verdicts separately.
+
+Exact certificate search is reproduced by order-cones.py, sos-probe.py and
+split-sos-probe.py. Their JSON files are consumed by generate-degree-two.py.
+The LP is only a search aid: rational residual coefficients and identities
+are checked exactly, then independently by Lean. The final generator uses
+Horner form and symmetry to reduce proof size. Regeneration in a separate
+temporary directory reproduced the checked file byte-for-byte; see
+generation-check.json. No floating-point assumption,
+sorry, native_decide or extra axiom enters the resulting theorems.
+
+## Submission and literature checks
+
+Fresh exact-ID searches across all-state PRs and issues found no MO-512339
+submission. The original question, answer and comments were reread. A bounded
+primary-source literature screen is recorded in the two notes. Existing
+trinomial-factor fairness claims are not quantitative bounds and are not used
+as proof dependencies. Literature/priority review remains incomplete.
+
+All seven tracked other-contributor PRs remain open/unmerged:
+119041,116825,117869,136579,136612,133066,133682. None is asafsgit's submission
+or credit. Their heads/owners and search evidence are in review-2026-11-30.json.
+No duplicate PR, informal issue, or MathOverflow post was created. No repeated
+unchanged failed submission-access attempt was made.
+
+## Next bounded work
+
+- Seek a structural lemma that could extend the ordinary bound beyond fixed
+  degrees, or a concrete boundary counterexample family. A limited n=3 screen
+  may test that route; do not spend successive runs merely enumerating degrees
+  without a defensible path to the full source target.
+- Obtain independent literature/mathematical review of the degree-two bound
+  and prime cyclic construction before claiming novelty or recognition.
+- Monitor actual statement review/merge, particularly Laguerre PR119041. Its
+  explicit factorial-sum/natural-k formulation differs from our recurrence/
+  real-k proof; adapt and recheck only against the actual merged statement.
+- Continue the untouched-candidate search, including a bounded Erdős screen
+  when choosing another target. Preserve precise human/AI attribution.
+
+Counts remain **three full source proofs checked locally, 0/6 verified
+credited solves**, with no upstream PR from our prepared work.
+
+---
+
+Historical prior research snapshot:
+
 # MO-512339 research — 30 November 2026, 09:14 Israel
 
 Source: https://mathoverflow.net/questions/512339

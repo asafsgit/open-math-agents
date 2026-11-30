@@ -1,0 +1,18 @@
+../../research/mo-512339/PrimeCyclic.lean:33:27: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+../../research/mo-512339/PrimeCyclic.lean:79:11: warning: This simp argument is unused:
+  Fin.sum_univ_succ
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [F]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'MO512339PrimeCyclic.modulus_conditions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO512339PrimeCyclic.cyclic_eq_convolution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO512339PrimeCyclic.no_prime7_constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO512339PrimeCyclic.root_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO512339PrimeCyclic.cyclic_constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO512339PrimeCyclic.F_y' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO512339PrimeCyclic.F_cyclic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO512339PrimeCyclic.prime_cyclic_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]

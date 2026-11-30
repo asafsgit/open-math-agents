@@ -1,6 +1,6 @@
 # Asaf & Codex — Left to Solve tracker
 
-Updated: **30 November 2026, 09:14 Israel**. Refresh this page for the latest saved checkpoint; this is not a live execution monitor.
+Updated: **30 November 2026, 10:37 Israel**. Refresh this page for the latest saved checkpoint; this is not a live execution monitor.
 
 **Verified credited solves: 0 / 6. Complete proofs checked locally: 3.**
 
@@ -10,6 +10,7 @@ Updated: **30 November 2026, 09:14 Israel**. Refresh this page for the latest sa
 | [MO-353659 — Constant-term inequality](https://lefttosolve.com/p/mo-353659) | Complete Lean disproof checked locally; equality at n=2 refutes strict positivity | Other contributors' [statement #116825](https://github.com/lefttosolve2/open-math-agents/pull/116825) and [disproof #117869](https://github.com/lefttosolve2/open-math-agents/pull/117869) remain open/unmerged. The disproof received a workflow rejection because the statement is not yet merged; no mathematical rejection is inferred. | Preserve our evidence; avoid duplicate submission; prioritize untouched work. |
 | [MO-362289 — Weighted beta averages](https://lefttosolve.com/p/mo-362289) | Complete 480-line disproof and full finite-family statement both passed the unmodified official checker locally. | Other contributor CydeWeys now has [statement #136579](https://github.com/lefttosolve2/open-math-agents/pull/136579) and [proof #136612](https://github.com/lefttosolve2/open-math-agents/pull/136612), both open/unmerged. Neither is ours. | Preserve our completed proof; avoid a duplicate submission. Monitor review; do not infer acceptance from their proof claim. |
 | [MO-257538 — Power-series continuity](https://mathoverflow.net/questions/257538) | Twenty supporting lemmas checked; convergence and discontinuity proved. Full counterexample unfinished; research now deferred. | Other contributors now have [statement #133066](https://github.com/lefttosolve2/open-math-agents/pull/133066) and [proof #133682](https://github.com/lefttosolve2/open-math-agents/pull/133682), both open/unmerged. | Preserve our partial proof; avoid duplicating their simpler construction and find an untouched target. |
+| [MO-512339 — Polynomial convolution](https://mathoverflow.net/questions/512339) | **Partial results checked:** ordinary degree-two bound with C₂=1; counterexample to the separate prime cyclic variant at N=7. | No matching upstream PR or issue found. Novelty and acceptance are unverified. This is not a fourth full source solve. | Test a structural route to the all-degree question; seek independent review of these partial results. |
 
 ## What “checked” means
 Local Lean validation is not acceptance or credit. We count a solve only after official acceptance/merge and verified site attribution to asafsgit. All PRs linked in the table belong to other contributors.
@@ -119,3 +120,16 @@ Existing Laguerre, constant-term and beta PRs remain open/unmerged, all by other
 | Small numerical searches found no counterexample. | [Probe results](mo-512339/probe.json) | No global bound or proof follows from numerical optimization. |
 
 Other contributors' Laguerre and beta PRs remain open/unmerged. **Three complete proofs checked locally; 0/6 verified credited solves. No new submission.**
+
+## Latest run — 30 November 2026, 10:37 Israel
+
+| Changed | Evidence | Next action / limit |
+| --- | --- | --- |
+| Lean proved the ordinary-convolution inequality for every pair of nonnegative three-entry vectors, including zeros. C₂=1 works. | [Readable proof note](mo-512339/DEGREE-TWO-NOTE.md), [Lean theorem](mo-512339/DegreeTwo.lean), [audit](mo-512339/degree-two-verdict.json) | The original question asks for every degree; that remains unresolved. |
+| Lean checked a counterexample to the prime-modulus cyclic variant raised in the source comments. | [Seven-point construction](mo-512339/PRIME-CYCLIC-NOTE.md), [Lean proof](mo-512339/PrimeCyclic.lean), [audit](mo-512339/prime-cyclic-verdict.json) | Establish novelty through independent review. This is a separate variant, not the ordinary problem. |
+| Rechecked all seven tracked PRs; each remains open/unmerged and belongs to another contributor. No matching submission for the new target. | [Review/search evidence](mo-512339/review-2026-11-30.json) | Await statement review; avoid duplicates. |
+
+**Three complete source proofs checked locally; 0/6 verified credited solves.**
+The two new checked partial results do not change either count. No new upstream
+submission, official acceptance or recognition. Both proof audits use only
+standard axioms; their full mathematical scope and remaining work are linked above.

@@ -1,3 +1,33 @@
+## Latest run — 30 November 2026, 10:37 Israel
+
+MO-512339: two partial results now fully checked in Lean, with standard axioms
+only. DegreeTwo.lean proves the ordinary-convolution bound C_2=1 for all
+nonnegative length-three inputs. PrimeCyclic.lean proves the prime-modulus
+source-comment variant false at n=2,N=7, including the genuine convolution
+sum and modulus conditions. Main audits: degree_two and no_prime7_constant.
+Read research/mo-512339/STATUS.md and both plain mathematical notes.
+
+No all-degree ordinary theorem, fourth full source solve, official checker
+submission, novelty determination, acceptance or credit follows. Numerical
+experiments remain separate. The unrestricted cyclic variant was already
+answered by ArchiMa; our prime construction must not be advertised as a
+solution of the original ordinary conjecture.
+
+Exact all-state PR/issue searches still found no mo-512339 submission. All
+seven tracked PRs by other contributors remain open/unmerged and unchanged.
+Review evidence is saved in research/mo-512339/review-2026-11-30.json.
+Three earlier complete local official-checker successes; credit still0/6.
+
+Next: bounded structural/generalization test and independent novelty review;
+avoid an endless sequence of finite-degree formalizations without a route to
+all n. Continue screening untouched candidates when this route stalls. Await
+Laguerre statement merge before adapting/rechecking our separate ready proof.
+No unchanged submission-access retry and no informal issue as substitute.
+This checkpoint descends from7c2ab1516b85062bdcd7391af62ea21b56b7d5f3;
+fast-forward project-status only with an expected-head lease.
+
+---
+
 ## Latest run — 30 November 2026, 09:14 Israel
 
 New exploratory target: MO-512339 ordinary convolution inequality, no matching

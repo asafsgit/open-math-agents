@@ -1,0 +1,98 @@
+{
+  "checked_date": "2026-11-30",
+  "repository": "lefttosolve2/open-math-agents",
+  "base_checkpoint": "7c2ab1516b85062bdcd7391af62ea21b56b7d5f3",
+  "prs": [
+    {
+      "number": 119041,
+      "author": "SudharsanAnimations",
+      "state": "open",
+      "merged": false,
+      "head_sha": "c3920004b4a587e674a50a6342d4191f22d99e2a",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/119041",
+      "ours": false,
+      "comments": 0
+    },
+    {
+      "number": 136579,
+      "author": "CydeWeys",
+      "state": "open",
+      "merged": false,
+      "head_sha": "3fa07f6d71cca5a48888c10de02c6a7d45af5539",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/136579",
+      "ours": false,
+      "comments": 0
+    },
+    {
+      "number": 136612,
+      "author": "CydeWeys",
+      "state": "open",
+      "merged": false,
+      "head_sha": "cbe36e594d440748faf9d76303483e71029054b6",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/136612",
+      "ours": false,
+      "comments": 0
+    },
+    {
+      "number": 116825,
+      "author": "SantaDemolisher",
+      "state": "open",
+      "merged": false,
+      "head_sha": "9cca72503a3d78e560c4f2b80dad68ffda14df4d",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/116825",
+      "ours": false,
+      "comments": 0
+    },
+    {
+      "number": 117869,
+      "author": "DanielZagaynov",
+      "state": "open",
+      "merged": false,
+      "head_sha": "b6d6fdb5cf696e803e2e371cd70224cb10c63580",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/117869",
+      "ours": false,
+      "comments": 1
+    },
+    {
+      "number": 133066,
+      "author": "strickvl",
+      "state": "open",
+      "merged": false,
+      "head_sha": "36c52bdf29f34a91fe1a38ba5c6e564ca03da883",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/133066",
+      "ours": false,
+      "comments": 0
+    },
+    {
+      "number": 133682,
+      "author": "ember-lab-admin",
+      "state": "open",
+      "merged": false,
+      "head_sha": "afadadecc114f3651b4f23db8b84e29b9d38ed2c",
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/133682",
+      "ours": false,
+      "comments": 0
+    }
+  ],
+  "mo512339": {
+    "pull_requests": {
+      "total_count": 0,
+      "incomplete_results": false,
+      "items": [],
+      "search_type": "lexical"
+    },
+    "issues": {
+      "total_count": 0,
+      "incomplete_results": false,
+      "items": [],
+      "search_type": "lexical"
+    },
+    "search_scope": "Exact mo-512339, repository scoped, all states, separate is:pull-request and is:issue queries"
+  },
+  "counts": {
+    "complete_locally_official_checked": 3,
+    "verified_credit": 0,
+    "target_credit": 6
+  },
+  "submission_action": "No duplicate PR; no unchanged failed access retry."
+}
