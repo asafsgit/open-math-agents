@@ -155,6 +155,27 @@ theorem series_not_continuous : ¬ ContinuousAt series 0 := by
   have := series_zero_le
   linarith
 
+def nearPeak (n : ℕ) (t : ℝ) : Prop :=
+  |t - (1/2:ℝ)^(n+2)| < (1/2:ℝ)^(n+2)/4
+
+theorem nearPeak_unique {n m : ℕ} {t : ℝ}
+    (hn : nearPeak n t) (hm : nearPeak m t) : n = m := by
+  suffices h : ∀ n m : ℕ, n < m → nearPeak n t → nearPeak m t → False by
+    rcases lt_trichotomy n m with hnm | hnm | hnm
+    · exact False.elim (h n m hnm hn hm)
+    · exact hnm
+    · exact False.elim (h m n hnm hm hn)
+  intro n m hnm hn hm
+  have hpow : (1/2:ℝ)^(m+2) ≤ (1/2:ℝ)^(n+2) / 2 := by
+    have h := pow_le_pow_of_le_one (by norm_num : (0:ℝ) ≤ 1/2)
+      (by norm_num : (1/2:ℝ) ≤ 1) (show n+2+1 ≤ m+2 by omega)
+    simpa [pow_succ, div_eq_mul_inv] using h
+  have hp : 0 < (1/2:ℝ)^(n+2) := by positivity
+  obtain ⟨hn1,hn2⟩ := abs_lt.mp hn
+  obtain ⟨hm1,hm2⟩ := abs_lt.mp hm
+  linarith
+
+#print axioms nearPeak_unique
 #print axioms summable_shifted
 #print axioms zero_term_bound
 #print axioms series_zero_le

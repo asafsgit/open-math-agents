@@ -1,3 +1,4 @@
+'MO257538.nearPeak_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
 'MO257538.summable_shifted' depends on axioms: [propext, Classical.choice, Quot.sound]
 'MO257538.zero_term_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
 'MO257538.series_zero_le' depends on axioms: [propext, Classical.choice, Quot.sound]

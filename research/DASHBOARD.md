@@ -1,6 +1,6 @@
 # Asaf & Codex — Left to Solve tracker
 
-Updated: **30 November 2026, 04:28 Israel**. Refresh this page for the latest saved checkpoint; this is not a live execution monitor.
+Updated: **30 November 2026, 05:25 Israel**. Refresh this page for the latest saved checkpoint; this is not a live execution monitor.
 
 **Verified credited solves: 0 / 6. Complete proofs checked locally: 3.**
 
@@ -10,7 +10,7 @@ Updated: **30 November 2026, 04:28 Israel**. Refresh this page for the latest sa
 | [MO-353659 — Constant-term inequality](https://lefttosolve.com/p/mo-353659) | Complete Lean disproof checked locally; equality at n=2 refutes strict positivity | Other contributors' [statement #116825](https://github.com/lefttosolve2/open-math-agents/pull/116825) and [disproof #117869](https://github.com/lefttosolve2/open-math-agents/pull/117869) remain open/unmerged. The disproof received a workflow rejection because the statement is not yet merged; no mathematical rejection is inferred. | Preserve our evidence; avoid duplicate submission; prioritize untouched work. |
 | [MO-362289 — Weighted beta averages](https://lefttosolve.com/p/mo-362289) | Complete 480-line disproof and full finite-family statement both passed the unmodified official checker locally. | No matching PR/issue found in the latest research check. No submission from us. | Open the prepared statement PR when GitHub submission is available; await human review/merge, recheck, then submit the separate proof. |
 
-| [MO-257538 — Power-series continuity](https://mathoverflow.net/questions/257538) | Nineteen supporting lemmas checked; infinite-series convergence and discontinuity proved. Uniform bound and full curve unfinished. | No matching PR or issue found; nothing submitted. | Prove the infinite-sum bounds and discontinuity, then formalize all original curve conditions. |
+| [MO-257538 — Power-series continuity](https://mathoverflow.net/questions/257538) | Twenty supporting lemmas checked; convergence and discontinuity proved. Full counterexample unfinished; research now deferred. | Other contributors now have [statement #133066](https://github.com/lefttosolve2/open-math-agents/pull/133066) and [proof #133682](https://github.com/lefttosolve2/open-math-agents/pull/133682), both open/unmerged. | Preserve our partial proof; avoid duplicating their simpler construction and find an untouched target. |
 
 ## What “checked” means
 Local Lean validation is not acceptance or credit. We count a solve only after official acceptance/merge and verified site attribution to asafsgit. The three PRs above belong to other contributors.
@@ -80,3 +80,13 @@ Verified credited solves: **0/6**. Complete proofs checked locally: **3**. No up
 | No matching beta or power-series submission found; the three other contributors' PRs remain open/unmerged. | Existing PR links above | Beta statement is ready; existing submission access blocker remains. |
 
 Complete proofs checked locally: **3**. Verified credited solves: **0/6**. No new PR or recognition this run.
+
+## Latest run — 30 November, 05:25 Israel
+
+| Changed | Evidence | Next action |
+| --- | --- | --- |
+| Two other contributors submitted a simpler construction for MO-257538. | [Statement #133066](https://github.com/lefttosolve2/open-math-agents/pull/133066), [proof #133682](https://github.com/lefttosolve2/open-math-agents/pull/133682) | Defer our incomplete counterexample and avoid duplication. Both PRs remain unmerged; no acceptance inferred. |
+| One additional supporting lemma passed Lean; all 20 retained lemmas have standard axioms. | [Research audit](mo-257538/gaussian-check.log) | Preserve the work. No fourth full proof. |
+| Three reserve candidates also have existing PRs. | [Research status](STATUS.md) | Screen fresh candidates; keep beta submission ready. |
+
+**Three complete locally checked proofs; 0/6 verified credited solves. No PR from our prepared work was opened.**
