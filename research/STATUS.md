@@ -1,3 +1,19 @@
+## Latest run — 30 November 2026, 14:41 Israel
+
+Registered-catalog screening:20 targets,19 excluded for prior PRs. The sole
+PR/issue-free candidate MO-386626 asks for an exact random-conic probability;
+source and comments read, no concrete exact-integration opening, so deferred.
+No numerical evidence advertised as a solution. See screening-2026-11-30/SCREEN-1441.md.
+Added read-only catalog-preflight.py and saved its reproduced membership results.
+It catches the earlier321392 source-archive/catalog distinction; never modifies
+the official checker or catalog. Fresh upstream eligibility still required.
+Five tracked other-contributor PRs open/unmerged, unchanged. No new proof or PR.
+Counts3 local official-checker successes,1 separate direct-Lean outside catalog,
+0/6 verified credit. Next: registered finite-combinatorial/construction pool.
+Base ca8a478e3c5b4f8493bc9179f58f2fb774c5c33f; use expected-head lease.
+
+---
+
 ## Update — 30 November 2026, 13:55 Israel
 
 COMPLETE DIRECT LEAN DISPROOF: proofs/mo-321392.lean compiles against the

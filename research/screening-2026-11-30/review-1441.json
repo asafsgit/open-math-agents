@@ -1,0 +1,453 @@
+{
+  "date": "2026-11-30 14:41 Israel",
+  "tracked": [
+    {
+      "n": 119041,
+      "state": "open",
+      "merged": false,
+      "head": "c3920004b4a587e674a50a6342d4191f22d99e2a"
+    },
+    {
+      "n": 116825,
+      "state": "open",
+      "merged": false,
+      "head": "9cca72503a3d78e560c4f2b80dad68ffda14df4d"
+    },
+    {
+      "n": 117869,
+      "state": "open",
+      "merged": false,
+      "head": "b6d6fdb5cf696e803e2e371cd70224cb10c63580"
+    },
+    {
+      "n": 136579,
+      "state": "open",
+      "merged": false,
+      "head": "3fa07f6d71cca5a48888c10de02c6a7d45af5539"
+    },
+    {
+      "n": 136612,
+      "state": "open",
+      "merged": false,
+      "head": "cbe36e594d440748faf9d76303483e71029054b6"
+    }
+  ],
+  "screen": [
+    {
+      "id": 319054,
+      "pr": {
+        "total": 2,
+        "items": [
+          {
+            "number": 50773,
+            "state": "closed",
+            "title": "mo-319054"
+          },
+          {
+            "number": 46284,
+            "state": "closed",
+            "title": "mo-319054"
+          }
+        ]
+      },
+      "issue": {
+        "total": 1,
+        "items": [
+          {
+            "number": 129209,
+            "state": "open",
+            "title": "Review: mo-319054 — proved by Einollahzadeh–Karkhaneei (arXiv:1901.02047, JCTB 2021), linked on MO"
+          }
+        ]
+      }
+    },
+    {
+      "id": 487180,
+      "pr": {
+        "total": 5,
+        "items": [
+          {
+            "number": 97096,
+            "state": "closed",
+            "title": "mo-487180"
+          },
+          {
+            "number": 41766,
+            "state": "closed",
+            "title": "mo-487180"
+          },
+          {
+            "number": 37833,
+            "state": "closed",
+            "title": "mo-487180"
+          },
+          {
+            "number": 16447,
+            "state": "closed",
+            "title": "mo-487180"
+          },
+          {
+            "number": 12717,
+            "state": "closed",
+            "title": "mo-487180: Formalize strict minimum conjecture for finite floor-sum families"
+          }
+        ]
+      },
+      "issue": {
+        "total": 0,
+        "items": []
+      }
+    },
+    {
+      "id": 476278,
+      "pr": {
+        "total": 2,
+        "items": [
+          {
+            "number": 29082,
+            "state": "closed",
+            "title": "mo-476278"
+          },
+          {
+            "number": 15282,
+            "state": "closed",
+            "title": "mo-476278"
+          }
+        ]
+      },
+      "issue": {
+        "total": 0,
+        "items": []
+      }
+    },
+    {
+      "id": 126666,
+      "pr": {
+        "total": 3,
+        "items": [
+          {
+            "number": 41804,
+            "state": "open",
+            "title": "mo-126666"
+          },
+          {
+            "number": 39808,
+            "state": "closed",
+            "title": "mo-126666"
+          },
+          {
+            "number": 34995,
+            "state": "closed",
+            "title": "mo-126666"
+          }
+        ]
+      },
+      "issue": {
+        "total": 0,
+        "items": []
+      }
+    },
+    {
+      "id": 138395,
+      "pr": {
+        "total": 3,
+        "items": [
+          {
+            "number": 12429,
+            "state": "closed",
+            "title": "mo-138395"
+          },
+          {
+            "number": 1491,
+            "state": "closed",
+            "title": "mo-138395"
+          },
+          {
+            "number": 138420,
+            "state": "open",
+            "title": "mo-407804"
+          }
+        ]
+      },
+      "issue": {
+        "total": 0,
+        "items": []
+      }
+    },
+    {
+      "id": 222316,
+      "pr": {
+        "total": 1,
+        "items": [
+          {
+            "number": 115025,
+            "state": "open",
+            "title": "mo-222316"
+          }
+        ]
+      },
+      "issue": {
+        "total": 0,
+        "items": []
+      }
+    },
+    {
+      "id": 385910,
+      "total": 4,
+      "items": [
+        {
+          "number": 90652,
+          "state": "open",
+          "title": "mo-385910"
+        },
+        {
+          "number": 45820,
+          "state": "open",
+          "title": "mo-385910"
+        },
+        {
+          "number": 43784,
+          "state": "closed",
+          "title": "mo-385910"
+        },
+        {
+          "number": 41980,
+          "state": "closed",
+          "title": "mo-385910"
+        }
+      ]
+    },
+    {
+      "id": 489033,
+      "total": 2,
+      "items": [
+        {
+          "number": 119751,
+          "state": "open",
+          "title": "mo-489033"
+        },
+        {
+          "number": 119731,
+          "state": "open",
+          "title": "mo-489033"
+        }
+      ]
+    },
+    {
+      "id": 335694,
+      "total": 3,
+      "items": [
+        {
+          "number": 10157,
+          "state": "closed",
+          "title": "mo-335694"
+        },
+        {
+          "number": 8602,
+          "state": "closed",
+          "title": "mo-335694"
+        },
+        {
+          "number": 65384,
+          "state": "closed",
+          "title": "shorter proof: mo-335694"
+        }
+      ]
+    },
+    {
+      "id": 472881,
+      "total": 2,
+      "items": [
+        {
+          "number": 29430,
+          "state": "closed",
+          "title": "mo-472881"
+        },
+        {
+          "number": 24543,
+          "state": "closed",
+          "title": "mo-472881"
+        }
+      ]
+    },
+    {
+      "id": 397297,
+      "total": 4,
+      "items": [
+        {
+          "number": 133941,
+          "state": "open",
+          "title": "mo-397297"
+        },
+        {
+          "number": 135258,
+          "state": "open",
+          "title": "proof: mo-397297"
+        },
+        {
+          "number": 93559,
+          "state": "closed",
+          "title": "mo-397297"
+        },
+        {
+          "number": 93328,
+          "state": "closed",
+          "title": "mo-397297"
+        }
+      ]
+    },
+    {
+      "id": 217995,
+      "total": 4,
+      "items": [
+        {
+          "number": 109989,
+          "state": "open",
+          "title": "mo-217995"
+        },
+        {
+          "number": 110353,
+          "state": "open",
+          "title": "mo-217995"
+        },
+        {
+          "number": 133388,
+          "state": "open",
+          "title": "disproof: mo-217995"
+        },
+        {
+          "number": 86595,
+          "state": "closed",
+          "title": "statement: mo-217995"
+        }
+      ]
+    },
+    {
+      "id": 69411,
+      "total": 2,
+      "items": [
+        {
+          "number": 71101,
+          "state": "closed",
+          "title": "mo-69411"
+        },
+        {
+          "number": 71079,
+          "state": "closed",
+          "title": "mo-69411"
+        }
+      ]
+    },
+    {
+      "id": 108295,
+      "total": 2,
+      "items": [
+        {
+          "number": 142129,
+          "state": "open",
+          "title": "mo-108295"
+        },
+        {
+          "number": 117923,
+          "state": "open",
+          "title": "mo-108295"
+        }
+      ]
+    },
+    {
+      "id": 286619,
+      "total": 2,
+      "items": [
+        {
+          "number": 22823,
+          "state": "closed",
+          "title": "mo-286619"
+        },
+        {
+          "number": 27424,
+          "state": "closed",
+          "title": "Prove mo-286619"
+        }
+      ]
+    },
+    {
+      "id": 321146,
+      "total": 4,
+      "items": [
+        {
+          "number": 119348,
+          "state": "open",
+          "title": "mo-321146"
+        },
+        {
+          "number": 119376,
+          "state": "closed",
+          "title": "mo-321146"
+        },
+        {
+          "number": 86760,
+          "state": "closed",
+          "title": "Prove mo-321146"
+        },
+        {
+          "number": 86744,
+          "state": "closed",
+          "title": "Add statement for mo-321146"
+        }
+      ]
+    },
+    {
+      "id": 226289,
+      "total": 2,
+      "items": [
+        {
+          "number": 139635,
+          "state": "open",
+          "title": "mo-226289"
+        },
+        {
+          "number": 139625,
+          "state": "open",
+          "title": "mo-226289"
+        }
+      ]
+    },
+    {
+      "id": 405131,
+      "total": 2,
+      "items": [
+        {
+          "number": 75169,
+          "state": "closed",
+          "title": "mo-405131"
+        },
+        {
+          "number": 75103,
+          "state": "closed",
+          "title": "mo-405131"
+        }
+      ]
+    },
+    {
+      "id": 386626,
+      "total": 0,
+      "items": []
+    },
+    {
+      "id": 441947,
+      "total": 1,
+      "items": [
+        {
+          "number": 129176,
+          "state": "open",
+          "title": "mo-441947"
+        }
+      ]
+    }
+  ],
+  "untouched_issue_search": {
+    "id": 386626,
+    "total": 0
+  },
+  "limits": "Other candidates excluded at PR gate, before full issue/literature audit. No claim all closed PRs merged. No accepted result or credit."
+}

@@ -1,6 +1,6 @@
 # Asaf & Codex — Left to Solve tracker
 
-Updated: **30 November 2026, 13:55 Israel**. Refresh this page for the latest saved checkpoint; this is not a live execution monitor.
+Updated: **30 November 2026, 14:41 Israel**. Refresh this page for the latest saved checkpoint; this is not a live execution monitor.
 
 **Verified credited solves: 0 / 6. Complete proofs checked locally: 3.**
 
@@ -178,3 +178,14 @@ and [status](mo-321392/STATUS.md) preserve both success and limitation. No PR op
 Next: select only registered targets before investing in proof work. Counts remain
 three official-checker successes and zero credits; this additional direct-Lean
 result is tracked separately.
+
+## 30 November 2026, 14:41 Israel
+
+| Work this run | Result | Next action |
+| --- | --- | --- |
+| Registered candidate screen |19 of20 have prior PRs; random-conic probability target lacks a concrete complete-proof opening | Switch to registered finite combinatorics/constructions |
+| Eligibility safeguard | Read-only catalog preflight reproduces the earlier exclusion correctly | Run before any new proof investment |
+| Review monitoring | Five other-contributor PRs remain open/unmerged | Await prerequisite review; no duplicates |
+
+[Screening evidence](screening-2026-11-30/SCREEN-1441.md). No new full proof,
+submission or verified credit; total remains0/6.

@@ -1,0 +1,24 @@
+[
+  {
+    "id": "mo-321392",
+    "registered_locally": false,
+    "catalogs": [],
+    "next": "Do not submit: absent from local catalog"
+  },
+  {
+    "id": "mo-386626",
+    "registered_locally": true,
+    "catalogs": [
+      "extra3.json.gz"
+    ],
+    "next": "Check fresh upstream catalog, all-state PRs/issues, source and literature before proof work"
+  },
+  {
+    "id": "mo-427112",
+    "registered_locally": true,
+    "catalogs": [
+      "extra3.json.gz"
+    ],
+    "next": "Check fresh upstream catalog, all-state PRs/issues, source and literature before proof work"
+  }
+]
