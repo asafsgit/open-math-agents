@@ -1,0 +1,35 @@
+533 positive nonsquare 31597
+535 negative 31862
+537 negative 32055
+539 positive nonsquare 32090
+541 negative 32271
+543 positive nonsquare 32467
+545 positive nonsquare 32433
+547 negative 32583
+549 positive nonsquare 32785
+551 positive nonsquare 32781
+553 negative 32970
+555 positive nonsquare 33180
+557 positive nonsquare 33285
+559 negative 33444
+561 negative 33570
+563 negative 33688
+565 positive nonsquare 33888
+567 negative 34089
+569 positive nonsquare 34167
+571 positive nonsquare 34219
+573 positive nonsquare 34421
+575 negative 34534
+577 positive nonsquare 34564
+579 negative 34915
+581 positive nonsquare 35122
+583 positive nonsquare 35130
+585 negative 35416
+587 positive nonsquare 35324
+589 negative 35527
+591 positive nonsquare 35666
+593 negative 35887
+595 negative 36006
+597 negative 35898
+599 positive nonsquare 36390
+601 positive nonsquare 36295

@@ -50,7 +50,17 @@ def least_prime(coeff, n):
     power_coeff = coeff[:n][::-1]
     degree = n - 1
     checkpoints = {degree // q for q in factorint(degree)}
-    for prime in primerange(2, 2 * n * (n + 1)):
+    if degree == 1:
+        # A monic linear polynomial stays irreducible modulo every prime.
+        return 2
+
+    discriminant = int(fmpz_poly(power_coeff).discriminant())
+    for prime in primerange(5, 2 * n * (n + 1)):
+        # Frobenius on an irreducible polynomial is a degree-length cycle.
+        # Its sign is the quadratic character of the discriminant.
+        sign = 1 if degree % 2 else prime - 1
+        if pow(discriminant % prime, (prime - 1) // 2, prime) != sign:
+            continue
         poly = nmod_poly(power_coeff, prime)
         if irreducible(poly, prime, degree, checkpoints):
             _, factors = poly.factor()
