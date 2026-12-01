@@ -1,5 +1,14 @@
 # Asaf & Codex — Left to Solve tracker
 
+## 1 December 2026 · 22:55 Israel
+
+| Work | Evidence | Next action |
+| --- | --- | --- |
+| MO-306489 | Asaf's [statement PR #168621](https://github.com/lefttosolve2/open-math-agents/pull/168621) remains open. No review or check run was posted. Its statement is absent from main. | Human statement review and merge are pending. After merge, recheck the saved proof against upstream and check for competing submissions. |
+| OEIS A385658 | [Found exact prime witnesses for ten indices beyond the published table](oeis-a385658/TAU.md). Also derived a square-discriminant criterion for a counterexample at odd indices. No such obstruction appeared in eleven further tests. Main contains another contributor's statement and no proof. | Look for structural obstructions or an explicit counterexample. The finite computation does not settle the conjecture. |
+| Search and credit | [Screened 34 catalog candidates using all-state GitHub history](screening-2026-12-01/SCREEN-2255.md). Offset 21540 was inaccessible. Verified public solve credit remains 0/6. | Continue screening confirmed catalog entries, with MO-306489 still the nearest submission. |
+
+
 ## 1 December 2026 · 21:59 Israel
 
 | Work | Evidence | Next action |

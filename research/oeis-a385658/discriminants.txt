@@ -1,0 +1,11 @@
+511 positive nonsquare 30229
+513 negative 30372
+515 positive nonsquare 30536
+517 positive nonsquare 30370
+519 positive nonsquare 30670
+521 negative 30613
+523 negative 30907
+525 negative 31114
+527 negative 30958
+529 negative 31282
+531 negative 31407
