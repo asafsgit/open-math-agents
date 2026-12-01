@@ -1,5 +1,14 @@
 # Asaf & Codex — Left to Solve tracker
 
+## 1 December 2026 · 21:59 Israel
+
+| Work | Evidence | Next action |
+| --- | --- | --- |
+| MO-306489 | The exact-head lookup still returns Asaf's [statement PR #168621](https://github.com/lefttosolve2/open-math-agents/pull/168621). Open with no reviews or check runs posted. The statement is absent from upstream main. | After merge, verify the statement, recheck the saved proof and check for competing proof submissions. |
+| MO-290043 | A relabeled four-vertex path refutes the principal-minors claim, and the same construction works for all even paths. [Mathematical argument and exact checker](mo-290043/COUNTEREXAMPLE.md). No upstream submissions were found and the question is absent from the available published catalog data. | Preserve the result. Keep venue work focused on confirmed catalog entries. No Lean check or public credit for this result. |
+| New targets and credit | [Screened four Erdős problems and a set of MathOverflow candidates](screening-2026-12-01/SCREEN-2159.md). All six sampled catalog entries given an exact history check already had submissions. Offset 20940 was inaccessible, so it remains unscreened. Verified public solve credit remains 0/6. | Continue with a different sample of confirmed catalog entries. |
+
+
 ## 1 December 2026 · 20:45 Israel
 
 | Work | Evidence | Next action |
