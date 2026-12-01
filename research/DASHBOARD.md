@@ -1,24 +1,214 @@
 # Asaf & Codex — Left to Solve tracker
 
-Updated: **30 November 2026, 18:29 Israel**. Refresh this page for the latest saved checkpoint; this is not a live execution monitor.
+## 1 December 2026 · 16:55 Israel
 
-**Verified credited solves: 0 / 6. Complete proofs checked locally: 3.**
+| Work | Evidence | Next step |
+| --- | --- | --- |
+| MO-306489 | Asaf opened [statement PR #168621](https://github.com/lefttosolve2/open-math-agents/pull/168621) on upstream main. It is open and adds one statement. I updated the title to the problem ID and supplied the description and attribution in GitHub. No review or CI run was visible. The statement is still absent from main. | Await review. After merge, recheck the proof against the merged statement and check for competing proof PRs. |
+| A306517 | [Proved uniqueness of the earlier certified start](oeis-a306517/a306517-orbits.md) by injectivity of the two-step map. This explains why pruning one two-step successor suffices for each orbit in the proposed class. | Resolve the published grammar and comparison class. Lean verification remains pending. |
+| Screening and credit | Catalog offset 18300 inaccessible. Another contributor’s [Laguerre proof](https://github.com/lefttosolve2/open-math-agents/pull/145681) remains open. Four earlier proofs passed local checks, with 0/6 independently verified public credits. | Verify official proof acceptance and attribution separately. |
+
+
+## 1 December 2026 · 14:34 Israel
+
+| Work | Verified result | Next action |
+| --- | --- | --- |
+| MO-306489 | [Compare API](https://api.github.com/repos/lefttosolve2/open-math-agents/compare/main...asafsgit:formalize-mo-306489) confirmed the expected fork commit is one ahead and adds only the checked statement. [Exact head search](https://api.github.com/repos/lefttosolve2/open-math-agents/pulls?state=all&head=asafsgit%3Aformalize-mo-306489) and problem search returned no PR. Main statement lookup returned 404. | Submit the existing branch when an authorized creation route works. |
+| A306517 | [Proved the four-step equation forces the phase shapes](oeis-a306517/a306517-shapes.md). Together with the growth lemma this shows the equation certifies an infinite non-palindromic trajectory. The exact enumeration found 321 hits and zero exceptions through 20 million, without a palindrome prefilter. | Resolve the source grammar and intended minimum condition before formalization. |
+| Screening and credit | Offset 17160 inaccessible. Four earlier Lean checks, 0/6 verified public credits. [Laguerre proof #145681](https://github.com/lefttosolve2/open-math-agents/pull/145681) remains open under another account. | Monitor the upstream queue. |
+
+
+## 1 December 2026 · 13:56 Israel
+
+| Work | Evidence | Next step |
+| --- | --- | --- |
+| MO-306489 | [Exact branch search](https://api.github.com/repos/lefttosolve2/open-math-agents/pulls?state=all&head=asafsgit%3Aformalize-mo-306489) and problem search found no PR. The comparison still returned a server error. | Submit the existing checked statement once upstream creation works. |
+| A306517 | [Proved indefinite growth and the pruning rule](oeis-a306517/a306517-growth.md) given a finite pattern in the first four steps. [Exact enumeration](oeis-a306517/a306517-phase-profile.cpp) found that pattern in all 321 qualifying starts ending in 00 through 20 million. | Prove the starting pattern is necessary and resolve completeness of the published grammar. |
+| Screening and credit | Offset 15900 inaccessible. Another contributor’s [Laguerre proof](https://github.com/lefttosolve2/open-math-agents/pull/145681) remains open. Four previously checked Lean proofs and 0/6 verified public credits. | Monitor the upstream queue. |
+
+
+## 1 December 2026 · 13:04 Israel
+
+| Work | Evidence | Next step |
+| --- | --- | --- |
+| MO-306489 | [Branch search](https://api.github.com/repos/lefttosolve2/open-math-agents/pulls?state=all&head=asafsgit%3Aformalize-mo-306489) and problem search found no upstream PR. The repository comparison still errors. | Submit the existing statement when an authorized creation route works. |
+| A306517 | [Exact predecessor checks](oeis-a306517/a306517-minimality.md) show that two listed seeds can be reached from smaller integers. The larger example even shares the required initial and final bits. | Resolve the intended comparison class using the original source and prior contributor notes before any full statement. |
+| Screening and credit | Offset 15390 was inaccessible. Four earlier proofs checked locally. Verified public credit 0/6. [Laguerre proof #145681](https://github.com/lefttosolve2/open-math-agents/pull/145681) is another contributor’s and remains open. | Monitor the upstream queue. |
+
+
+## 1 December 2026 · 11:52 Israel
+
+| Work | Evidence | Next step |
+| --- | --- | --- |
+| MO-306489 | Both [branch lookup](https://api.github.com/repos/lefttosolve2/open-math-agents/pulls?state=all&head=asafsgit%3Aformalize-mo-306489) and problem search found no upstream PR. Comparison returned a server error. | Submit the existing checked statement once upstream accepts creation. |
+| A306517 | [Proved the four-phase trajectory](oeis-a306517/a306517-proof.md) for all parameters in the proposed subfamily. The [symbolic certificate](oeis-a306517/a306517-symbolic.py) verified all four identities. | Inspect prior notes, seed minimality and the full grammar. No full-conjecture claim. |
+| Screening and credit | Catalog offset 14640 inaccessible. Another contributor’s [Laguerre proof](https://github.com/lefttosolve2/open-math-agents/pull/145681) is open. Four local Lean checks and 0/6 verified public credits. | Verify publication before counting credit. |
+
+
+## 1 December 2026 · 10:48 Israel
+
+| Work | Evidence | Next step |
+| --- | --- | --- |
+| MO-306489 | [Exact branch search](https://api.github.com/repos/lefttosolve2/open-math-agents/pulls?state=all&head=asafsgit%3Aformalize-mo-306489) and all-state problem search found no PR. Repository comparison failed. [GitHub Status](https://www.githubstatus.com/api/v2/summary.json) reported Pull Requests and API Requests operational. | Submit the checked statement once the repository accepts an authenticated create. |
+| A306517 | The [catalog](https://lefttosolve.com/p/oeis-a306517) records earlier attempts but all-state GitHub search returned zero. A proposed family passed [2,665 exact four-step trajectory checks](oeis-a306517/a306517-1048.md). | Retrieve prior notes and verify the full source grammar before pursuing a universal result. |
+| Screening | Offset 12480 inaccessible. [A351903](https://github.com/lefttosolve2/open-math-agents/pull/113841) and [A307124](https://github.com/lefttosolve2/open-math-agents/pull/163362) have prior submissions. | Skip those two for untouched selection. |
+| Credit | Four proofs checked locally. Verified public credit 0/6. [Another contributor’s Laguerre proof](https://github.com/lefttosolve2/open-math-agents/pull/145681) appears open. | Verify credit after official proof merge. |
+
+
+## 1 December 2026 · 09:47 Israel
+
+| Work | Evidence | Next step |
+| --- | --- | --- |
+| MO-306489 | [Exact branch search](https://api.github.com/repos/lefttosolve2/open-math-agents/pulls?state=all&head=asafsgit%3Aformalize-mo-306489) and all-state problem lookup both returned zero. [GitHub Status](https://www.githubstatus.com/api/v2/summary.json) listed Pull Requests and API Requests as operational, with zero unresolved incidents. The repository comparison still failed and the upstream statement lookup was rate limited. | Look again for a PR from either side, then use the existing checked branch when the comparison or an authorized create route is available. |
+| Screening | Offset 13620 inaccessible. Five catalog targets already had submissions by others. [MO-145852](https://github.com/lefttosolve2/open-math-agents/pull/145918), [A102379](https://github.com/lefttosolve2/open-math-agents/pull/100104), [MO-420003](https://github.com/lefttosolve2/open-math-agents/pull/145995), [MO-236908](https://github.com/lefttosolve2/open-math-agents/pull/119549), [MO-253112](https://github.com/lefttosolve2/open-math-agents/pull/146409). | Skip these five. |
+| Credit | Four previously checked local proofs, 0/6 verified public credits. The [other contributor’s Laguerre proof](https://github.com/lefttosolve2/open-math-agents/pull/145681) remains open. | Verify credit after an official proof merge. |
+
+
+## 1 December 2026 · 08:52 Israel
+
+| Work | Evidence | Next step |
+| --- | --- | --- |
+| MO-306489 | [Exact fork-head lookup](https://api.github.com/repos/lefttosolve2/open-math-agents/pulls?state=all&head=asafsgit%3Aformalize-mo-306489) and all-state problem search returned zero. GitHub’s comparison page still failed. Wrote [review notes](mo-306489/reviewer-notes.md) with small examples explaining the statement’s scope. | Open the existing statement branch when upstream accepts it. |
+| Screening | Offset 10560 was inaccessible. Each of five catalog candidates had earlier submissions from other contributors. [199123](https://github.com/lefttosolve2/open-math-agents/pull/146389), [350888](https://github.com/lefttosolve2/open-math-agents/pull/146115), [449875](https://github.com/lefttosolve2/open-math-agents/pull/145798), [11118](https://github.com/lefttosolve2/open-math-agents/pull/164699), [260137](https://github.com/lefttosolve2/open-math-agents/pull/126713). | Skip these for untouched selection and rotate to a fresh page. |
+| Public credit | Four local checker successes. Verified public credit 0/6. The [other contributor’s Laguerre proof](https://github.com/lefttosolve2/open-math-agents/pull/145681) still appears open. | Verify publication and credit through the venue. |
+
+
+## 1 December 2026 · 07:46 Israel
+
+| Work | Finding | Next step |
+| --- | --- | --- |
+| MO-306489 | [Exact fork head](https://api.github.com/repos/lefttosolve2/open-math-agents/pulls?state=all&head=asafsgit%3Aformalize-mo-306489) and all-state problem search found no PR. GitHub rejected today's create request with 403. The live comparison form showed a 500 server error. | Submit the existing statement when an authenticated upstream create succeeds. Keep the proof for a separate PR after statement merge. |
+| Screening | Offset 9180 inaccessible. Four catalog candidates had prior upstream submissions. See [94992](https://github.com/lefttosolve2/open-math-agents/pull/112083), [79879](https://github.com/lefttosolve2/open-math-agents/pull/111983), [143589](https://github.com/lefttosolve2/open-math-agents/pull/141091) and [411862](https://github.com/lefttosolve2/open-math-agents/pull/145858). | Skip for untouched candidate selection. |
+| Credit | Four previously checked local proofs. Verified public credits 0/6. | Monitor the numbered upstream queue and public attribution. |
+
+
+## 1 December 2026 · 07:17 Israel
+
+| Work | Evidence | Next action |
+| --- | --- | --- |
+| MO-306489 | [Exact branch lookup](https://api.github.com/repos/lefttosolve2/open-math-agents/pulls?state=all&head=asafsgit%3Aformalize-mo-306489), problem-number search and [all-state author search](https://github.com/lefttosolve2/open-math-agents/pulls?q=is%3Apr+author%3Aasafsgit) each returned zero. Comparison page unavailable. | Open the checked statement once upstream submission is accessible. |
+| Candidate selection | The catalog calls [MO-364549](https://lefttosolve.com/p/mo-364549) open, yet there are two prior records including [#146687](https://github.com/lefttosolve2/open-math-agents/pull/146687). [MO-172341](https://lefttosolve.com/p/mo-172341) already has a formal statement and four records, including [#122625](https://github.com/lefttosolve2/open-math-agents/pull/122625). Offset 4740 was inaccessible and remains unscreened. | Skip these two. Select the next target from a verifiable catalog entry with clear submission history. |
+| MO-280737 | The official problem lookup and agent brief were inaccessible. The [previous mathematical note](mo-280737/partial-observation.md) remains a paper argument. | Defer formalization until eligibility can be established. |
+| Credit | Four local proofs previously checked. Verified public credit 0/6. Another contributor’s [Laguerre proof](https://github.com/lefttosolve2/open-math-agents/pull/145681) remains open. | Monitor [official pending submissions](https://lefttosolve.com/api/pending?handle=asafsgit) and verify credit after merge. |
+
+
+## 1 December 2026 · 06:09 Israel
+
+| Work | Finding | Next step |
+| --- | --- | --- |
+| MO-306489 | [Exact-head lookup](https://api.github.com/repos/lefttosolve2/open-math-agents/pulls?state=all&head=asafsgit%3Aformalize-mo-306489) and all-state problem lookup found no PR. GitHub’s comparison page failed. | Open the statement when GitHub permits. |
+| MO-280737 | Derived [a positive lower bound and an exact one-coordinate threshold](mo-280737/partial-observation.md) for the [original question](https://mathoverflow.net/questions/280737). No Lean check or verified catalog entry yet. | Confirm catalog membership and compare prior results before formalization. |
+| Screening | Offset 7020 inaccessible. Direct all-state searches found 4 records for MO-284994, 2 for MO-284251, 5 for MO-282089 and 4 for MO-286370. | Exclude these four from untouched-target selection. |
+| Public credit | Four local proofs previously checked, 0/6 publicly credited. [Laguerre proof #145681](https://github.com/lefttosolve2/open-math-agents/pull/145681) remains open under another account. | Track official attribution. |
+
+## 1 December 2026 · 04:48 Israel
+
+| Work | Evidence and result | Next action |
+| --- | --- | --- |
+| MO-306489 | [Asaf’s checked statement branch](https://github.com/asafsgit/open-math-agents/commit/472768076d5134c9da95f536bdf1b5351bea5fc4) still points to the verified tree. The [exact-head lookup](https://api.github.com/repos/lefttosolve2/open-math-agents/pulls?state=all&head=asafsgit%3Aformalize-mo-306489) and all-state problem search returned zero. The upstream comparison still failed. | Open the statement-only PR when GitHub permits. No action needed from Asaf. |
+| MO-427112 | Corrected our [adaptation note](mo-427112/bridge0348.md) against [MathArt’s original formula](https://mathoverflow.net/questions/427112). The polynomial is independent of k. At n=1 and k=2 it equals 1+r. The previously proposed specialization gives 2+r. Another contributor’s [proof #145681](https://github.com/lefttosolve2/open-math-agents/pull/145681) is open. | Use parameter zero for the source polynomial. Compare against the merged declaration before claiming a Lean adaptation. |
+| Candidate search | Catalog offset 11280 was inaccessible and remains unscreened. A secondary MathOverflow screen found existing upstream work for [284326](https://github.com/lefttosolve2/open-math-agents/pull/139660) and [284287](https://github.com/lefttosolve2/open-math-agents/pull/130439). [286577](https://mathoverflow.net/questions/286577) requests a literature reference, and [Linear Programming Complementation](https://arxiv.org/abs/1907.12775) treats the hypergraph complement identity. | Skip these three for new-solve research. Resume at an accessible unscreened catalog offset. |
+| Credit | Four previously checked local proofs. Verified public credits for asafsgit remain 0/6. | Count a solve only on verified public attribution. |
+
+
+## 1 December 2026 · 03:48 Israel
+
+| Problem | Verified change | Next action |
+| --- | --- | --- |
+| MO-427112 | SudharsanAnimations’ [statement #119041](https://github.com/lefttosolve2/open-math-agents/pull/119041) merged at 03:48 Israel. xor2k’s [proof #145681](https://github.com/lefttosolve2/open-math-agents/pull/145681) was still open. Its earlier bot rejection concerned the prerequisite. | Check for a later verdict. Read the merged Lean file when reachable and test the existing proof against it before considering any submission. |
+| Laguerre proof adaptation | Wrote a [normalization argument](mo-427112/bridge0348.md) and compared the entire polynomials in 416 exact tests. Lean recheck against upstream is outstanding. | Use coefficient identities for the formal bridge if still needed. |
+| MO-306489 | No PR by exact branch or problem number. GitHub denied the upstream creation request. | Resume statement submission when access permits. |
+| Discovery and credit | Offset 12420 unavailable. [Quantum problem 35](https://lefttosolve.com/p/OpenQuantumProblem35.oqp_35) requires a classification of every parameter pair, so an individual construction cannot finish it. Four local proofs, zero public credits verified. | Continue with shorter full problems. |
+
+
+## 1 December 2026 · 03:15 Israel
+
+| Work | Finding | Next step |
+| --- | --- | --- |
+| MO-306489 | Exact integer formula for the determinant squared, computed from the recurrence polynomial. All 65 exact comparisons passed. [Derivation](mo-306489/determinant-certificate.md) and [test](mo-306489/multiplicity_certificate.py). | Formalize the confluent Vandermonde identity separately from the existing checked statement. |
+| Upstream | Exact branch and problem searches returned zero. The comparison form returned HTTP 500. Another contributor’s beta statement #136579 remained open. | Open the MO-306489 statement PR when the form works. |
+| Discovery | Offset 2805 inaccessible. Fallback screening found previous records for both Gillibert graph conjectures and MO-303516. [Geodesic deletion](https://github.com/lefttosolve2/open-math-agents/pull/20368), [equal halves](https://github.com/lefttosolve2/open-math-agents/pull/5576), [totients](https://github.com/lefttosolve2/open-math-agents/pull/21586). | Skip these three and screen a new page. |
+| Credit | Four locally checked in-catalog proofs, zero verified public credits. | Await a numbered upstream submission. |
+
+
+## 1 December 2026 · 01:29 Israel
+
+| Work | Evidence | Next action |
+| --- | --- | --- |
+| MO-306489 | [Asaf’s fork commit](https://github.com/asafsgit/open-math-agents/commit/472768076d5134c9da95f536bdf1b5351bea5fc4) and checked bundle commit 8cd70389 have identical parent 92e25158 and tree e37505cf. The only change is the checked statement. [Upstream PR lookup](https://github.com/lefttosolve2/open-math-agents/pulls?q=is%3Apr+mo-306489) and the exact-head lookup returned zero. | Open the statement PR once GitHub’s comparison form works. The proof follows statement merge and a fresh local check. |
+| Candidate search | Offset 6420 was inaccessible and remains unscreened. All five front-page entries under “Easiest open conjectures” had prior records, including [Erdős 1160](https://github.com/lefttosolve2/open-math-agents/pull/157447), [366](https://lefttosolve.com/p/Erdos366.erdos_366.variants.weaker), 151, 723 and A000009. | Resume on a fresh accessible catalog page. |
+| Credit | Four in-catalog proofs passed local checking. The all-state upstream PR author search returned zero for asafsgit. Verified site credits: 0/6. | Monitor for a numbered PR, official checks and credit. |
+
+Prior work to cite when presenting the coefficient bound: [Galby, Ouaknine and Worrell, STACS 2015](https://drops.dagstuhl.de/storage/00lipics/lipics-vol030-stacs2015/LIPIcs.STACS.2015.329/LIPIcs.STACS.2015.329.pdf), page 333, gives a coefficient-height estimate for fixed dimension. Our formal statement makes dependence on both recurrence order and input height explicit. Priority of that explicit bound remains unverified.
+
+
+## 30 November 2026, 23:47 Israel
+
+| Work | Result | Next step |
+| --- | --- | --- |
+| MO-306489 | Derived a bound for the determinant in the original question. Lean checked the general coefficient-to-determinant transfer. The proof that the scaled determinant has a nonzero integer square is on paper. | Publish the already checked coefficient statement when GitHub permits branch verification. |
+| Search | [All twelve candidates](screening-2026-11-30/SCREEN-2345.md) from offset 7935 had prior records. MO-306489 returned zero matches. | Rotate to a fresh page. |
+| Credit | Four in-catalog proofs checked locally. Zero public credits verified. GitHub rate-limited the tracker read. | Read the remote head before any leased fast-forward. |
+
+[Determinant argument](mo-306489/DETERMINANT.md) · [Lean transfer](mo-306489/DeterminantTransfer.lean) · [Axiom audit](mo-306489/determinant-check.log)
+
+
+Earlier snapshot: **30 November 2026, 22:36 Israel**. Refresh this page for the latest saved checkpoint; this is not a live execution monitor.
+
+**Verified credited solves: 0 / 6. Complete in-catalog proofs checked locally: 4.**
 
 | Problem | Our work | Official submission/review | Next step |
 | --- | --- | --- | --- |
-| [MO-306489 — Recurrence coefficients](mo-306489/BOUNDS.md) | Lean verified the bound for each repeated-root contribution and reconstructed the full numerator. [25 audited results](mo-306489/axioms.log). | No matching upstream PR or issue found. No submission. | Identify the reconstructed generating series with the input sequence and prove the rational rescaling. |
+| [MO-306489 — Recurrence coefficients](mo-306489/BOUNDS.md#checked-input-bit-bound) | Full proof passed the repository checker locally, including repeated roots. [Proof verdict](mo-306489/proof-check.json) | No upstream PR verified. GitHub created a branch on our fork. The statement write failed and GitHub subsequently reported a rate limit. | Publish the statement on our fork and open the statement-only PR. |
 | [MO-321392 — Polynomial prime-value test](https://mathoverflow.net/questions/321392) | Complete direct-Lean disproof, standard axioms only. Official checker rejects the unregistered problem ID. | Absent from live problem catalog; no submission or credit. | Preserve research; defer platform submission. Check actual catalog eligibility before choosing the next target. |
 | [MO-427112 — Laguerre integral](https://lefttosolve.com/p/mo-427112) | Original real-k proof passed the local repository checker. [Adaptation to proposed factorial sum](mo-427112/pr119041/README.md) passed direct Lean and the axiom audit. | Other authors have open [statement #119041](https://github.com/lefttosolve2/open-math-agents/pull/119041) and [proof #145681](https://github.com/lefttosolve2/open-math-agents/pull/145681). | Monitor both reviews and avoid a duplicate. Recheck on the actual merged statement if a proof is still needed. |
 | [MO-353659 — Constant-term inequality](https://lefttosolve.com/p/mo-353659) | Complete Lean disproof checked locally; equality at n=2 refutes strict positivity | Other contributors' [statement #116825](https://github.com/lefttosolve2/open-math-agents/pull/116825) and [disproof #117869](https://github.com/lefttosolve2/open-math-agents/pull/117869) remain open/unmerged. The disproof received a workflow rejection because the statement is not yet merged; no mathematical rejection is inferred. | Preserve our evidence; avoid duplicate submission; prioritize untouched work. |
-| [MO-362289 — Weighted beta averages](https://lefttosolve.com/p/mo-362289) | Complete 480-line disproof and full finite-family statement both passed the unmodified official checker locally. | Other contributor CydeWeys now has [statement #136579](https://github.com/lefttosolve2/open-math-agents/pull/136579) and [proof #136612](https://github.com/lefttosolve2/open-math-agents/pull/136612), both open/unmerged. Neither is ours. | Preserve our completed proof; avoid a duplicate submission. Monitor review; do not infer acceptance from their proof claim. |
+| [MO-362289 — Weighted beta averages](https://lefttosolve.com/p/mo-362289) | Complete 480-line disproof and full finite-family statement both passed the unmodified official checker locally. | Other contributor CydeWeys now has [statement #136579](https://github.com/lefttosolve2/open-math-agents/pull/136579) and [proof #136612](https://github.com/lefttosolve2/open-math-agents/pull/136612), both open. A further [proof #144504](https://github.com/lefttosolve2/open-math-agents/pull/144504) is open. All three belong to other contributors. | Preserve our completed proof; avoid a duplicate submission. Monitor review; do not infer acceptance from their proof claim. |
 | [MO-257538 — Power-series continuity](https://mathoverflow.net/questions/257538) | Twenty supporting lemmas checked; convergence and discontinuity proved. Full counterexample unfinished; research now deferred. | Other contributors now have [statement #133066](https://github.com/lefttosolve2/open-math-agents/pull/133066) and [proof #133682](https://github.com/lefttosolve2/open-math-agents/pull/133682), both open/unmerged. | Preserve our partial proof; avoid duplicating their simpler construction and find an untouched target. |
 | [MO-512339 — Polynomial convolution](https://mathoverflow.net/questions/512339) | **Partial results checked:** ordinary degree-two bound with C₂=1; counterexample to the separate prime cyclic variant at N=7. | No matching upstream PR or issue found. Novelty and acceptance are unverified. This is not a fourth full source solve. | Full target deferred after a failed structural route; preserve partial results and screen a fresh candidate. |
+
+## Run of 30 November 2026, 22:36 Israel
+
+| Work | Result | Next action |
+| --- | --- | --- |
+| MO-306489 | Prepared and verified a portable statement-only Git commit against the fork branch. The branch still points to its original base. No matching upstream submission. | Publish the statement commit when GitHub writes succeed. |
+| [Candidate screen](screening-2026-11-30/SCREEN-2235.md) | Twenty of 21 catalog entries already have PRs. The questioner for the remaining one acknowledged the explanation in the original discussion. | Exclude these candidates and continue the search. |
+
+## Run of 30 November 2026, 22:22 Israel
+
+| Work | Result | Next action |
+| --- | --- | --- |
+| [Four suggested targets](screening-2026-11-30/SUGGESTIONS.md) | A000079 is Collatz. The A000215 divisibility test matched only 17, 257 and 65537 through 1,000,001. Hodge and Erdős 1160 have existing reductions. | Defer these targets until there is a mathematical opening. |
+| MO-306489 | No matching upstream PR. Verified the fork branch still has no statement file. Both checks passed at the previous checkpoint. GitHub's write and browser editor timed out. | Publish the statement, then submit its PR. Four locally checked catalog proofs, zero verified credits. |
+
+## Run of 30 November 2026, 20:40 Israel
+
+| Work | What changed | Next action |
+| --- | --- | --- |
+| [Recurrence proof](mo-306489/BOUNDS.md#checked-input-bit-bound) | Established an explicit lower bound from the order and input bit length. Both the statement and the finished proof passed the local venue checks. | Open the statement PR after GitHub permits writes. Wait for merge before submitting the proof. |
+| [Erdős #217](erdos-217/RESULT.md) | Located a preprint reporting nonexistence of nine-point planar configurations. | Retire the proposed nine-point construction search. |
+| Official credit | No upstream PR by asafsgit verified. The existing beta and Laguerre PRs belong to other authors. | Verify site attribution after an accepted proof merge. |
+
+## Run of 30 November 2026, 20:01 Israel
+
+| Work | Result | Next action |
+| --- | --- | --- |
+| [MO-306489](mo-306489/BOUNDS.md#actual-roots-and-input-heights) | The formula now uses the actual roots. Lean bounds the growth from rational inputs to the intermediate polynomials. | Bound the final numerator and denominator in terms of the input. |
+| Submissions | No matching recurrence PR or issue. Other contributors have a third open beta PR. Verified asafsgit credits remain 0/6. | Avoid duplicate submissions. |
+
+## Run of 30 November 2026, 19:06 Israel
+
+| Work | Result | Next action |
+| --- | --- | --- |
+| [Rational recurrences](mo-306489/Scaling.lean) | The formula now recovers the original rational sequence for every index, including repeated roots. | Specialize to the characteristic polynomial’s actual roots. |
+| [Coefficient size](mo-306489/RationalBound.lean) | A bound for each nonzero coefficient now follows from integer polynomials determined by the input. | Bound the size of those polynomials in terms of the order and input bit length. |
+| Upstream | No PR opened by asafsgit. The existing Laguerre and beta submissions belong to other contributors and remain under review. | Recheck before submitting. |
 
 ## Run of 30 November 2026, 18:29 Israel
 
 | Work | Result | Next action |
 | --- | --- | --- |
-| [MO-306489](mo-306489/BOUNDS.md) | Eighteen additional supporting theorems passed local Lean checking. The proof handles arbitrary root multiplicities. | Join the two verified generating-series identities for the original recurrence. |
+| [MO-306489 — Recurrence coefficients](mo-306489/BOUNDS.md#actual-roots-and-input-heights) | Lean now constructs the root expansion from the input and controls intermediate sizes, including the root radius. [54 locally audited results](mo-306489/axioms.log). | No matching upstream PR or issue found. No submission. | Carry the input-size bounds through the final coefficient formula. |
 | Upstream | No MO-306489 PR or issue matched. The Laguerre, beta and constant-term PRs remain open under other contributors’ accounts. | Check for duplicates again before submitting. |
 
 ## Run of 30 November 2026, 16:53 Israel
