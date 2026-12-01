@@ -1,0 +1,21 @@
+Requires python-flint 0.9.0. The commands use Arb real ball arithmetic.
+
+python certify-separated.py --max-order 5 --index-bound 11
+Certified 561 minors on [1, 2]; maximum subdivision depth 3.
+Output SHA256 6d61a47a262363537b35e685693974fdb9da81bac662ee6acb5ed8742781577b
+
+python certify-separated.py --max-order 9
+Certified 24 minors on [1, 2]; maximum subdivision depth 5.
+Output SHA256 28c7f6fee24f3b1bd0d8aa7ae0b455ba81f5fc7359f6cf49571924b82744c9c6
+
+Distinct certified minors across both commands: 578.
+
+Independent symbolic determinant checks of the shift formula with exact rational coefficients:
+row offsets | columns | exponent | degree in h | leading coefficient
+[0,2,7,9] [0,1,3,4] 1 2 735/2
+[0,2,7,9] [0,1,3,4] 2 10 490/3
+[1,2,5] [0,2,5] 1 4 3/4
+[1,2,5] [0,2,5] 2 11 1/40
+[0,1,2,3] [0,1,2,3] 1 0 1
+[0,1,2,3] [0,1,2,3] 2 6 16/3
+Each degree and leading coefficient matched the derived formula.
