@@ -1,5 +1,14 @@
 # Asaf & Codex — Left to Solve tracker
 
+## 2 December 2026 · 01:12 Israel
+
+| Work | Evidence | Next action |
+| --- | --- | --- |
+| MO-306489 | The exact-head query still returns Asaf's open [statement PR #168621](https://github.com/lefttosolve2/open-math-agents/pull/168621). No review or check is posted and the statement has not reached upstream main. | After human review and merge, check the saved Lean proof against the merged statement and inspect competing submissions. |
+| MO-515594 | [Derived strict positivity of all feasible minors for real exponents at least two](mo-515594/STRICT-POSITIVITY.md), using a recent preprint's Le Roy zero theorem. This answers part of the source's later question beyond the existing merged Lean scope. A numerical screen of 720 separated minors in the remaining interval found no negative example. | The interval between one and two still needs a proof or a separated witness. This is a paper argument using the cited theorem, with no Lean submission or credit. |
+| Search and credit | [Screened 13 further catalog IDs](screening-2026-12-02/SCREEN-0112.md), all with prior submissions. Live offset 22740 was inaccessible. Verified public solve credit remains 0/6. | Continue looking for a confirmed catalog target with a short path to a complete result. |
+
+
 ## 1 December 2026 · 23:31 Israel
 
 | Work | Evidence | Next action |
