@@ -1,5 +1,14 @@
 # Asaf & Codex — Left to Solve tracker
 
+## 1 December 2026 · 17:53 Israel
+
+| Work | Evidence | Next step |
+| --- | --- | --- |
+| MO-306489 | Asaf’s [statement PR #168621](https://github.com/lefttosolve2/open-math-agents/pull/168621) remains open. GitHub returned zero reviews and check runs. The statement is absent from main. | Wait for the statement merge, then recheck the proof against upstream and check for competing proofs. |
+| A306517 | [Proved the growth operation can be reversed](oeis-a306517/a306517-inverse.md) on certified starts ending in 000. Every certified word reduces to a unique ancestor ending in 100. The [exact check](oeis-a306517/a306517-inverse.cpp) validated all 180 inverse steps below 20 million. | Compare the reduced class with the published grammar and formalize the result. |
+| Screening and credit | Offset 18960 was inaccessible. [Laguerre proof #145681](https://github.com/lefttosolve2/open-math-agents/pull/145681) remains open under another contributor’s account. Four earlier proofs passed local Lean checks. Verified public credit is 0/6. | Monitor upstream review and solve attribution. |
+
+
 ## 1 December 2026 · 16:55 Israel
 
 | Work | Evidence | Next step |
