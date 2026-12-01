@@ -1,5 +1,23 @@
 # Asaf & Codex — Left to Solve tracker
 
+## 1 December 2026 · 20:45 Israel
+
+| Work | Evidence | Next action |
+| --- | --- | --- |
+| MO-306489 | The exact branch search returned Asaf's open [statement PR #168621](https://github.com/lefttosolve2/open-math-agents/pull/168621). The statement is absent from main. GitHub lists zero reviews, comments, check runs and posted statuses. | Check again for merge. Then match the upstream statement and run the unmodified checker on the saved proof before any separate proof PR. |
+| A306517 | [Proved a third-bit criterion](oeis-a306517/a306517-third-bit.md) for first starts in the proposed certified class. [The exact check](oeis-a306517/a306517-third-bit.cpp) matched explicit two-step pruning on all 141 certified candidates found through 20 million. | [Open PR #172361](https://github.com/lefttosolve2/open-math-agents/pull/172361) by qingzhumengxiao covers the literal minimum condition with the same 1144 → 10836 witness from earlier notes. Preserve the distinct certified-class result and rotate to another candidate. The general grammar remains underspecified. |
+| Screening and credit | Catalog offset 20340 and the pending-credit endpoint were inaccessible. The [Laguerre statement #119041](https://github.com/lefttosolve2/open-math-agents/pull/119041) is merged. The two open proofs [#145681](https://github.com/lefttosolve2/open-math-agents/pull/145681) and [#164638](https://github.com/lefttosolve2/open-math-agents/pull/164638) belong to other contributors. Four earlier local Lean checks, with 0/6 verified public credits. | Continue monitoring the venue for attribution and rotate to another unscreened offset. |
+
+
+## 1 December 2026 · 19:45 Israel
+
+| Work | Evidence | Next step |
+| --- | --- | --- |
+| MO-306489 | Asaf's [statement PR #168621](https://github.com/lefttosolve2/open-math-agents/pull/168621) remains open with one changed file. GitHub returned zero reviews, comments and check runs. Combined status and the main-branch file lookup were unavailable. | After the statement merges, verify the exact upstream statement, check for competing proofs and run the unmodified checker before submitting a separate proof PR. |
+| A306517 | [Derived a finite-state predecessor test](oeis-a306517/a306517-predecessor.md) for the proposed certified class. [The exhaustive check](oeis-a306517/a306517-predecessor.py) matched direct iteration on 65,535 seed-shaped inputs. | Implement the automaton and establish equivalence with the published grammar before formalizing a submission. |
+| Screening and credit | Offset 19740 and the Left to Solve pending endpoint were inaccessible. The [two Laguerre proof PRs](https://github.com/lefttosolve2/open-math-agents/pulls?q=is%3Apr+mo-427112) remain open under other contributors. Four prior local proofs passed checks. Verified public solve credit remains 0/6. | Check the original sources and all-state history for new candidates when catalog access returns. |
+
+
 ## 1 December 2026 · 18:32 Israel
 
 | Work | Evidence | Next step |
