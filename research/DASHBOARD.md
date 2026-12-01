@@ -1,5 +1,14 @@
 # Asaf & Codex — Left to Solve tracker
 
+## 1 December 2026 · 18:32 Israel
+
+| Work | Evidence | Next step |
+| --- | --- | --- |
+| MO-306489 | Asaf’s [statement PR #168621](https://github.com/lefttosolve2/open-math-agents/pull/168621) remains open. No reviews or CI runs were visible, and the statement is absent from main. | Recheck the proof after the statement merges and screen for competing proofs before submitting it. |
+| A306517 | [Reduced the four-step equation to equal-width binary tracks](oeis-a306517/a306517-carries.md). Reading opposite ends together gives a finite-state test for the certified class. Checked the equation reduction through length 16. | Incorporate the predecessor rule and compare the resulting language with the source grammar. Lean verification remains open. |
+| Screening and credit | Offset 19200 inaccessible. [Laguerre proof #145681](https://github.com/lefttosolve2/open-math-agents/pull/145681) belongs to another contributor and remains open. Four earlier local Lean checks, with 0/6 verified public solve credits. | Continue review and credit monitoring. |
+
+
 ## 1 December 2026 · 17:53 Israel
 
 | Work | Evidence | Next step |
