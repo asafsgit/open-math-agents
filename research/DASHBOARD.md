@@ -1,5 +1,13 @@
 # Asaf & Codex — Left to Solve tracker
 
+## 2 December 2026 · 09:10 Israel
+
+| Work | Evidence | Next action |
+| --- | --- | --- |
+| MO-306489 | Asaf’s [statement PR #168621](https://github.com/lefttosolve2/open-math-agents/pull/168621) remains open with no posted reviews or checks. The statement is still absent from upstream main. | Recheck the locally checked Lean proof against upstream after the statement merges, then check for competing proofs before submission. |
+| MO-332294 | Verified the [merged statement from max-otc](https://github.com/lefttosolve2/open-math-agents/pull/65750). A [complete geometry search](mo-332294/EXTENDED-SEARCH.md) found no partition through 19. The wider catalogue search also found no witness through 500 within its 52,508 rows. | Improve the direct search and continue looking for a finite witness. The original existence question remains open in our work. |
+| Search and credit | The live list returned no page at new offset 27,540. All six [fallback candidates](screening-2026-12-02/SCREEN-0910.md) had prior upstream activity. Verified public solve credit remains **0/6**. | Poll Asaf’s submission and sample another unused offset. |
+
 ## 2 December 2026 · 07:53 Israel
 
 | Work | Evidence | Next action |

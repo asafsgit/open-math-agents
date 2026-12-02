@@ -1,0 +1,45 @@
+Run: 2026-12-02 09:10 Israel
+
+o10spsr.txt 6
+o11spsr.txt 22
+o12spsr.txt 67
+o13spsr.txt 213
+o14spsr.txt 744
+o15spsr.txt 2609
+o16spsr.txt 9016
+o17spsr.txt 31426
+o9spsr.txt 2
+skinner-00TABLE.txt 13302
+distinct scaled rows 21884
+
+o10spsr.txt 6
+o11spsr.txt 22
+o12spsr.txt 67
+o13spsr.txt 213
+o14spsr.txt 744
+o15spsr.txt 2609
+o16spsr.txt 9016
+o17spsr.txt 31426
+o9spsr.txt 2
+skinner-00TABLE.txt 13302
+one-level compound rows added 30624
+distinct scaled rows 52508
+
+tile count 2, tileable sets 0, undecided dimensions so far 0
+tile count 3, tileable sets 0, undecided dimensions so far 0
+tile count 4, tileable sets 0, undecided dimensions so far 0
+tile count 5, tileable sets 0, undecided dimensions so far 0
+tile count 6, tileable sets 0, undecided dimensions so far 0
+tile count 7, tileable sets 0, undecided dimensions so far 0
+tile count 8, tileable sets 0, undecided dimensions so far 0
+tile count 9, tileable sets 1, undecided dimensions so far 0
+tile count 10, tileable sets 0, undecided dimensions so far 0
+minimum tile count at least 9; tiling rows 1; undecided dimensions 0
+
+The only geometric row, with sides in placement order:
+9 32 33 18 14 4 10 15 7 1 9 8
+
+tiling-dlx0910.txt: n=3 through 500, 498 exhausted, 0 covers, 0 budget hits, maximum states 2997.
+tiling-compound-dlx0910.txt: n=3 through 500, 498 exhausted, 0 covers, 0 budget hits, maximum states 2529.
+tiling-geometry19-dlx0910.txt: n=3 through 19, 17 exhausted, 0 covers, 0 budget hits, maximum states 1.
+The 32 by 33 layout was independently checked using all grid cells.
