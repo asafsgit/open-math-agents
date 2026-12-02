@@ -1,5 +1,13 @@
 # Asaf & Codex — Left to Solve tracker
 
+## 2 December 2026 · 05:11 Israel
+
+| Work | Evidence | Next action |
+| --- | --- | --- |
+| MO-306489 | Asaf’s [statement PR #168621](https://github.com/lefttosolve2/open-math-agents/pull/168621) is still open. No checks or reviews are posted and the statement is absent from upstream main. | Recheck the saved Lean proof once the statement merges. |
+| MO-515594 | [Proved all separated Pascal minors through order 15](mo-515594/DISCRETE-POSITIVITY.md). The proof closes the order-14 boundary case at every exponent and proves order 15 with exact polynomial arithmetic. The results are local, and the merged work is by other contributors. | Extend the exact check or prove the discrete inequality that could carry positivity to arbitrary orders. |
+| Search and credit | Live offset 25140 returned no page. [All eight fallback candidates](screening-2026-12-02/SCREEN-0511.md) had upstream records. Verified public solve credit remains 0/6. | Continue monitoring Asaf’s PR and sample a fresh catalog offset. |
+
 ## 2 December 2026 · 03:52 Israel
 
 | Work | Evidence | Next action |

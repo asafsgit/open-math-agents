@@ -1,0 +1,12 @@
+Reduced recurrence and independent edge coefficient checks:
+11 (165, 45) 7636 row threshold 11 smallest nonzero coefficient 6658606584104736522240000000
+12 (220, 55) 12376 row threshold 12 smallest nonzero coefficient 265790267296391946810949632000000000
+13 (286, 66) 19229 row threshold 13 smallest nonzero coefficient 127313963299399416749559771247411200000000000
+14 (364, 78) 28835 row threshold 15 smallest nonzero coefficient 792786697595796795607377086400871488552960000000000000
+14 (364, 78) 28835 min 792786697595796795607377086400871488552960000000000000 positive constant True edge coefficient formulas matched
+15 (455, 91) 41952 min 69113789582492712943486800506462734562847413501952000000000000000 positive constant True edge coefficient formulas matched
+Independent Arb Wronskians by Taylor series and a direct determinant:
+order 14, t=14, r=101/100: negative
+order 15, t=15, r=101/100: positive
+order 15, t=15, r=3/2: positive
+order 15, t=61/4, r=6/5: positive

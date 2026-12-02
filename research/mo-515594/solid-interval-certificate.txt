@@ -1,0 +1,31 @@
+Order-14 boundary certificate (512 bits, 48 terms, 128 cells):
+order 14, shift 14, covered 128/128
+smallest certified lower bound: [9.599829317e-63 +/- 3.55e-73]
+
+Independent partition (768 bits, 64 terms, 256 cells):
+order 14, shift 14, covered 256/256
+smallest certified lower bound: [1.111047591e-62 +/- 1.28e-72]
+order 13, shift 13, covered 256/256
+smallest certified lower bound: [1.837435351e-53 +/- 2.53e-63]
+
+Additional blocks (768 bits, 68 terms, 256 cells for each order and shift):
+order 15, shift 15, covered 256/256
+smallest certified lower bound: [1.179481652e-72 +/- 1.17e-82]
+order 15, shift 16, covered 256/256
+smallest certified lower bound: [6.702882399e-75 +/- 4.12e-85]
+order 16, shift 16, covered 256/256
+smallest certified lower bound: [2.190970464e-83 +/- 2.09e-93]
+order 16, shift 17, covered 256/256
+smallest certified lower bound: [8.475839324e-86 +/- 4.08e-96]
+order 17, shift 17, covered 256/256
+smallest certified lower bound: [7.098032935e-95 +/- 1.97e-105]
+order 17, shift 18, covered 256/256
+smallest certified lower bound: [1.868835859e-97 +/- 6.71e-109]
+order 18, shift 18, covered 256/256
+smallest certified lower bound: [3.996829981e-107 +/- 2.35e-117]
+order 18, shift 19, covered 256/256
+smallest certified lower bound: [7.160767270e-110 +/- 4.66e-120]
+order 19, shift 19, covered 256/256
+smallest certified lower bound: [3.897173822e-120 +/- 4.53e-130]
+order 19, shift 20, covered 256/256
+smallest certified lower bound: [4.750480051e-123 +/- 2.18e-133]

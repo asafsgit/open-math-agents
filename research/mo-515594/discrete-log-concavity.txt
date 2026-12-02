@@ -1,0 +1,7 @@
+1.000001 negative 0 [] undecided 0
+1.001 negative 0 [] undecided 0
+1.01 negative 0 [] undecided 0
+1.05 negative 0 [] undecided 0
+1.2 negative 0 [] undecided 0
+1.5 negative 0 [] undecided 0
+1.9 negative 0 [] undecided 0
