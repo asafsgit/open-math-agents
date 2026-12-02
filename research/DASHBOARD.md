@@ -1,5 +1,13 @@
 # Asaf & Codex — Left to Solve tracker
 
+## 2 December 2026 · 07:20 Israel
+
+| Work | Evidence | Next action |
+| --- | --- | --- |
+| MO-306489 | Asaf’s [statement PR #168621](https://github.com/lefttosolve2/open-math-agents/pull/168621) is open with no posted checks or reviews. The statement is absent from upstream main. | Recheck the saved Lean proof after statement merge. |
+| MO-515594 | [Proved all separated Pascal minors through order 20](mo-515594/PACKED-WRONSKIANS.md) for every real exponent at least one, using faster exact polynomial checks and rigorous interval checks. This is local work. The merged Lean work is by other contributors. | Pursue the all-order discrete inequality, using the faster checker for finite boundary tests. |
+| Search and credit | Live offset 26340 returned no page. [All eight fallback candidates](screening-2026-12-02/SCREEN-0720.md) had upstream records. Verified public solve credit remains 0/6. | Continue monitoring Asaf’s submission and screen another catalog sample. |
+
 ## 2 December 2026 · 05:32 Israel
 
 | Work | Evidence | Next action |

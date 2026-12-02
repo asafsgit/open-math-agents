@@ -1,0 +1,23 @@
+2 4 128 positive for 1 < r <= 2, equality at r=1
+2 5 128 positive for 1 < r <= 2, equality at r=1
+2 6 128 positive for 1 < r <= 2, equality at r=1
+2 7 128 positive for 1 < r <= 2, equality at r=1
+3 5 128 positive for 1 < r <= 2, equality at r=1
+3 6 128 positive for 1 < r <= 2, equality at r=1
+3 7 128 positive for 1 < r <= 2, equality at r=1
+3 8 128 positive for 1 < r <= 2, equality at r=1
+4 6 128 positive for 1 < r <= 2, equality at r=1
+4 7 128 positive for 1 < r <= 2, equality at r=1
+4 8 128 positive for 1 < r <= 2, equality at r=1
+4 9 128 positive for 1 < r <= 2, equality at r=1
+5 7 128 positive for 1 < r <= 2, equality at r=1
+5 8 128 positive for 1 < r <= 2, equality at r=1
+5 9 128 positive for 1 < r <= 2, equality at r=1
+5 10 128 positive for 1 < r <= 2, equality at r=1
+6 8 128 positive for 1 < r <= 2, equality at r=1
+6 9 128 positive for 1 < r <= 2, equality at r=1
+6 10 128 positive for 1 < r <= 2, equality at r=1
+6 11 128 positive for 1 < r <= 2, equality at r=1
+
+Finer mesh, 256 cells:
+7 9 256 positive for 1 < r <= 2, equality at r=1
