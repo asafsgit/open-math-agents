@@ -1,0 +1,4 @@
+16 (560, 105) 59466 min 90378331112371142262979521568630736335023247731599748366336000000000000000000 positive constant True edge coefficient formulas matched
+order 16 boundary 2 sign variations (('1.00009406', 1), ('1.00009408', -1), ('1.30702', -1), ('1.30703', 1))
+
+Reproduction: python check-reduced-wronskians.py --max-order 16

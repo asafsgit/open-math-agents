@@ -1,0 +1,4 @@
+order 16, shift 16, covered 512/512
+smallest certified lower bound: [2.309269143e-83 +/- 3.21e-93]
+
+Reproduction: python certify-solid-interval.py --order 16 --shift 16 --subdivisions 512 --terms 64 --bits 896

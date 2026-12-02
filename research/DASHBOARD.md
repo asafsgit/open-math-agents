@@ -1,5 +1,13 @@
 # Asaf & Codex — Left to Solve tracker
 
+## 2 December 2026 · 05:32 Israel
+
+| Work | Evidence | Next action |
+| --- | --- | --- |
+| MO-306489 | Asaf’s [statement PR #168621](https://github.com/lefttosolve2/open-math-agents/pull/168621) is still open with no posted checks or reviews. Its statement is absent from upstream main. | Recheck the saved proof after the statement merges. |
+| MO-515594 | [Extended the local Pascal proof through order 16](mo-515594/INDUCTION-CRITERION.md) for every real exponent at least one. Derived a sufficient curvature inequality for all orders and proved it for sufficiently large shifts in each fixed order. The merged Lean work is by other contributors. | Prove the curvature inequality down to the smallest shifts at arbitrary order, or extend the finite certificates. |
+| Search and credit | Live offset 25740 returned no page. [All 13 fallback candidates](screening-2026-12-02/SCREEN-0532.md) already had upstream records. Verified public solve credit remains 0/6. | Continue monitoring Asaf’s PR and rotate to another catalog offset. |
+
 ## 2 December 2026 · 05:11 Israel
 
 | Work | Evidence | Next action |
