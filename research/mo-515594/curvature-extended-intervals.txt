@@ -1,0 +1,15 @@
+Orders 7, 8: 256 cells. Order 7 uses 72 terms at 1024 bits. Order 8 uses 96 terms at 1280 bits.
+Order 10: 512 cells, 128 terms, 1536 bits.
+7 9 256 positive for 1 < r <= 2, equality at r=1
+7 10 256 positive for 1 < r <= 2, equality at r=1
+7 11 256 positive for 1 < r <= 2, equality at r=1
+7 12 256 positive for 1 < r <= 2, equality at r=1
+8 10 256 positive for 1 < r <= 2, equality at r=1
+8 11 256 positive for 1 < r <= 2, equality at r=1
+8 12 256 positive for 1 < r <= 2, equality at r=1
+8 13 256 positive for 1 < r <= 2, equality at r=1
+10 12 512 positive for 1 < r <= 2, equality at r=1
+10 13 512 positive for 1 < r <= 2, equality at r=1
+
+Order 9: 512 cells, 112 terms, 1408 bits.
+9 11 512 positive for 1 < r <= 2, equality at r=1

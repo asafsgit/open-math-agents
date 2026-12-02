@@ -62,9 +62,14 @@ def main():
     parser.add_argument("--min-order", type=int, default=2)
     parser.add_argument("--cells", type=int, default=128)
     parser.add_argument("--shifts", type=int, default=4)
+    parser.add_argument("--terms", type=int, default=72)
+    parser.add_argument("--bits", type=int, default=1024)
     args = parser.parse_args()
-    ctx.prec = 1024
-    ctx.cap = 72
+    if not (2 <= args.min_order <= args.max_order and args.shifts > 0 and args.cells > 1
+            and args.terms >= 3 and args.bits >= 128):
+        parser.error("require a valid order range, positive shifts, and sufficient series precision")
+    ctx.prec = args.bits
+    ctx.cap = args.terms
     for order in range(args.min_order, args.max_order + 1):
         for shift in range(order + 2, order + 2 + args.shifts):
             certify(order, shift, args.cells, ctx.cap)

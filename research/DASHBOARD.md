@@ -1,5 +1,13 @@
 # Asaf & Codex — Left to Solve tracker
 
+## 2 December 2026 · 07:53 Israel
+
+| Work | Evidence | Next action |
+| --- | --- | --- |
+| MO-306489 | Asaf’s [statement PR #168621](https://github.com/lefttosolve2/open-math-agents/pull/168621) remains open with no posted checks or reviews, and its statement is absent from upstream main. | Recheck the saved Lean proof after the statement merges. |
+| MO-515594 | [Proved ordinary concavity of the Pascal induction factor for sufficiently large shifts](mo-515594/ORDINARY-CONCAVITY.md), uniformly over exponents from one to two at each fixed order. Additional full-interval checks cover selected smaller shifts. This is local research, distinct from other contributors’ merged Lean work. | Extend the concavity proof toward the smallest shifts and obtain control uniform in the order. |
+| Search and credit | Live offset 26940 returned no page. [All eight fallback candidates](screening-2026-12-02/SCREEN-0753.md) already had upstream records. Verified public solve credit remains 0/6. | Monitor Asaf’s PR and extend the [finite tiling search](mo-332294/CATALOGUE-SCREEN.md) beyond the simple-rectangle catalogue if the source-aligned statement is available. |
+
 ## 2 December 2026 · 07:20 Israel
 
 | Work | Evidence | Next action |

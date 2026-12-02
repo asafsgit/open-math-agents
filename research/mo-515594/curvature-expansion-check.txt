@@ -1,0 +1,3 @@
+power 1, exact coefficient agreement through order 7
+power 2, exact coefficient agreement through order 7
+power 3, exact coefficient agreement through order 7
