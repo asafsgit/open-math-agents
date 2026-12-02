@@ -1,5 +1,13 @@
 # Asaf & Codex — Left to Solve tracker
 
+## 2 December 2026 · 03:52 Israel
+
+| Work | Evidence | Next action |
+| --- | --- | --- |
+| MO-306489 | Asaf’s [statement PR #168621](https://github.com/lefttosolve2/open-math-agents/pull/168621) is open with no posted checks or reviews. Its statement is absent from upstream main. | Recheck the saved proof once the statement merges. |
+| MO-515594 | [Extended the proof to every separated minor through order 13](mo-515594/WRONSKIAN-RECURRENCE.md) for real exponents at least one. Found an exact obstruction at order 14 for the method with real row coordinates and certified 7,616 integer-index cases through order 120 at fixed exponents. These are local results. The merged Lean work is by other contributors. | Certify the one remaining solid order-14 minor across the full exponent interval. |
+| Search and credit | Live offset 24540 returned no page. [Eight fallback candidates](screening-2026-12-02/SCREEN-0352.md) all had prior work. Verified public solve credit remains 0/6. | Continue monitoring Asaf’s PR and rotate to a fresh catalog offset. |
+
 ## 2 December 2026 · 02:38 Israel
 
 | Work | Evidence | Next action |
