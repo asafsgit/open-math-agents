@@ -1,5 +1,13 @@
 # Asaf & Codex — Left to Solve tracker
 
+## 2 December 2026 · 02:38 Israel
+
+| Work | Evidence | Next action |
+| --- | --- | --- |
+| MO-306489 | Asaf's [statement PR #168621](https://github.com/lefttosolve2/open-math-agents/pull/168621) remains open on the expected branch. No checks or reviews are posted. The statement is absent from upstream main. | Recheck the saved Lean proof against the merged statement once it reaches main. |
+| MO-515594 | [Proved positivity for all separated Pascal minors through order 10](mo-515594/WRONSKIAN-CERTIFICATE.md) for every real exponent at least one, using exact integer polynomial checks and a determinant argument. This is local research. The merged work on this problem is by other contributors. | Seek a proof that the coefficient pattern holds at arbitrary order, or a larger separated counterexample. |
+| Search and credit | The live catalog did not serve offset 23940. Verified public solve credit remains 0/6. | Sample a fresh offset when the catalog responds and continue monitoring Asaf's statement. |
+
 ## 2 December 2026 · 01:38 Israel
 
 | Work | Evidence | Next action |
