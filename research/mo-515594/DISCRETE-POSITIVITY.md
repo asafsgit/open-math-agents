@@ -26,7 +26,7 @@ The order-14 run covered all 128 equal intervals of \([1,2]\) with 48 coefficien
 
 ## Next orders and a possible discrete induction
 
-The same method certifies the first two shifts in orders 16–19. These are individual integer-row blocks. The [high-order scan](solid-large-grid.txt) also certified 18,384 distinct order–shift–exponent triples through order 384, using four shifts starting at the order and twelve rational exponents. Every determinant checked was positive. Finite exponent and shift grids give no all-order conclusion.
+The same method certifies the first two shifts in orders 16–20. These are individual integer-row blocks. The [high-order scan](solid-large-grid.txt) also certified 18,384 distinct order–shift–exponent triples through order 384, using four shifts starting at the order and twelve rational exponents. Every determinant checked was positive. Finite exponent and shift grids give no all-order conclusion.
 
 For a possible induction, set \(B_k(s)=\det(p_j(s+i)^r)_{i,j=0}^{k-1}\), with \(p_j(t)=t(t-1)\cdots(t-j+1)\). Desnanot–Jacobi combined with \(p_{j+1}(t)=t\,p_j(t-1)\) yields the identity
 \[

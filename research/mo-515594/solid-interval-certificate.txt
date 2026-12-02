@@ -29,3 +29,7 @@ order 19, shift 19, covered 256/256
 smallest certified lower bound: [3.897173822e-120 +/- 4.53e-130]
 order 19, shift 20, covered 256/256
 smallest certified lower bound: [4.750480051e-123 +/- 2.18e-133]
+order 20, shift 20, covered 256/256
+smallest certified lower bound: [6.551616362e-134 +/- 3.32e-144]
+order 20, shift 21, covered 256/256
+smallest certified lower bound: [5.432746775e-137 +/- 1.05e-147]
