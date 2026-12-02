@@ -1,0 +1,123 @@
+2026-12-02, 10:43 Israel
+
+Geometry using the prior exhaustive enumerator at bound 24, through subset size 11
+size 2, tileable 0, undecided 0
+size 3, tileable 0, undecided 0
+size 4, tileable 0, undecided 0
+size 5, tileable 0, undecided 0
+size 6, tileable 0, undecided 0
+size 7, tileable 0, undecided 0
+size 8, tileable 0, undecided 0
+size 9, tileable 1, undecided 0
+size 10, tileable 0, undecided 0
+size 11, tileable 0, undecided 0
+
+Independent complement grid checks
+18 [2, 3, 5, 6, 11, 12, 13, 16, 17] [(27, 39)] no rectangle
+19 [2, 3, 5, 6, 11, 12, 13, 16, 17, 19] [] no rectangle
+20 [2, 3, 5, 6, 11, 12, 13, 16, 17, 19, 20] [] no rectangle
+21 [2, 3, 5, 6, 11, 12, 13, 16, 17, 19, 20, 21] [(41, 55)] no rectangle
+22 [2, 3, 5, 6, 11, 12, 13, 16, 17, 19, 20, 21, 22] [(33, 83)] no rectangle
+23 [2, 3, 5, 6, 11, 12, 13, 16, 17, 19, 20, 21, 22, 23] [(38, 86), (43, 76)] no rectangle
+24 [2, 3, 5, 6, 11, 12, 13, 16, 17, 19, 20, 21, 22, 23, 24] [(31, 124), (62, 62)] no rectangle
+
+Catalogue
+501 exhausted 2379
+502 exhausted 2295
+503 exhausted 2237
+504 exhausted 2351
+505 exhausted 2382
+506 exhausted 2524
+507 exhausted 2594
+508 exhausted 2655
+509 exhausted 1641
+510 exhausted 1663
+511 exhausted 1882
+512 exhausted 1899
+513 exhausted 1970
+514 exhausted 1966
+515 exhausted 1871
+516 exhausted 1937
+517 exhausted 1728
+518 exhausted 1791
+519 exhausted 1909
+520 exhausted 2049
+521 exhausted 2013
+522 exhausted 2175
+523 exhausted 1947
+524 exhausted 1951
+525 exhausted 2153
+526 exhausted 2170
+527 exhausted 2098
+528 exhausted 2197
+529 exhausted 2051
+530 exhausted 2133
+531 exhausted 2126
+532 exhausted 2400
+533 exhausted 2424
+534 exhausted 2465
+535 exhausted 2356
+536 exhausted 2407
+537 exhausted 2619
+538 exhausted 2614
+539 exhausted 2749
+540 exhausted 3052
+541 exhausted 2662
+542 exhausted 2723
+543 exhausted 2885
+544 exhausted 2960
+545 exhausted 3266
+546 exhausted 3400
+547 exhausted 1283
+548 exhausted 1362
+549 exhausted 1462
+550 exhausted 1587
+551 exhausted 1694
+552 exhausted 1971
+553 exhausted 1936
+554 exhausted 2002
+555 exhausted 2103
+556 exhausted 2180
+557 exhausted 2336
+558 exhausted 2353
+559 exhausted 2343
+560 exhausted 2639
+561 exhausted 2592
+562 exhausted 2700
+563 exhausted 4400
+564 exhausted 4541
+565 exhausted 4777
+
+Revised search at bound 23, with complement and perimeter filtering
+size 2, tileable 0, undecided 0, tested 253
+size 3, tileable 0, undecided 0, tested 1771
+size 4, tileable 0, undecided 0, tested 8855
+size 5, tileable 0, undecided 0, tested 33649
+size 6, tileable 0, undecided 0, tested 100947
+size 7, tileable 0, undecided 0, tested 245157
+size 8, tileable 0, undecided 0, tested 490314
+size 9, tileable 1, undecided 0, tested 817190
+size 10, tileable 0, undecided 0, tested 195925
+size 11, tileable 0, undecided 0, tested 201783
+
+3 exhausted
+4 exhausted
+5 exhausted
+6 exhausted
+7 exhausted
+8 exhausted
+9 exhausted
+10 exhausted
+11 exhausted
+12 exhausted
+13 exhausted
+14 exhausted
+15 exhausted
+16 exhausted
+17 exhausted
+18 exhausted
+19 exhausted
+20 exhausted
+21 exhausted
+22 exhausted
+23 exhausted

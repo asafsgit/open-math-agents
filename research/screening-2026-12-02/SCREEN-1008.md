@@ -1,0 +1,14 @@
+# Candidate screen on 2 December 2026 at 10:08 Israel
+
+The live unsolved catalog returned no page at the new offset 26,160 (limit 60). The fallback was a bounded screen of four Erdős problems. All-state results below use direct upstream GitHub issue and pull-request search. Search can match references in other problems, so a search count is only a discovery aid.
+
+| Candidate | Source and upstream evidence | Decision |
+| --- | --- | --- |
+| Erdős #12 | [Source](https://www.erdosproblems.com/12) · 121 upstream hits, including [#176396](https://github.com/lefttosolve2/open-math-agents/pull/176396) | Defer. Multiple variants already have active work and the source asks for asymptotic bounds. |
+| Erdős #124 | [Source history](https://www.erdosproblems.com/history/124) · [formalization and bibliography](https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/124.lean) · no upstream hits for `erdos-124` or `erdos_124` | Defer. The zero-exponent case has a published formalization, and the open positive-exponent variant asks for eventual coverage. The modular observation below explains why a simple residue counterexample will not work. |
+| Erdős #177 | [Source](https://www.erdosproblems.com/177) · three upstream hits, including [#133350](https://github.com/lefttosolve2/open-math-agents/pull/133350) and [#112595](https://github.com/lefttosolve2/open-math-agents/pull/112595) | Defer. Existing work on the extremal graph question. |
+| Erdős #951 | [Source](https://www.erdosproblems.com/951) · 24 upstream hits, including [#164729](https://github.com/lefttosolve2/open-math-agents/pull/164729) | Defer. Finding an infinite sequence of distinct Gaussian primes with bounded jumps has substantial existing activity and no short approach identified here. |
+
+## A modular check on Erdős #124
+
+When the bases $d_1,\ldots,d_r$ have gcd one, for every modulus $m$ and every exponent cutoff $K$, each residue class modulo $m$ occurs among sums of the allowed distinct powers with exponents at least $K$. For each base choose a residue $a_i$ of $d_i^j\bmod m$ that occurs infinitely often. For every prime dividing $m$, some base is coprime to that prime, so the corresponding $a_i$ is nonzero modulo the prime. Consequently $\gcd(m,a_1,\ldots,a_r)=1$. The residues $a_i$ generate the full additive group modulo $m$. Represent a target as a combination with nonnegative integer coefficients, then realize each coefficient by choosing that many distinct exponents attaining the corresponding $a_i$. By raising the exponent cutoff, or adding $m$ powers of one base with the same residue, each class has arbitrarily large representatives. This rules out whole missing residue classes. The open statement requires every sufficiently large integer to be represented.
