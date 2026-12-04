@@ -1,0 +1,275 @@
+Cell 20: completed destination modules and old-band links, 4 December 2026 Israel
+
+20:34:00 UTC FrontierStep020Band00 checked
+20:34:00 UTC FrontierStep020Band01 checked
+20:34:00 UTC FrontierStep020Band02 checked
+20:34:00 UTC FrontierStep020Band03 checked
+20:34:00 UTC FrontierStep020Band04 checked
+20:34:00 UTC FrontierStep020Band05 checked
+20:34:00 UTC FrontierStep020Band06 checked
+20:34:00 UTC FrontierStep020Band07 checked
+20:34:00 UTC FrontierStep020Band08 checked
+20:34:00 UTC FrontierStep020Band09 checked
+20:34:00 UTC FrontierStep020Band10 checked
+20:34:00 UTC FrontierStep020Band11 checked
+20:34:00 UTC FrontierStep020Band12 checked
+20:34:00 UTC FrontierStep020Band13 checked
+20:34:00 UTC FrontierStep020Band14 checked
+20:34:00 UTC FrontierStep020Band15 checked
+20:34:00 UTC FrontierStep020Band16 checked
+20:34:00 UTC FrontierStep020Band17 checked
+20:34:00 UTC FrontierStep020Band18 checked
+20:34:00 UTC FrontierStep020Band19 checked
+20:34:00 UTC FrontierStep020Band20 checked
+20:34:00 UTC FrontierStep020Band21 checked
+20:34:00 UTC FrontierStep020Band22 checked
+20:34:00 UTC FrontierStep020Band23 checked
+20:34:00 UTC FrontierStep020Band24 checked
+20:34:00 UTC FrontierStep020Band25 checked
+20:34:00 UTC FrontierStep020Band26 checked
+20:34:00 UTC FrontierStep020Band27 checked
+20:34:00 UTC FrontierStep020Band28 checked
+20:34:00 UTC FrontierStep020Band29 checked
+20:34:00 UTC FrontierStep020Band30 checked
+20:34:00 UTC FrontierStep020Band31 checked
+20:34:00 UTC FrontierStep020Band32 checked
+20:34:00 UTC FrontierStep020Band33 checked
+20:34:00 UTC FrontierStep020Band34 checked
+20:34:00 UTC FrontierStep020Band35 checked
+20:34:00 UTC FrontierStep020Band36 checked
+20:34:00 UTC FrontierStep020Band37 checked
+20:34:00 UTC FrontierStep020Band38 checked
+20:34:00 UTC FrontierStep020Band39 checked
+20:34:00 UTC FrontierStep020Band40 checked
+20:34:00 UTC FrontierStep020Band41 checked
+20:34:00 UTC FrontierStep020Band42 checked
+20:34:00 UTC FrontierStep020Band43 checked
+20:34:00 UTC FrontierStep020Band44 checked
+20:34:00 UTC FrontierStep020Band45 checked
+20:34:00 UTC FrontierStep020Band46 checked
+20:34:00 UTC FrontierStep020Band47 checked
+20:34:00 UTC FrontierStep020Band48 checked
+20:34:00 UTC FrontierStep020Band49 checked
+20:34:00 UTC FrontierStep020Band50 checked
+20:34:00 UTC FrontierStep020Band51 checked
+20:34:00 UTC FrontierStep020Band52 checked
+20:34:00 UTC FrontierStep020Band53 checked
+20:34:00 UTC FrontierStep020Band54 checked
+20:34:00 UTC FrontierStep020Band55 checked
+20:34:00 UTC FrontierStep020Band56 checked
+20:34:00 UTC FrontierStep020Band57 checked
+20:34:00 UTC FrontierStep020Band58 checked
+20:34:00 UTC FrontierStep020Band59 checked
+20:34:00 UTC FrontierStep020Band60 checked
+20:34:00 UTC FrontierStep020Band61 checked
+20:34:00 UTC FrontierStep020Band62 checked
+20:34:00 UTC FrontierStep020Band63 checked
+20:34:00 UTC FrontierStep020Band64 checked
+20:34:00 UTC FrontierStep020Band65 checked
+20:34:00 UTC FrontierStep020Band66 checked
+20:34:00 UTC FrontierStep020Band67 checked
+20:34:00 UTC FrontierStep020Band68 checked
+20:34:00 UTC FrontierStep020BandL00 checked
+20:34:00 UTC FrontierStep020BandL01 checked
+20:34:00 UTC FrontierStep020BandL02 checked
+20:34:00 UTC FrontierStep020BandL03 checked
+20:34:00 UTC FrontierStep020BandL04 checked
+20:34:00 UTC FrontierStep020BandL05 checked
+20:34:00 UTC FrontierStep020BandL06 checked
+20:34:00 UTC FrontierStep020BandL07 checked
+20:34:00 UTC FrontierStep020BandL08 checked
+20:34:00 UTC FrontierStep020BandL09 checked
+20:34:00 UTC FrontierStep020BandL10 checked
+20:34:00 UTC FrontierStep020BandL11 checked
+20:34:00 UTC FrontierStep020BandL12 checked
+20:34:00 UTC FrontierStep020BandL13 checked
+20:34:00 UTC FrontierStep020BandL14 checked
+20:34:00 UTC FrontierStep020BandL15 checked
+20:34:00 UTC FrontierStep020BandL16 checked
+20:34:00 UTC FrontierStep020BandL17 checked
+20:34:00 UTC FrontierStep020BandL18 checked
+20:34:00 UTC FrontierStep020BandL19 checked
+20:34:00 UTC FrontierStep020BandL20 checked
+20:34:00 UTC FrontierStep020BandL21 checked
+20:34:00 UTC FrontierStep020BandL22 checked
+20:34:00 UTC FrontierStep020BandL23 checked
+20:34:00 UTC FrontierStep020BandL24 checked
+20:34:00 UTC FrontierStep020BandL25 checked
+20:34:00 UTC FrontierStep020BandL26 checked
+20:34:00 UTC FrontierStep020BandL27 checked
+20:34:00 UTC FrontierStep020BandL28 checked
+20:34:00 UTC FrontierStep020BandL29 checked
+20:34:00 UTC FrontierStep020BandL30 checked
+20:34:00 UTC FrontierStep020BandL31 checked
+20:34:00 UTC FrontierStep020BandL32 checked
+20:34:00 UTC FrontierStep020BandL33 checked
+20:34:00 UTC FrontierStep020BandL34 checked
+20:34:00 UTC FrontierStep020BandLL00 checked
+20:34:00 UTC FrontierStep020BandLL01 checked
+20:34:00 UTC FrontierStep020BandLL02 checked
+20:34:00 UTC FrontierStep020BandLL03 checked
+20:34:00 UTC FrontierStep020BandLL04 checked
+20:34:00 UTC FrontierStep020BandLL05 checked
+20:34:00 UTC FrontierStep020BandLL06 checked
+20:34:00 UTC FrontierStep020BandLL07 checked
+20:34:00 UTC FrontierStep020BandLL08 checked
+20:34:00 UTC FrontierStep020BandLL09 checked
+20:34:00 UTC FrontierStep020BandLL10 checked
+20:34:00 UTC FrontierStep020BandLL11 checked
+20:34:00 UTC FrontierStep020BandLL12 checked
+20:34:00 UTC FrontierStep020BandLL13 checked
+20:34:00 UTC FrontierStep020BandLL14 checked
+20:34:00 UTC FrontierStep020BandLL15 checked
+20:34:00 UTC FrontierStep020BandLL16 checked
+20:34:00 UTC FrontierStep020BandLL17 checked
+20:34:00 UTC FrontierStep020BandLR00 checked
+20:34:00 UTC FrontierStep020BandLR01 checked
+20:34:00 UTC FrontierStep020BandLR02 checked
+20:34:00 UTC FrontierStep020BandLR03 checked
+20:34:00 UTC FrontierStep020BandLR04 checked
+20:34:00 UTC FrontierStep020BandLR05 checked
+20:34:00 UTC FrontierStep020BandLR06 checked
+20:34:00 UTC FrontierStep020BandLR07 checked
+20:34:00 UTC FrontierStep020BandLR08 checked
+20:34:00 UTC FrontierStep020BandLR09 checked
+20:34:00 UTC FrontierStep020BandLR10 checked
+20:34:00 UTC FrontierStep020BandLR11 checked
+20:34:00 UTC FrontierStep020BandLR12 checked
+20:34:00 UTC FrontierStep020BandLR13 checked
+20:34:00 UTC FrontierStep020BandLR14 checked
+20:34:00 UTC FrontierStep020BandLR15 checked
+20:34:00 UTC FrontierStep020BandLR16 checked
+20:34:00 UTC FrontierStep020BandLR17 checked
+20:34:00 UTC FrontierStep020BandR00 checked
+20:34:00 UTC FrontierStep020BandR01 checked
+20:34:00 UTC FrontierStep020BandR02 checked
+20:34:00 UTC FrontierStep020BandR03 checked
+20:34:00 UTC FrontierStep020BandR04 checked
+20:34:00 UTC FrontierStep020BandR05 checked
+20:34:00 UTC FrontierStep020BandR06 checked
+20:34:00 UTC FrontierStep020BandR07 checked
+20:34:00 UTC FrontierStep020BandR08 checked
+20:34:00 UTC FrontierStep020BandR09 checked
+20:34:00 UTC FrontierStep020BandR10 checked
+20:34:00 UTC FrontierStep020BandR11 checked
+20:34:00 UTC FrontierStep020BandR12 checked
+20:34:00 UTC FrontierStep020BandR13 checked
+20:34:00 UTC FrontierStep020BandR14 checked
+20:34:00 UTC FrontierStep020BandR15 checked
+20:34:00 UTC FrontierStep020BandR16 checked
+20:34:00 UTC FrontierStep020BandR17 checked
+20:34:00 UTC FrontierStep020BandR18 checked
+20:34:00 UTC FrontierStep020BandR19 checked
+20:34:00 UTC FrontierStep020BandR20 checked
+20:34:00 UTC FrontierStep020BandR21 checked
+20:34:00 UTC FrontierStep020BandR22 checked
+20:34:00 UTC FrontierStep020BandR23 checked
+20:34:00 UTC FrontierStep020BandR24 checked
+20:34:00 UTC FrontierStep020BandR25 checked
+20:34:00 UTC FrontierStep020BandR26 checked
+20:34:00 UTC FrontierStep020BandR27 checked
+20:34:00 UTC FrontierStep020BandR28 checked
+20:34:00 UTC FrontierStep020BandR29 checked
+20:34:00 UTC FrontierStep020BandR30 checked
+20:34:00 UTC FrontierStep020BandR31 checked
+20:34:00 UTC FrontierStep020BandR32 checked
+20:34:00 UTC FrontierStep020BandR33 checked
+20:34:00 UTC FrontierStep020BandR34 checked
+20:34:00 UTC FrontierStep020BandRL00 checked
+20:34:00 UTC FrontierStep020BandRL01 checked
+20:34:00 UTC FrontierStep020BandRL02 checked
+20:34:00 UTC FrontierStep020BandRL03 checked
+20:34:00 UTC FrontierStep020BandRL04 checked
+20:34:00 UTC FrontierStep020BandRL05 checked
+20:34:00 UTC FrontierStep020BandRL06 checked
+20:34:00 UTC FrontierStep020BandRL07 checked
+20:34:00 UTC FrontierStep020BandRL08 checked
+20:34:00 UTC FrontierStep020BandRL09 checked
+20:34:00 UTC FrontierStep020BandRL10 checked
+20:34:00 UTC FrontierStep020BandRL11 checked
+20:34:00 UTC FrontierStep020BandRL12 checked
+20:34:00 UTC FrontierStep020BandRL13 checked
+20:34:00 UTC FrontierStep020BandRL14 checked
+20:34:00 UTC FrontierStep020BandRL15 checked
+20:34:00 UTC FrontierStep020BandRL16 checked
+20:34:00 UTC FrontierStep020BandRL17 checked
+20:34:00 UTC FrontierStep020BandRL18 checked
+20:34:00 UTC FrontierStep020BandRL19 checked
+20:34:00 UTC FrontierStep020BandRL20 checked
+20:34:00 UTC FrontierStep020BandRR00 checked
+20:34:00 UTC FrontierStep020BandRR01 checked
+20:34:00 UTC FrontierStep020BandRR02 checked
+20:34:00 UTC FrontierStep020BandRR03 checked
+20:34:00 UTC FrontierStep020BandRR04 checked
+20:34:00 UTC FrontierStep020BandRR05 checked
+20:34:00 UTC FrontierStep020BandRR07 checked
+20:34:00 UTC FrontierStep020BandRR08 checked
+20:34:00 UTC FrontierStep020BandRR09 checked
+20:34:17 UTC FrontierStep020BandRR06 checked
+20:34:20 UTC FrontierStep020BandRR10 checked
+20:34:25 UTC FrontierStep020BandRR12 checked
+20:34:27 UTC FrontierStep020BandRR11 checked
+20:34:30 UTC FrontierStep020BandRR13 checked
+20:34:38 UTC FrontierStep020BandRR14 checked
+20:34:40 UTC FrontierStep020BandRR15 checked
+20:34:46 UTC FrontierStep020BandRR17 checked
+20:34:48 UTC FrontierStep020BandRR18 checked
+20:34:49 UTC FrontierStep020BandRR16 checked
+
+FrontierStep020OldLink00 checked
+FrontierStep020OldLink01 checked
+FrontierStep020OldLink02 checked
+FrontierStep020OldLink03 checked
+FrontierStep020OldLink04 checked
+FrontierStep020OldLink05 checked
+FrontierStep020OldLink06 checked
+FrontierStep020OldLink07 checked
+FrontierStep020OldLink08 checked
+FrontierStep020OldLink09 checked
+FrontierStep020OldLink10 checked
+FrontierStep020OldLink11 checked
+FrontierStep020OldLink12 checked
+FrontierStep020OldLink13 checked
+FrontierStep020OldLink14 checked
+FrontierStep020OldLink15 checked
+FrontierStep020OldLink16 checked
+FrontierStep020OldLink17 checked
+FrontierStep020OldLink18 checked
+FrontierStep020OldLink19 checked
+FrontierStep020OldLink20 checked
+FrontierStep020OldLink21 checked
+FrontierStep020OldLink22 checked
+FrontierStep020OldLink23 checked
+FrontierStep020OldLink24 checked
+FrontierStep020OldLink25 checked
+FrontierStep020OldLink26 checked
+FrontierStep020OldLink27 checked
+FrontierStep020OldLink28 checked
+FrontierStep020OldLink29 checked
+FrontierStep020OldLink30 checked
+FrontierStep020OldLink31 checked
+FrontierStep020OldLink32 checked
+FrontierStep020OldLink33 checked
+FrontierStep020OldLink34 checked
+FrontierStep020OldLink35 checked
+FrontierStep020OldLink36 checked
+FrontierStep020OldLink37 checked
+FrontierStep020OldLink38 checked
+FrontierStep020OldLink39 checked
+FrontierStep020OldLink40 checked
+FrontierStep020OldLink41 checked
+FrontierStep020OldLink42 checked
+FrontierStep020OldLink43 checked
+FrontierStep020OldLink44 checked
+FrontierStep020OldLink45 checked
+FrontierStep020OldLink46 checked
+FrontierStep020OldLink47 checked
+FrontierStep020OldLink48 checked
+FrontierStep020OldLink49 checked
+FrontierStep020OldLink50 checked
+FrontierStep020OldLink51 checked
+FrontierStep020OldLink52 checked
+FrontierStep020OldLink53 checked
+FrontierStep020OldLink54 checked
+FrontierStep020OldLink55 checked
+FrontierStep020OldLink56 checked
