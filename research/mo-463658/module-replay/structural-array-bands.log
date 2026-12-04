@@ -1,0 +1,12 @@
+'MO463658.FrontierCounter.Nineteen.bandRRRR4' depends on axioms: [propext, Quot.sound]
+'MO463658.FrontierCounter.Nineteen.bandRRRR5' depends on axioms: [propext, Quot.sound]
+'MO463658.FrontierCounter.Nineteen.neighboring_bands_verified' depends on axioms: [propext, Quot.sound]
+  357040 run2248/build/FrontierNineteenBandRRRR04.olean
+13046464 run2248/build/FrontierNineteenBandRRRR04.olean.private
+    2536 run2248/build/FrontierNineteenBandRRRR04.olean.server
+  343144 run2248/build/FrontierNineteenBandRRRR05.olean
+ 6475960 run2248/build/FrontierNineteenBandRRRR05.olean.private
+    2536 run2248/build/FrontierNineteenBandRRRR05.olean.server
+ 3814992 /dev/shm/lts2042/build/FrontierNineteenBandRRRR04.olean
+ 3562824 /dev/shm/lts2042/build/FrontierNineteenBandRRRR05.olean
+27605496 total

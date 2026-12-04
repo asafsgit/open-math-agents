@@ -1,0 +1,3 @@
+'MO463658.FrontierCounter.certificate_first_step_021_of_summary' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

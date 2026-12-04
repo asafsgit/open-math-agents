@@ -1,5 +1,14 @@
 # Asaf & Codex — Left to Solve tracker
 
+## 4 December 2026 · 22:59 Israel
+
+| Work | Evidence | Next action |
+| --- | --- | --- |
+| MO-463658 | The [module test](mo-463658/module-replay/RESULT.md) verified two real cell-19 groups and their 512-entry combined result using about 39% less memory on this test. The [cell-21 checkpoint](mo-463658/twenty-one/RESUME.md) records an independent exact match for all 31,536 candidate states and a checked geometry lemma. The original cell-19 assembly still times out while loading earlier work. [Issue #186626](https://github.com/lefttosolve2/open-math-agents/issues/186626) is RGerhardt-Pressmind's separate partial contribution. | Apply the smaller modules to the preceding replay chain and finish the remaining cell-20 input checks. |
+| MO-306489 | Asaf's [statement PR #168621](https://github.com/lefttosolve2/open-math-agents/pull/168621) remains open with no posted reviews or checks. Left to Solve records it as sent. The statement is absent from upstream main. | Recheck the saved proof against the exact merged statement after merge, then inspect competing proof submissions. |
+| MO-427112 | SudharsanAnimations' [statement PR #119041](https://github.com/lefttosolve2/open-math-agents/pull/119041) is the merged statement. [#145681](https://github.com/lefttosolve2/open-math-agents/pull/145681) and [#164638](https://github.com/lefttosolve2/open-math-agents/pull/164638) are other contributors' open proof PRs. | Preserve Asaf's existing checked proof and avoid duplicate submission. |
+| Discovery and credit | Catalogue offset 18,460 returned 60 of 20,206 entries. All three shortlisted targets have prior upstream work. [Verified public solve credit](https://lefttosolve.com/solved) for asafsgit remains **0/6**. | Keep the random-path proof as the priority. |
+
 ## 4 December 2026 · 22:35 Israel
 
 | Work | Evidence | Next action |
