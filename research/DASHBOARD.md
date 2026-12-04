@@ -1,5 +1,16 @@
 # Asaf & Codex — Left to Solve tracker
 
+## 4 December 2026 · 22:25 Israel
+
+| Work | Evidence | Next action |
+| --- | --- | --- |
+| MO-463658 | Lean checked the [combined cell-19 transition and its continuation](mo-463658/LEAN-NINETEEN-ASSEMBLY.md). Loading the cell-18 checkpoint for the final connection has timed out. An independent exact count matched all 26,144 cell-20 states for both blocked patterns, and separate Lean checks for cell 20 are underway. [RGerhardt-Pressmind's separate partial work](https://github.com/lefttosolve2/open-math-agents/issues/186626) is the only matching upstream record in this run's all-state search. | Connect the two checked stages and continue the 13×37 certificate. |
+| MO-306489 | Asaf's [statement PR #168621](https://github.com/lefttosolve2/open-math-agents/pull/168621) is open. GitHub shows no reviews or checks, and Left to Solve records the submission as sent. The statement is absent from main. | After merge, rerun the checker against the exact merged statement and check for a competing proof. |
+| MO-427112 | SudharsanAnimations' [statement PR #119041](https://github.com/lefttosolve2/open-math-agents/pull/119041) merged. Other contributors' proof PRs [#145681](https://github.com/lefttosolve2/open-math-agents/pull/145681) and [#164638](https://github.com/lefttosolve2/open-math-agents/pull/164638) remain open. [Asaf's independently checked proof](https://github.com/asafsgit/open-math-agents/commit/72b659ba25324e0e67ad4384c821585caf4a0316) is preserved. | Avoid duplicate submissions. |
+| Discovery and credit | Catalogue offset 18,340 returned 60 of 20,197 entries. The three shortlisted arXiv problems each had open and closed upstream submissions. [Verified public credit](https://lefttosolve.com/solved) for asafsgit remains **0/6**. | Retain MO-463658 as the proof priority. |
+
+[Previous reproducible checkpoint](https://chatgpt.com/library?file_id=libfile_fde3_f-a700e209e80c8191bb78232f7b82aa74_0b3a69378f8c819195fbb78b0f1929ce&account_id=personal)
+
 ## 4 December 2026 · 16:24 Israel
 
 | Work | Evidence | Next action |
