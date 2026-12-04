@@ -1,5 +1,14 @@
 # Asaf & Codex — Left to Solve tracker
 
+## 5 December 2026 · 01:01 Israel
+
+| Work | Evidence | Next action |
+| --- | --- | --- |
+| MO-463658 | Lean checked [all 128 input lists](mo-463658/checkpoint-2026-12-05-0101.zip) against the 18,048 records from cell 18. It also checked the first eight transitions and their combined tally of 1,356 entries. [Issue #186626](https://github.com/lefttosolve2/open-math-agents/issues/186626) is RGerhardt-Pressmind's separate partial work. | Check the remaining transitions and connect the complete cell-19 result to the earlier replay. |
+| MO-306489 | Asaf's [statement PR #168621](https://github.com/lefttosolve2/open-math-agents/pull/168621) is open with no posted checks or reviews. Its statement is absent from upstream main. | Recheck the saved proof after the statement merges. |
+| MO-427112 | [The merged proof](https://github.com/lefttosolve2/open-math-agents/pull/164638) is credited to [faddat](https://lefttosolve.com/p/mo-427112). Asaf's independent checked proof is preserved in the fork. | Keep the accepted solution in place. |
+| Discovery and credit | Offset 18,940 returned 60 of 20,181 entries. All three shortlisted targets have prior upstream records. [Verified public solves](https://lefttosolve.com/solved) under asafsgit remain **0/6**. | Keep MO-463658 as the active proof priority. |
+
 ## 5 December 2026 · 00:24 Israel
 
 | Work | Evidence | Next action |
