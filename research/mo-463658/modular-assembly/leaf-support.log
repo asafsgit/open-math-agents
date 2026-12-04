@@ -1,0 +1,32 @@
+FrontierLabels reused
+FrontierCounter reused
+FrontierDeposits reused
+FrontierIntegerBound reused
+FrontierTableCoverage reused
+FiniteExitCore reused
+FiniteExitCounting reused
+RectangleExitGeometry reused
+FrontierConnectivity reused
+FrontierLabelInvariant reused
+RectangleChildTransfer reused
+FiniteChildCoordinates reused
+FiniteFiberAssignments reused
+FiberExitSpaces reused
+FiberExitBound reused
+CanonicalChildCount reused
+AggregateExitCount reused
+FrontierContactBridge reused
+FrontierCounterGeometry reused
+FrontierPrefixBuckets reused
+FrontierNumericalReplay reused
+FrontierGroupedReplay reused
+FrontierGroupSort reused
+FrontierMergeGroups reused
+FrontierReplayBatches reused
+FrontierSummaryCertificates reused
+FrontierKernelMerge reused
+'MO463658.FrontierCounter.leaf_of_kernel_check' depends on axioms: [propext, Quot.sound]
+'MO463658.FrontierCounter.kernelSort_eq' depends on axioms: [propext, Quot.sound]
+'MO463658.FrontierCounter.leaf_of_kernel_certificate' depends on axioms: [propext, Quot.sound]
+FrontierKernelLeaf checked
+FrontierWordCodec checked

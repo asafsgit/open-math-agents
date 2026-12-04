@@ -1,0 +1,9 @@
+modular
+'MO463658.FrontierCounter.Nineteen.resultingBands_size' depends on axioms: [propext, Quot.sound]
+'MO463658.FrontierCounter.Nineteen.resultingBands_checked' depends on axioms: [propext, Quot.sound]
+modular: status 0, 2.14s, 677504 KiB peak RSS
+legacy
+'MO463658.FrontierCounter.Nineteen.resultingBands_checked' depends on axioms: [propext, Quot.sound]
+'MO463658.FrontierCounter.Nineteen.resultingBands_size' depends on axioms: [propext, Quot.sound]
+'MO463658.FrontierCounter.Nineteen.resultingBands_checked' depends on axioms: [propext, Quot.sound]
+legacy: status 0, 2.58s, 1031868 KiB peak RSS

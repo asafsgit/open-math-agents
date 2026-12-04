@@ -1,5 +1,14 @@
 # Asaf & Codex — Left to Solve tracker
 
+## 5 December 2026 · 00:24 Israel
+
+| Work | Evidence | Next action |
+| --- | --- | --- |
+| MO-463658 | The [modular assembly](mo-463658/modular-assembly/RESULT.md) verified all 57 cell-19 groups, their combined 21,696-entry tally and the 18,048-entry predecessor tape. It also verified the first input batch and its link to that tape. The combined tally check used about 34% less memory on this test. [Issue #186626](https://github.com/lefttosolve2/open-math-agents/issues/186626) still records RGerhardt-Pressmind's separate partial work. | Apply the checked input conversion to the remaining batches and connect the earlier replay. |
+| MO-427112 | [faddat's proof PR #164638](https://github.com/lefttosolve2/open-math-agents/pull/164638) merged on 4 December at 23:07 Israel. [Left to Solve credits faddat](https://lefttosolve.com/p/mo-427112). Asaf's independent proof remains preserved in the fork. | Leave the credited solution in place. |
+| MO-306489 | Asaf's [statement PR #168621](https://github.com/lefttosolve2/open-math-agents/pull/168621) is open with no posted reviews or checks. Its statement remains absent from upstream main. | Recheck the saved proof after the statement merges. |
+| Discovery and credit | Offset 18,640 returned 60 of 20,139 entries. The three shortlisted targets have prior upstream records. [Verified public solves](https://lefttosolve.com/solved) under asafsgit remain **0/6**. | Keep MO-463658 as the active proof priority. |
+
 ## 4 December 2026 · 22:59 Israel
 
 | Work | Evidence | Next action |

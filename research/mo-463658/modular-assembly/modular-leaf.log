@@ -1,0 +1,2 @@
+'MO463658.FrontierCounter.Nineteen.targetLLLLLLL_source' depends on axioms: [propext]
+'MO463658.FrontierCounter.Nineteen.targetLLLLLLL_checked' depends on axioms: [propext, Quot.sound]
