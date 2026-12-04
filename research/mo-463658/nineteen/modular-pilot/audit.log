@@ -1,0 +1,8 @@
+'_private.FrontierRadixOverlap.0.MO463658.FrontierCounter.RadixAddition.genuine_overlap' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'_private.FrontierRadixOverlap.0.MO463658.FrontierCounter.RadixAddition.overlap_packed_add' does not depend on any axioms
+'MO463658.FrontierCounter.RadixAddition.overlap_summary' depends on axioms: [propext, Classical.choice, Quot.sound]
+  9128 /tmp/lts2214/modular/FrontierRadixOverlap.olean
+266224 /tmp/lts2214/modular/FrontierRadixOverlap.olean.private
+275352 total
