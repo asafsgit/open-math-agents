@@ -1,0 +1,8 @@
+'MO463658.FrontierCounter.DepositBatches.summary_of_children' depends on axioms: [propext, Quot.sound]
+'MO463658.FrontierCounter.DepositBatches.deposits_eq_flatten_leaves' depends on axioms: [propext]
+'MO463658.FrontierCounter.summaryAdvance_of_certificate' depends on axioms: [propext, Quot.sound]
+'MO463658.FrontierCounter.summary_step_of_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO463658.FrontierCounter.append_replay_of_summary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO463658.FrontierCounter.certifiedStagedThreeByFive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO463658.FrontierCounter.certificate_first_ten_cells' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO463658.FrontierCounter.certificate_first_ten_state_count' depends on axioms: [propext, Classical.choice, Quot.sound]

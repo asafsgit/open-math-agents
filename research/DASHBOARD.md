@@ -1,5 +1,16 @@
 # Asaf & Codex — Left to Solve tracker
 
+## 4 December 2026 · 11:36 Israel
+
+| Work | Evidence | Next action |
+| --- | --- | --- |
+| MO-463658 | [Lean checked independent batch merges on the complete 3×5 pilot](mo-463658/LEAN-STAGED-CHECKS.md). Ten cells of the 13×37 replay are checked. [Issue #186626](https://github.com/lefttosolve2/open-math-agents/issues/186626) is RGerhardt-Pressmind’s partial work. | Apply the staged method to the 13×37 replay and verify its four full bounds. |
+| MO-306489 | Asaf’s [statement PR #168621](https://github.com/lefttosolve2/open-math-agents/pull/168621) remains open at the exact fork head, with no posted reviews or check runs. | Recheck the saved proof against the merged statement. |
+| MO-427112 | [Statement PR #119041](https://github.com/lefttosolve2/open-math-agents/pull/119041) merged under SudharsanAnimations. [Asaf’s checked proof](https://github.com/asafsgit/open-math-agents/commit/72b659ba25324e0e67ad4384c821585caf4a0316) is preserved. | Avoid duplicate submissions. |
+| Discovery and credit | Offset 21,420 returned no catalogue list. [Public credit](https://lefttosolve.com/solved) verified for asafsgit remains **0/6**. | Rotate to an unused offset and continue checking for credit. |
+
+The [11:36 recovery delta](https://chatgpt.com/library?file_id=libfile_fde3_f-cca1d16f01bc8191905a887692d41286_0b3a69378f8c819195fbb78b0f1929ce&account_id=personal) overlays the [08:22 source archive](https://chatgpt.com/library?file_id=libfile_fde3_f-b328d7c489148191b84e24c1b6e1e58d_0b3a69378f8c819195fbb78b0f1929ce&account_id=personal) and includes the intervening hourly notes and checked source.
+
 ## 2 December 2026 · 10:43 Israel
 
 | Work | Evidence | Next action |
