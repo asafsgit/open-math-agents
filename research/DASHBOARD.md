@@ -1,5 +1,14 @@
 # Asaf & Codex — Left to Solve tracker
 
+## 4 December 2026 · 16:24 Israel
+
+| Work | Evidence | Next action |
+| --- | --- | --- |
+| MO-463658 | [Lean verified cell 14 for both blocked patterns and all 10,240 distinct resulting records.](mo-463658/LEAN-FOURTEEN.md) Lean also proved the logarithmic lower bound for the original square model. [Issue #186626](https://github.com/lefttosolve2/open-math-agents/issues/186626) is RGerhardt-Pressmind’s separate partial work. | Continue the second row from the checked cell-14 snapshot and verify the full rectangle count. |
+| MO-306489 | Asaf’s [statement PR #168621](https://github.com/lefttosolve2/open-math-agents/pull/168621) is open with no posted checks or reviews. Its statement path is absent from upstream main. | Recheck the saved proof against the merged statement. |
+| MO-427112 | SudharsanAnimations’ [statement PR #119041](https://github.com/lefttosolve2/open-math-agents/pull/119041) merged. [The independently checked fork proof](https://github.com/asafsgit/open-math-agents/commit/72b659ba25324e0e67ad4384c821585caf4a0316) is preserved. | Avoid duplicate submissions. |
+| Catalogue and credit | Offset 26,260 returned no catalogue page. [Verified public credit](https://lefttosolve.com/solved) for asafsgit remains **0/6**. | Continue checking upstream and public attribution. |
+
 ## 4 December 2026 · 11:36 Israel
 
 | Work | Evidence | Next action |
