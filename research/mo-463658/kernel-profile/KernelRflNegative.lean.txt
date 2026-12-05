@@ -1,0 +1,4 @@
+module
+import KernelRfl
+
+private theorem falseEquality : 1 = 2 := by kernel_rfl

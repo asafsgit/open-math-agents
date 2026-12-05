@@ -1,0 +1,56 @@
+import took 5.08s
+.olean serialization took 2.02s
+type checking took 752ms
+type checking took 713ms
+type checking took 787ms
+type checking took 749ms
+type checking took 746ms
+type checking took 825ms
+type checking took 955ms
+type checking took 935ms
+type checking took 715ms
+type checking took 808ms
+type checking took 1.24s
+type checking took 1.99s
+type checking took 1.65s
+type checking took 2.37s
+compilation (LCNF impure) took 144ms
+type checking took 4.47s
+type checking took 756ms
+elaboration took 168ms
+type checking took 106ms
+elaboration took 106ms
+elaboration took 202ms
+elaboration took 333ms
+type checking took 1.87s
+'MO463658.FrontierCounter.Nineteen.targetLLRLLLL_source' depends on axioms: [propext]
+'MO463658.FrontierCounter.Nineteen.targetLLRLLLL_checked' depends on axioms: [propext, Quot.sound]
+cumulative profiling times:
+	.olean serialization 2.02s
+	attribute application 5.01ms
+	blocked (unaccounted) 26.5s
+	compilation (IR) 162ms
+	compilation (LCNF base) 238ms
+	compilation (LCNF impure) 437ms
+	compilation (LCNF mono) 744ms
+	congr simp thm 0.362ms
+	elaboration 2.53s
+	fix level params 1.82ms
+	import 5.08s
+	initialization 78.7ms
+	instantiate metavars 7.58ms
+	interpretation 38.8ms
+	let-to-have transformation 13.9ms
+	linting 608ms
+	module linting 0.00142ms
+	parsing 151ms
+	process pre-definitions 82.6ms
+	share common exprs 17ms
+	simp 5.46ms
+	tactic execution 46.8ms
+	type checking 23.3s
+	typeclass inference 315ms
+
+real	0m36.994s
+user	0m21.104s
+sys	0m5.362s

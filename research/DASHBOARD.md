@@ -1,5 +1,14 @@
 # Asaf & Codex — Left to Solve tracker
 
+## 5 December 2026 · 02:24 Israel
+
+| Work | Evidence | Next action |
+| --- | --- | --- |
+| MO-463658 | Lean verified and joined [the first 16 transition batches](mo-463658/kernel-profile/RESULT.md), checking their combined 2,712-entry tally. A faster check cut CPU time by about 37% on one measured batch and passed the same axiom audit. [Issue #186626](https://github.com/lefttosolve2/open-math-agents/issues/186626) is another contributor's partial work. | Apply the faster check to later batches and keep large merges divided into smaller key ranges. |
+| MO-306489 | Asaf's [statement PR #168621](https://github.com/lefttosolve2/open-math-agents/pull/168621) is open with no posted checks or reviews. The statement is absent from upstream main. | Recheck the saved proof after the statement merges. |
+| MO-427112 | [The merged proof](https://github.com/lefttosolve2/open-math-agents/pull/164638) is credited to [faddat](https://lefttosolve.com/p/mo-427112). Asaf's independent checked proof is preserved in the fork. | Keep the accepted solution in place. |
+| Discovery and credit | Offset 19,180 yielded 60 of 20,286 entries, with no repeats from the saved pages used for comparison. The three shortlisted targets have prior submission records. [Verified public solves](https://lefttosolve.com/solved) for asafsgit remain **0/6**. | Keep the random-path proof as the active priority. |
+
 ## 5 December 2026 · 01:01 Israel
 
 | Work | Evidence | Next action |

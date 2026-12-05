@@ -1,0 +1,6 @@
+'_private.KernelRflPositive.0.addition' does not depend on any axioms
+/tmp/lts0213-kernel-rfl/src/KernelRflNegative.lean:4:16: error: (kernel) declaration type mismatch, '_private.KernelRflNegative.0.falseEquality' has type
+  2 = 2
+but it is expected to have type
+  1 = 2
+False equality rejected.

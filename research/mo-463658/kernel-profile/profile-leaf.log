@@ -1,0 +1,84 @@
+import took 269ms
+.olean serialization took 929ms
+tactic execution of Lean.Parser.Tactic.eqRefl took 630ms
+type checking took 693ms
+tactic execution of Lean.Parser.Tactic.eqRefl took 719ms
+type checking took 772ms
+tactic execution of Lean.Parser.Tactic.eqRefl took 809ms
+type checking took 837ms
+tactic execution of Lean.Parser.Tactic.eqRefl took 728ms
+type checking took 758ms
+tactic execution of Lean.Parser.Tactic.eqRefl took 869ms
+type checking took 972ms
+tactic execution of Lean.Parser.Tactic.eqRefl took 781ms
+type checking took 715ms
+tactic execution of Lean.Parser.Tactic.eqRefl took 999ms
+type checking took 783ms
+tactic execution of Lean.Parser.Tactic.eqRefl took 801ms
+type checking took 708ms
+tactic execution of Lean.Parser.Tactic.eqRefl took 719ms
+type checking took 723ms
+tactic execution of Lean.Parser.Tactic.eqRefl took 803ms
+type checking took 755ms
+tactic execution of Lean.Parser.Tactic.eqRefl took 843ms
+type checking took 622ms
+tactic execution of Lean.Parser.Tactic.eqRefl took 875ms
+type checking took 777ms
+tactic execution of Lean.Parser.Tactic.eqRefl took 764ms
+type checking took 819ms
+tactic execution of Lean.Parser.Tactic.eqRefl took 896ms
+type checking took 931ms
+tactic execution of Lean.Parser.Tactic.eqRefl took 746ms
+type checking took 858ms
+tactic execution of Lean.Parser.Tactic.eqRefl took 760ms
+type checking took 780ms
+tactic execution of Lean.Parser.Tactic.eqRefl took 130ms
+tactic execution of Lean.Parser.Tactic.eqRefl took 150ms
+tactic execution of Lean.Parser.Tactic.eqRefl took 119ms
+tactic execution of Lean.Parser.Tactic.eqRefl took 127ms
+elaboration took 113ms
+elaboration took 176ms
+tactic execution of Lean.Parser.Tactic.eqRefl took 135ms
+tactic execution of Lean.Parser.Tactic.eqRefl took 102ms
+tactic execution of Lean.Parser.Tactic.eqRefl took 109ms
+tactic execution of Lean.Parser.Tactic.eqRefl took 180ms
+tactic execution of Lean.Parser.Tactic.eqRefl took 113ms
+tactic execution of Lean.Parser.Tactic.eqRefl took 122ms
+tactic execution of Lean.Parser.Tactic.eqRefl took 142ms
+tactic execution of Lean.Parser.Tactic.eqRefl took 127ms
+elaboration took 141ms
+elaboration took 229ms
+elaboration took 314ms
+tactic execution of Lean.Parser.Tactic.eqRefl took 2.06s
+type checking took 2.05s
+'MO463658.FrontierCounter.Nineteen.targetLLRLLLL_source' depends on axioms: [propext]
+'MO463658.FrontierCounter.Nineteen.targetLLRLLLL_checked' depends on axioms: [propext, Quot.sound]
+cumulative profiling times:
+	.olean serialization 929ms
+	attribute application 1.36ms
+	blocked (unaccounted) 35.1s
+	compilation (IR) 16.9ms
+	compilation (LCNF base) 196ms
+	compilation (LCNF impure) 110ms
+	compilation (LCNF mono) 276ms
+	congr simp thm 0.307ms
+	elaboration 2.5s
+	fix level params 2.11ms
+	import 269ms
+	initialization 36.2ms
+	instantiate metavars 7.81ms
+	interpretation 3.84ms
+	let-to-have transformation 14.8ms
+	linting 165ms
+	module linting 0.00154ms
+	parsing 159ms
+	process pre-definitions 124ms
+	share common exprs 20.3ms
+	simp 5.02ms
+	tactic execution 17.2s
+	type checking 15.3s
+	typeclass inference 295ms
+
+real	0m39.503s
+user	0m37.215s
+sys	0m1.645s

@@ -1,0 +1,68 @@
+import took 5.61s
+.olean serialization took 1.83s
+type checking took 753ms
+type checking took 687ms
+type checking took 648ms
+type checking took 760ms
+type checking took 837ms
+type checking took 696ms
+type checking took 774ms
+type checking took 792ms
+type checking took 970ms
+type checking took 822ms
+type checking took 679ms
+type checking took 893ms
+type checking took 714ms
+type checking took 788ms
+type checking took 785ms
+type checking took 826ms
+tactic execution of Lean.Parser.Tactic.eqRefl took 118ms
+tactic execution of Lean.Parser.Tactic.eqRefl took 162ms
+tactic execution of Lean.Parser.Tactic.eqRefl took 109ms
+tactic execution of Lean.Parser.Tactic.eqRefl took 114ms
+elaboration took 176ms
+tactic execution of Lean.Parser.Tactic.eqRefl took 101ms
+tactic execution of Lean.Parser.Tactic.eqRefl took 107ms
+elaboration took 114ms
+tactic execution of Lean.Parser.Tactic.eqRefl took 126ms
+elaboration took 107ms
+tactic execution of Lean.Parser.Tactic.eqRefl took 119ms
+tactic execution of Lean.Parser.Tactic.eqRefl took 116ms
+tactic execution of Lean.Parser.Tactic.eqRefl took 119ms
+tactic execution of Lean.Parser.Tactic.eqRefl took 116ms
+elaboration took 103ms
+elaboration took 215ms
+elaboration took 321ms
+tactic execution of Lean.Parser.Tactic.eqRefl took 1.81s
+type checking took 1.74s
+'MO463658.FrontierCounter.Nineteen.targetLLRLLLL_source' depends on axioms: [propext]
+'MO463658.FrontierCounter.Nineteen.targetLLRLLLL_checked' depends on axioms: [propext, Quot.sound]
+cumulative profiling times:
+	.olean serialization 1.83s
+	attribute application 5.55ms
+	blocked (unaccounted) 20.3s
+	compilation (IR) 54.6ms
+	compilation (LCNF base) 212ms
+	compilation (LCNF impure) 73.4ms
+	compilation (LCNF mono) 341ms
+	congr simp thm 0.443ms
+	elaboration 2.74s
+	fix level params 2.36ms
+	import 5.61s
+	initialization 39ms
+	instantiate metavars 9.94ms
+	interpretation 28.8ms
+	let-to-have transformation 13.4ms
+	linting 136ms
+	module linting 0.431ms
+	parsing 153ms
+	process pre-definitions 103ms
+	share common exprs 19.5ms
+	simp 5.89ms
+	tactic execution 3.96s
+	type checking 14.9s
+	typeclass inference 320ms
+
+real	0m31.252s
+user	0m23.508s
+sys	0m2.954s
