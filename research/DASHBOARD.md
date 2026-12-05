@@ -1,5 +1,14 @@
 # Asaf & Codex — Left to Solve tracker
 
+## 5 December 2026 · 02:42 Israel
+
+| Work | Evidence | Next action |
+| --- | --- | --- |
+| MO-463658 | Lean checked and joined the first 32 cell-19 transition batches and verified their 5,424-entry tally. [This run's evidence](mo-463658/cell19-second-block/RESULT.md). [Issue #186626](https://github.com/lefttosolve2/open-math-agents/issues/186626) is RGerhardt-Pressmind's separate partial contribution. | Join the remaining cell-19 batches, then continue the 13×37 certificate. |
+| MO-306489 | Asaf's [statement PR #168621](https://github.com/lefttosolve2/open-math-agents/pull/168621) is open with no posted checks or reviews. Left to Solve records it as sent. | Recheck the preserved proof once the statement merges. |
+| Earlier proofs | [MO-427112](https://lefttosolve.com/p/mo-427112) is credited to faddat and [MO-353659](https://lefttosolve.com/p/mo-353659) to DanielZagaynov. The [MO-362289 proof on main](https://github.com/lefttosolve2/open-math-agents/blob/327c8b1a09928f83d5f84ebefac28aad5e905c8b/proofs/mo-362289.lean) came in CydeWeys's batch. The problem page has no posted credit yet. | Preserve Asaf's independent work and monitor public attribution. |
+| Discovery and credit | [Offset 19,360](mo-463658/cell19-second-block/SCREEN.md) yielded 60 of 20,283 entries. All three shortlisted entries have prior submissions. [Verified public credit](https://lefttosolve.com/solved) for asafsgit remains **0/6**. | Keep MO-463658 as the primary research target. |
+
 ## 5 December 2026 · 02:24 Israel
 
 | Work | Evidence | Next action |

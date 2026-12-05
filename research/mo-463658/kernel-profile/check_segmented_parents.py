@@ -14,6 +14,7 @@ p.add_argument("work", type=Path)
 p.add_argument("build", type=Path)
 p.add_argument("band_converter", type=Path)
 p.add_argument("labels", nargs="+")
+p.add_argument("--jobs", type=int, choices=(1, 2), default=2)
 args = p.parse_args()
 src = (args.work / "src").resolve()
 audit = (args.work / "logs").resolve()
@@ -51,7 +52,7 @@ for label in args.labels:
     bands = re.findall(rf"^import (FrontierNineteenBand{label}\d+)$", raw, re.M)
     if not bands:
         raise ValueError(f"No destination bands for {label}")
-    with ThreadPoolExecutor(max_workers=2) as workers:
+    with ThreadPoolExecutor(max_workers=args.jobs) as workers:
         for result in workers.map(check_band, (args.raw / (band+".lean") for band in bands)):
             print(result, flush=True)
     header, body = raw.split("set_option autoImplicit", 1)

@@ -1,0 +1,5 @@
+'MO463658.FrontierCounter.Nineteen.verified_sources_LLR' depends on axioms: [propext]
+'MO463658.FrontierCounter.Nineteen.verified_sources_LL' depends on axioms: [propext]
+'MO463658.FrontierCounter.Nineteen.first_thirty_two_summary_size' depends on axioms: [propext, Quot.sound]
+'MO463658.FrontierCounter.Nineteen.targetLL_checked' depends on axioms: [propext, Quot.sound]
+'MO463658.FrontierCounter.Nineteen.verified_sources_LL' depends on axioms: [propext]

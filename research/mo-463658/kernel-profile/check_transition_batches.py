@@ -35,6 +35,15 @@ version = run([lean, "--version"], capture_output=True, check=True).stdout
 allowed = {"propext", "Classical.choice", "Quot.sound"}
 failures = []
 
+def audit_passed(path, module):
+    report = path.read_text()
+    label = module.removeprefix("FrontierNineteenPart")
+    expected = {f"target{label}_source", f"target{label}_checked"}
+    names = set(re.findall(r"\.(target[LR]+_(?:source|checked))' ", report))
+    sets = re.findall(r"depends on axioms: \[([^\]]*)\]", report)
+    return ("sorry" not in report and names == expected and len(sets) == len(expected)
+            and all(not set(re.split(r",\s*", used)) - allowed for used in sets))
+
 for file in source_files[args.start:end]:
     started = monotonic()
     intermediate = structural / file.name
@@ -55,7 +64,7 @@ for file in source_files[args.start:end]:
             ]
             if args.kernel_rfl == "all":
                 transform.append("--include-tallies")
-            with log.open("w") as sink:
+            with (audits / f"{file.stem}.transform.log").open("w") as sink:
                 run(transform, stdout=sink, stderr=sink, check=True)
             source.write_bytes(transformed.read_bytes())
         imports = re.findall(r"^(?:public )?import (\w+)$", source.read_text(), re.M)
@@ -64,17 +73,15 @@ for file in source_files[args.start:end]:
             fingerprint.update((build / f"{name}.olean").read_bytes())
         key = fingerprint.hexdigest()
         if (stamp.is_file() and stamp.read_text() == key and log.is_file()
+            and audit_passed(log, file.stem)
             and all(x.is_file() and x.stat().st_size > 0 for x in companions)):
             print(file.stem, "already audited", flush=True)
             continue
         with log.open("w") as sink:
             run([lean, "-j", "1", "-M", "1850", "--root=" + str(src), "-o", str(output), str(source)],
                 env=env, stdout=sink, stderr=sink, check=True, timeout=300)
-        audit = log.read_text()
-        axiom_sets = re.findall(r"depends on axioms: \[([^\]]*)\]", audit)
-        if ("sorry" in audit or "_source" not in audit or "_checked" not in audit or
-            any(set(re.split(r",\s*", used)) - allowed for used in axiom_sets) or
-            not all(x.is_file() and x.stat().st_size > 0 for x in companions)):
+        if (not audit_passed(log, file.stem)
+            or not all(x.is_file() and x.stat().st_size > 0 for x in companions)):
             raise ValueError(f"Incomplete proof audit in {file.stem}")
         stamp.write_text(key)
         print(file.stem, f"checked in {monotonic()-started:.1f}s", flush=True)
