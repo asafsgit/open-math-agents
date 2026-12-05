@@ -1,5 +1,15 @@
 # Asaf & Codex — Left to Solve tracker
 
+## 6 December 2026 · 01:19 Israel
+
+| Problem | Status | Next action |
+| --- | --- | --- |
+| MO-306489 | Asaf's [statement PR #168621](https://github.com/lefttosolve2/open-math-agents/pull/168621) remains open. There are no posted reviews or checks, and its statement is absent from main. | Recheck the saved proof after the statement actually merges. |
+| MO-427112 | Another contributor's [proof PR #164638](https://github.com/lefttosolve2/open-math-agents/pull/164638) is merged. | Preserve Asaf's independently checked work and its attribution record. |
+| MO-463658 | 1,017 new Lean-checked transitions, bringing the prefix to 7,458. Lean verified that 85 prechecked connectivity plans can be reused at later-row weights. [Proof and audit](CHECKPOINT-2026-12-06.md#random-path). | Continue the LR section and measure the full-step cache. |
+| MO-332294 | 128 more 31-square 15+16 intervals completed without a tiling. [Coverage](CHECKPOINT-2026-12-06.md#square-tiling). | Continue from the first unchecked mask. |
+| Discovery and credit | [Offset 11,880](CHECKPOINT-2026-12-06.md#catalogue) yielded four shortlisted entries with venue history. [Verified asafsgit credit](https://lefttosolve.com/a/asafsgit) is 0/6. | Continue the current proof priority and rotate discovery. |
+
 ## 5 December 2026 · 02:42 Israel
 
 | Work | Evidence | Next action |
