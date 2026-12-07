@@ -1,0 +1,86 @@
+import FrontierStage22InputBridge063
+import FrontierStage22Routed000
+import FrontierStage22Routed001
+import FrontierStage22Routed002
+import FrontierStage22Routed003
+import FrontierStage22Routed004
+import FrontierStage22Routed005
+import FrontierStage22Routed006
+import FrontierStage22Routed007
+import FrontierStage22Routed008
+import FrontierStage22Routed009
+import FrontierStage22Routed010
+import FrontierStage22Routed011
+import FrontierStage22Routed012
+import FrontierStage22Routed013
+import FrontierStage22Routed014
+import FrontierStage22Routed015
+import FrontierStage22Routed016
+import FrontierStage22Routed017
+import FrontierStage22Routed018
+import FrontierStage22Routed019
+import FrontierStage22Routed020
+import FrontierStage22Routed021
+import FrontierStage22Routed022
+import FrontierStage22Routed023
+import FrontierStage22Routed024
+import FrontierStage22Routed025
+import FrontierStage22Routed026
+import FrontierStage22Routed027
+import FrontierStage22Routed028
+import FrontierStage22Routed029
+import FrontierStage22Routed030
+import FrontierStage22Routed031
+import FrontierStage22Routed032
+import FrontierStage22Routed033
+import FrontierStage22Routed034
+import FrontierStage22Routed035
+import FrontierStage22Routed036
+import FrontierStage22Routed037
+import FrontierStage22Routed038
+import FrontierStage22Routed039
+import FrontierStage22Routed040
+import FrontierStage22Routed041
+import FrontierStage22Routed042
+import FrontierStage22Routed043
+import FrontierStage22Routed044
+import FrontierStage22Routed045
+import FrontierStage22Routed046
+import FrontierStage22Routed047
+import FrontierStage22Routed048
+import FrontierStage22Routed049
+import FrontierStage22Routed050
+import FrontierStage22Routed051
+import FrontierStage22Routed052
+import FrontierStage22Routed053
+import FrontierStage22Routed054
+import FrontierStage22Routed055
+import FrontierStage22Routed056
+import FrontierStage22Routed057
+import FrontierStage22Routed058
+import FrontierStage22Routed059
+import FrontierStage22Routed060
+import FrontierStage22Routed061
+import FrontierStage22Routed062
+import FrontierStage22Routed063
+
+set_option autoImplicit false
+set_option maxRecDepth 75000
+set_option maxHeartbeats 32000000
+
+namespace MO463658.FrontierCounter.Twenty
+
+open MO463658.FrontierCounterGeometry (certificateRectangle)
+
+def stage22RoutedThrough063 : List (RoutedDepositPacket stage22Cuts) := [stage22Routed000, stage22Routed001, stage22Routed002, stage22Routed003, stage22Routed004, stage22Routed005, stage22Routed006, stage22Routed007, stage22Routed008, stage22Routed009, stage22Routed010, stage22Routed011, stage22Routed012, stage22Routed013, stage22Routed014, stage22Routed015, stage22Routed016, stage22Routed017, stage22Routed018, stage22Routed019, stage22Routed020, stage22Routed021, stage22Routed022, stage22Routed023, stage22Routed024, stage22Routed025, stage22Routed026, stage22Routed027, stage22Routed028, stage22Routed029, stage22Routed030, stage22Routed031, stage22Routed032, stage22Routed033, stage22Routed034, stage22Routed035, stage22Routed036, stage22Routed037, stage22Routed038, stage22Routed039, stage22Routed040, stage22Routed041, stage22Routed042, stage22Routed043, stage22Routed044, stage22Routed045, stage22Routed046, stage22Routed047, stage22Routed048, stage22Routed049, stage22Routed050, stage22Routed051, stage22Routed052, stage22Routed053, stage22Routed054, stage22Routed055, stage22Routed056, stage22Routed057, stage22Routed058, stage22Routed059, stage22Routed060, stage22Routed061, stage22Routed062, stage22Routed063]
+
+theorem stage22RoutedThrough063_correct (corner : Bool) :
+    stage21VerifiedThrough063.rows.flatMap
+      (predecessorDeposits 13 (cellAt (certificateRectangle corner) 21)) =
+    stage22RoutedThrough063.flatMap RoutedDepositPacket.source := by
+  rw [stage22DepositsThrough063_correct]
+  rfl
+
+#print axioms stage22RoutedThrough063_correct
+
+end MO463658.FrontierCounter.Twenty

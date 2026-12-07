@@ -1,0 +1,14 @@
+'MO463658.FrontierCounter.Twenty.stage21VerifiedThrough143' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO463658.FrontierCounter.Twenty.stage15LinkedThrough59' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO463658.FrontierCounter.Twenty.StagePrefix.withCheckedDeposits' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MO463658.FrontierCounter.Twenty.stage15Advance27' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO463658.FrontierCounter.Twenty.stage22CutTree_exact' depends on axioms: [propext, Quot.sound]
+'MO463658.FrontierCounter.Twenty.stage22DepositsThrough063_correct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MO463658.FrontierCounter.Twenty.stage22InputBridge063' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO463658.FrontierCounter.Twenty.stage22RoutedThrough063_correct' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
