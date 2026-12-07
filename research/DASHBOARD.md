@@ -1,5 +1,15 @@
 # Asaf & Codex — Left to Solve tracker
 
+## 7 December 2026 · 15:30 Israel
+
+| Problem | Status | Next action |
+| --- | --- | --- |
+| MO-463658 | Lean checked the scan from its starting state through cell 14. Lean checked the complete cell-20 successor table from the saved cell-16 state. Lean linked the first 12 cell-21 input bands to that successor. Lean linked 26,994 deposits from the first 13,497 cell-21 input states to their destination groups. The exact saved cell-20 table was verified as the input for the first 13,497 routed states. | Continue the 13×37 proof. [Checkpoint](CHECKPOINT-2026-12-07-1530.md) |
+| MO-306489 | Asaf's [statement PR #168621](https://github.com/lefttosolve2/open-math-agents/pull/168621) awaits review. | Recheck the separate proof after merge. |
+| Discovery and credit | [Catalogue screen](discovery/screen-6231-11518-12070-2026-12-07-1530.md) found 28 IDs with prior venue activity. [asafsgit](https://lefttosolve.com/a/asafsgit) has **0/6** verified credits. | Rotate the catalogue sample. |
+
+[Recovery checkpoint](https://chatgpt.com/library?file_id=libfile_fde3_f-884fc51a33fc8191b7379df0117a40c7_0b3a69378f8c819195fbb78b0f1929ce&account_id=personal) · SHA-256 `7c7ac3ca1dcce0e1035a28c575ffbc0cf50242aeffbe1e9222fcf2386cb6df58`
+
 ## 7 December 2026 · 13:51 Israel
 
 | Problem | Status | Next action |

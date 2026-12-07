@@ -49,7 +49,7 @@ theorem stage21Prefix{limit:02}_isPrefix : extendedRows{limit-1:02} <+: stageRow
 
 theorem stage21Pilot_take : stageRows20.entries.take 1017 = TwentyOne.pilotInputs := by
   obtain ⟨rest, eq⟩ := stage21Pilot_isPrefix
-  rw [← eq, List.take_append_of_le_length (by rw [TwentyOne.pilotInputs_length]),
+  rw [← eq, List.take_append_of_le_length (by simp [TwentyOne.pilotInputs_length]),
     ← TwentyOne.pilotInputs_length, List.take_length]
 
 theorem stage21Pilot_checked (corner : Bool) :

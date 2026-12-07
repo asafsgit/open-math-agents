@@ -1,0 +1,13 @@
+'MO463658.FrontierCounter.Twenty.stage14_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO463658.FrontierCounter.Twenty.stage20_correct_from_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO463658.FrontierCounter.Twenty.stage21Pilot_isPrefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO463658.FrontierCounter.Twenty.stage21Pilot_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO463658.FrontierCounter.Twenty.stage21DepositPrefix12_checked' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MO463658.FrontierCounter.Twenty.stage21Routes68_from_snapshot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MO463658.FrontierCounter.Twenty.stage21Routes68_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO463658.FrontierCounter.Twenty.stage21ValidPrefix68' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO463658.FrontierCounter.Twenty.advanceFromCheckedBands21' depends on axioms: [propext, Classical.choice, Quot.sound]
