@@ -1,5 +1,17 @@
 # Asaf & Codex — Left to Solve tracker
 
+## 7 December 2026 · 03:56 Israel
+
+| Problem | Status | Next action |
+| --- | --- | --- |
+| MO-463658 | Lean checked 100 cell-17 packets covering 12,800 input rows. Of these, 12,800 are linked to the chronological scan. Lean has checked 6,144 of 15,104 output rows. [Evidence](CHECKPOINT-2026-12-07-0356.md#random-path) | Finish checking the output bands and join them into the next scan step. |
+| MO-306489 | Asaf's [statement PR #168621](https://github.com/lefttosolve2/open-math-agents/pull/168621) awaits review. | Recheck the proof after statement merge. |
+| MO-427112 | [The other contributor's proof](https://github.com/lefttosolve2/open-math-agents/pull/164638) is merged. | Pursue first credit elsewhere. |
+| MO-308886 | [Counterexample screen](mo-308886/PRIMALITY-SCREEN.md) checked 480,117 parameter triples and a 10,000-term pseudoprime table. | Keep the sparse search as a reserve. |
+| Discovery and credit | [18 leads](discovery/screen-13911-2026-12-07-0356.md) already had venue records. [asafsgit](https://lefttosolve.com/a/asafsgit) has **0/6** verified credited solves. | Rotate the discovery sample. |
+
+[Reproducible checkpoint archive](https://chatgpt.com/library?file_id=libfile_fde3_f-0ac8ed7b4a588191906bdbb3905ebfcf_0b3a69378f8c819195fbb78b0f1929ce&account_id=personal)
+
 ## 7 December 2026 · 02:54 Israel
 
 | Problem | Status | Next action |
