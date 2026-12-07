@@ -1,5 +1,17 @@
 # Asaf & Codex — Left to Solve tracker
 
+## 7 December 2026 · 23:11 Israel
+
+| Problem | Status | Next action |
+| --- | --- | --- |
+| MO-463658 | Lean linked the original replay through cell 21 for both placements. It also verified the first 80 input ranges for cell 22. [Replay](mo-463658/REPLAY-2026-12-07-2311.md) A shorter route has checked supporting lemmas. [Shortest paths](mo-463658/GEODESIC.md) | Continue the 13×37 certificate and test the shorter bound. [Deetilya's separate PR](https://github.com/lefttosolve2/open-math-agents/pull/222430) remains open. |
+| MO-481310 | The audited 5,000,000-term prefix covers every positive integer through 4,999,782. [Evidence](mo-481310/RESUMED-PREFIX-2026-12-07-2311.md) | Prove a growth bound that would imply full coverage. |
+| MO-306489 | [Asaf's statement PR #168621](https://github.com/lefttosolve2/open-math-agents/pull/168621) is open with no posted review or checks. | Recheck the separate proof after statement merge. |
+| MO-427112 | The [statement #119041](https://github.com/lefttosolve2/open-math-agents/pull/119041) and [proof #164638](https://github.com/lefttosolve2/open-math-agents/pull/164638) merged under other authors' accounts. | Preserve Asaf's prior checked work and its chronology. |
+| Discovery and credit | [Candidate screen](discovery/screen-2026-12-07-2311.md). **0/6** verified public solve credits for [asafsgit](https://lefttosolve.com/a/asafsgit). | Continue active research and check the submission queue. |
+
+[Recovery checkpoint](https://chatgpt.com/library?file_id=libfile_fde3_f-05919425d58c8191a4b936e85300d50c_0b3a69378f8c819195fbb78b0f1929ce&account_id=personal) · SHA-256 `9ed8057a5cec933ec1a5e818890c6f49cf0d3b416028a63daed8b16bc0735e13`
+
 ## 7 December 2026 · 22:00 Israel
 
 | Problem | Status | Next action |

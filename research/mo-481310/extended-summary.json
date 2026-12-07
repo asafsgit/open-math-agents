@@ -1,11 +1,11 @@
 {
-  "terms": 4000000,
-  "all_positive_values_through": 3999666,
-  "last_term": 4000210,
-  "highest_term": 4000290,
+  "terms": 5000000,
+  "all_positive_values_through": 4999782,
+  "last_term": 5000152,
+  "highest_term": 5000268,
   "first_million_matched": 1000000,
-  "independently_factored_steps": 80,
-  "independently_factored_candidates": 6859,
+  "independently_factored_steps": 100,
+  "independently_factored_candidates": 8907,
   "largest_surplus": {
     "gap": 504,
     "position": 3961936
@@ -49,7 +49,14 @@
       "surplus": 290,
       "even_holes": 63,
       "scaled_even_holes": 0.00023941221192382017
+    },
+    "5000000": {
+      "maximum": 5000268,
+      "first_missing": 4999783,
+      "surplus": 268,
+      "even_holes": 50,
+      "scaled_even_holes": 0.00015424175333164089
     }
   },
-  "tsv_sha256": "8e980a5e7a1eeec7324a0057e063eca90c9fb39846cc7deba735cf68b6c7bd03"
+  "tsv_sha256": "53c310efe4e147cf9a9dc8314297d1de2c36b7dd7559e5b3e64cedd9ff4e6b52"
 }

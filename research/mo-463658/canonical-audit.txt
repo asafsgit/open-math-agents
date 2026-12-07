@@ -1,0 +1,10 @@
+Independent coordinate enumeration matches every histogram bin.
+Checked 18 rows with 365 nonzero histogram bins.
+Min ratio 69/64 (1.078125000); max ratio 53/32 (1.656250000).
+Independent coordinate enumeration matches every histogram bin.
+Checked 42 rows with 3046 nonzero histogram bins.
+Min ratio 339290674602997/250107936507904 (1.356577002); max ratio 139865476190401/102400000000000 (1.365873791).
+Checked 42 rows with 39071 nonzero histogram bins.
+Min ratio 2450812245583645005/2095653225418981376 (1.169474136); max ratio 95677842538400246397/81772220361799106560 (1.170053132).
+Checked 18 rows with 13462 nonzero histogram bins.
+Min ratio 2407532777433519674679/2145933476620769689600 (1.121904665); max ratio 23507236667888222669/20950103937999962112 (1.122058236).

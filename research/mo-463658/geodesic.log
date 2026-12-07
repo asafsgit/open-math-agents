@@ -1,0 +1,5 @@
+'MO463658.GeodesicWalk.exists_shortest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO463658.GeodesicWalk.shortest_prefix' depends on axioms: [propext, Quot.sound]
+'MO463658.GeodesicWalk.shortest_suffix' depends on axioms: [propext, Quot.sound]
+'MO463658.GeodesicWalk.no_late_neighbor' depends on axioms: [propext, Quot.sound]
+'MO463658.GeodesicWalk.no_three_edge_shortcut' depends on axioms: [propext, Quot.sound]
