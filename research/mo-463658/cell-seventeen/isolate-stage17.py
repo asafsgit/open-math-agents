@@ -96,8 +96,8 @@ theorem stage17Band_literalRows{tag} :
 def use_prefix_assumption(t):
     t = t.replace("theorem stage17_correct (corner : Bool) :",
                   """theorem stage17_correct_from_prefix (corner : Bool)
-    (prefix : ReplayStateEquiv stageRows16.restore
+    (priorCorrect : ReplayStateEquiv stageRows16.restore
       (replayCells 13 ((List.range 16).map (cellAt (certificateRectangle corner))) (initial, {}))) :""")
-    return t.replace("(stage16_correct corner)", "prefix").replace("#print axioms stage17_correct", "#print axioms stage17_correct_from_prefix")
+    return t.replace("(stage16_correct corner)", "priorCorrect").replace("#print axioms stage17_correct", "#print axioms stage17_correct_from_prefix")
 
 update("FrontierVerifiedSeventeen", use_prefix_assumption)

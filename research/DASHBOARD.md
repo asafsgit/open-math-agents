@@ -1,5 +1,15 @@
 # Asaf & Codex — Left to Solve tracker
 
+## 7 December 2026 · 09:28 Israel
+
+| Problem | Status | Next action |
+| --- | --- | --- |
+| MO-463658 | Lean checked the complete cell-17 transition from the saved cell-16 state. Its chronological theorem assumes that the saved cell-16 state agrees with the earlier scan. PhantasticUniverse's [H2 proof](https://github.com/lefttosolve2/open-math-agents/pull/215879) merged. | Connect the saved cell-16 state to the earlier certified scan and extend the cell-18 kernel check. [Checkpoint](CHECKPOINT-2026-12-07-0928.md) |
+| MO-306489 | Asaf's [statement PR #168621](https://github.com/lefttosolve2/open-math-agents/pull/168621) is open. | Recheck the proof after statement merge. |
+| Discovery and credit | [12 newly screened leads](discovery/screen-11563-2026-12-07-0928.md) had prior venue activity. [asafsgit](https://lefttosolve.com/a/asafsgit) has **0/6** verified credits. | Continue the first-solve search. |
+
+[Reproducible checkpoint archive](https://chatgpt.com/library?file_id=libfile_fde3_f-279114aa8ed48191bc9619d5a0ea0e46_0b3a69378f8c819195fbb78b0f1929ce&account_id=personal)
+
 ## 7 December 2026 · 07:47 Israel
 
 | Problem | Status | Next action |

@@ -81,7 +81,9 @@ end {ns}
     )
 
 link_imports = '\n'.join(f'import {link}' for link in links)
-group_lemmas = ', '.join(f'stage17RouteBins{i:02}' for i in range(0, 100, 5))
+group_proof = 'stage17RouteBins00'
+for number in range(5, 100, 5):
+    group_proof = f'(map_append_eq {group_proof} stage17RouteBins{number:02})'
 (source / 'FrontierStage17SavedBinBridge.lean').write_text(
     f"""import FrontierStage17FullRouting
 import FrontierStage17SavedBins
@@ -89,12 +91,16 @@ import FrontierStage17RouteProjection
 {link_imports}
 
 {options}
-
 namespace {ns}
 
+private theorem map_append_eq {{α β : Type}} {{f : α → β}}
+    {{a b : List α}} {{as bs : List β}} (ha : a.map f = as) (hb : b.map f = bs) :
+    (a ++ b).map f = as ++ bs := by
+  rw [List.map_append, ha, hb]
+
 theorem stage17FullRoutes_bins :
-    stage17FullRoutes.map RoutedDepositPacket.bins = Stage17SavedBins.tables := by
-  simp only [stage17FullRoutes, Stage17SavedBins.tables, List.map_append, {group_lemmas}]
+    stage17FullRoutes.map RoutedDepositPacket.bins = Stage17SavedBins.tables :=
+  {group_proof}
 
 theorem stage17FullRoutes_selected (key : Nat) :
     stage17FullRoutes.flatMap (fun p => sparseRouteLookup p.bins key) =

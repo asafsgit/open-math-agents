@@ -1,0 +1,254 @@
+import FrontierStage17OutputAudit00
+import FrontierStage17OutputAudit01
+import FrontierStage17OutputAudit02
+import FrontierStage17OutputAudit03
+import FrontierStage17OutputAudit04
+import FrontierStage17OutputAudit05
+import FrontierStage17OutputAudit06
+import FrontierStage17OutputAudit07
+import FrontierStage17OutputAudit08
+import FrontierStage17OutputAudit09
+import FrontierStage17OutputAudit10
+import FrontierStage17OutputAudit11
+import FrontierStage17OutputAudit12
+import FrontierStage17OutputAudit13
+import FrontierStage17OutputAudit14
+import FrontierStage17OutputAudit15
+import FrontierStage17OutputAudit16
+import FrontierStage17OutputAudit17
+import FrontierStage17OutputAudit18
+import FrontierStage17OutputAudit19
+import FrontierStage17OutputAudit20
+import FrontierStage17OutputAudit21
+import FrontierStage17OutputAudit22
+import FrontierStage17OutputAudit23
+import FrontierStage17OutputAudit24
+import FrontierStage17OutputAudit25
+import FrontierStage17OutputAudit26
+import FrontierStage17OutputAudit27
+import FrontierStage17OutputAudit28
+import FrontierStage17OutputAudit29
+import FrontierStage17OutputAudit30
+import FrontierStage17OutputAudit31
+import FrontierStage17OutputAudit32
+import FrontierStage17OutputAudit33
+import FrontierStage17OutputAudit34
+import FrontierStage17OutputAudit35
+import FrontierStage17OutputAudit36
+import FrontierStage17OutputAudit37
+import FrontierStage17OutputAudit38
+import FrontierStage17OutputAudit39
+import FrontierStage17OutputAudit40
+import FrontierStage17OutputAudit41
+import FrontierStage17OutputAudit42
+import FrontierStage17OutputAudit43
+import FrontierStage17OutputAudit44
+import FrontierStage17OutputAudit45
+import FrontierStage17OutputAudit46
+import FrontierStage17OutputAudit47
+import FrontierStage17OutputAudit48
+import FrontierStage17OutputAudit49
+import FrontierStage17OutputAudit50
+import FrontierStage17OutputAudit51
+import FrontierStage17OutputAudit52
+import FrontierStage17OutputAudit53
+import FrontierStage17OutputAudit54
+import FrontierStage17OutputAudit55
+import FrontierStage17OutputAudit56
+import FrontierStage17OutputAudit57
+import FrontierStage17OutputAudit58
+import FrontierStage17OutputAudit59
+import FrontierStage17OutputAudit60
+import FrontierStage17OutputAudit61
+import FrontierStage17OutputAudit62
+import FrontierStage17OutputAudit63
+import FrontierStage17OutputAudit64
+import FrontierStage17OutputAudit65
+import FrontierStage17OutputAudit66
+import FrontierStage17OutputAudit67
+import FrontierStage17OutputAudit68
+import FrontierStage17OutputAudit69
+import FrontierStage17OutputAudit70
+import FrontierStage17OutputAudit71
+import FrontierStage17OutputAudit72
+import FrontierStage17OutputAudit73
+import FrontierStage17OutputAudit74
+import FrontierStage17OutputAudit75
+import FrontierStage17OutputAudit76
+import FrontierStage17OutputAudit77
+import FrontierStage17OutputAudit78
+import FrontierStage17OutputAudit79
+import FrontierStage17OutputAudit80
+import FrontierStage17OutputAudit81
+import FrontierStage17OutputAudit82
+import FrontierStage17OutputAudit83
+import FrontierStage17OutputAudit84
+import FrontierStage17OutputAudit85
+import FrontierStage17OutputAudit86
+import FrontierStage17OutputAudit87
+import FrontierStage17OutputAudit88
+import FrontierStage17OutputAudit89
+import FrontierStage17OutputAudit90
+import FrontierStage17OutputAudit91
+import FrontierStage17OutputAudit92
+import FrontierStage17OutputAudit93
+import FrontierStage17OutputAudit94
+import FrontierStage17OutputAudit95
+import FrontierStage17OutputAudit96
+import FrontierStage17OutputAudit97
+import FrontierStage17OutputAudit98
+import FrontierStage17OutputAudit99
+import FrontierStage17OutputAudit100
+import FrontierStage17OutputAudit101
+import FrontierStage17OutputAudit102
+import FrontierStage17OutputAudit103
+import FrontierStage17OutputAudit104
+import FrontierStage17OutputAudit105
+import FrontierStage17OutputAudit106
+import FrontierStage17OutputAudit107
+import FrontierStage17OutputAudit108
+import FrontierStage17OutputAudit109
+import FrontierStage17OutputAudit110
+import FrontierStage17OutputAudit111
+import FrontierStage17OutputAudit112
+import FrontierStage17OutputAudit113
+import FrontierStage17OutputAudit114
+import FrontierStage17OutputAudit115
+import FrontierStage17OutputAudit116
+import FrontierStage17OutputAudit117
+import FrontierNumericalReplay
+
+set_option maxHeartbeats 0
+open MO463658.FrontierCounter MO463658.FrontierCounter.Twenty
+open MO463658.FrontierCounterGeometry (certificateRectangle)
+
+private def savedRows : List (Nat × Tally) :=
+  Stage17OutputAudit.rows00 ++
+  Stage17OutputAudit.rows01 ++
+  Stage17OutputAudit.rows02 ++
+  Stage17OutputAudit.rows03 ++
+  Stage17OutputAudit.rows04 ++
+  Stage17OutputAudit.rows05 ++
+  Stage17OutputAudit.rows06 ++
+  Stage17OutputAudit.rows07 ++
+  Stage17OutputAudit.rows08 ++
+  Stage17OutputAudit.rows09 ++
+  Stage17OutputAudit.rows10 ++
+  Stage17OutputAudit.rows11 ++
+  Stage17OutputAudit.rows12 ++
+  Stage17OutputAudit.rows13 ++
+  Stage17OutputAudit.rows14 ++
+  Stage17OutputAudit.rows15 ++
+  Stage17OutputAudit.rows16 ++
+  Stage17OutputAudit.rows17 ++
+  Stage17OutputAudit.rows18 ++
+  Stage17OutputAudit.rows19 ++
+  Stage17OutputAudit.rows20 ++
+  Stage17OutputAudit.rows21 ++
+  Stage17OutputAudit.rows22 ++
+  Stage17OutputAudit.rows23 ++
+  Stage17OutputAudit.rows24 ++
+  Stage17OutputAudit.rows25 ++
+  Stage17OutputAudit.rows26 ++
+  Stage17OutputAudit.rows27 ++
+  Stage17OutputAudit.rows28 ++
+  Stage17OutputAudit.rows29 ++
+  Stage17OutputAudit.rows30 ++
+  Stage17OutputAudit.rows31 ++
+  Stage17OutputAudit.rows32 ++
+  Stage17OutputAudit.rows33 ++
+  Stage17OutputAudit.rows34 ++
+  Stage17OutputAudit.rows35 ++
+  Stage17OutputAudit.rows36 ++
+  Stage17OutputAudit.rows37 ++
+  Stage17OutputAudit.rows38 ++
+  Stage17OutputAudit.rows39 ++
+  Stage17OutputAudit.rows40 ++
+  Stage17OutputAudit.rows41 ++
+  Stage17OutputAudit.rows42 ++
+  Stage17OutputAudit.rows43 ++
+  Stage17OutputAudit.rows44 ++
+  Stage17OutputAudit.rows45 ++
+  Stage17OutputAudit.rows46 ++
+  Stage17OutputAudit.rows47 ++
+  Stage17OutputAudit.rows48 ++
+  Stage17OutputAudit.rows49 ++
+  Stage17OutputAudit.rows50 ++
+  Stage17OutputAudit.rows51 ++
+  Stage17OutputAudit.rows52 ++
+  Stage17OutputAudit.rows53 ++
+  Stage17OutputAudit.rows54 ++
+  Stage17OutputAudit.rows55 ++
+  Stage17OutputAudit.rows56 ++
+  Stage17OutputAudit.rows57 ++
+  Stage17OutputAudit.rows58 ++
+  Stage17OutputAudit.rows59 ++
+  Stage17OutputAudit.rows60 ++
+  Stage17OutputAudit.rows61 ++
+  Stage17OutputAudit.rows62 ++
+  Stage17OutputAudit.rows63 ++
+  Stage17OutputAudit.rows64 ++
+  Stage17OutputAudit.rows65 ++
+  Stage17OutputAudit.rows66 ++
+  Stage17OutputAudit.rows67 ++
+  Stage17OutputAudit.rows68 ++
+  Stage17OutputAudit.rows69 ++
+  Stage17OutputAudit.rows70 ++
+  Stage17OutputAudit.rows71 ++
+  Stage17OutputAudit.rows72 ++
+  Stage17OutputAudit.rows73 ++
+  Stage17OutputAudit.rows74 ++
+  Stage17OutputAudit.rows75 ++
+  Stage17OutputAudit.rows76 ++
+  Stage17OutputAudit.rows77 ++
+  Stage17OutputAudit.rows78 ++
+  Stage17OutputAudit.rows79 ++
+  Stage17OutputAudit.rows80 ++
+  Stage17OutputAudit.rows81 ++
+  Stage17OutputAudit.rows82 ++
+  Stage17OutputAudit.rows83 ++
+  Stage17OutputAudit.rows84 ++
+  Stage17OutputAudit.rows85 ++
+  Stage17OutputAudit.rows86 ++
+  Stage17OutputAudit.rows87 ++
+  Stage17OutputAudit.rows88 ++
+  Stage17OutputAudit.rows89 ++
+  Stage17OutputAudit.rows90 ++
+  Stage17OutputAudit.rows91 ++
+  Stage17OutputAudit.rows92 ++
+  Stage17OutputAudit.rows93 ++
+  Stage17OutputAudit.rows94 ++
+  Stage17OutputAudit.rows95 ++
+  Stage17OutputAudit.rows96 ++
+  Stage17OutputAudit.rows97 ++
+  Stage17OutputAudit.rows98 ++
+  Stage17OutputAudit.rows99 ++
+  Stage17OutputAudit.rows100 ++
+  Stage17OutputAudit.rows101 ++
+  Stage17OutputAudit.rows102 ++
+  Stage17OutputAudit.rows103 ++
+  Stage17OutputAudit.rows104 ++
+  Stage17OutputAudit.rows105 ++
+  Stage17OutputAudit.rows106 ++
+  Stage17OutputAudit.rows107 ++
+  Stage17OutputAudit.rows108 ++
+  Stage17OutputAudit.rows109 ++
+  Stage17OutputAudit.rows110 ++
+  Stage17OutputAudit.rows111 ++
+  Stage17OutputAudit.rows112 ++
+  Stage17OutputAudit.rows113 ++
+  Stage17OutputAudit.rows114 ++
+  Stage17OutputAudit.rows115 ++
+  Stage17OutputAudit.rows116 ++
+  Stage17OutputAudit.rows117
+
+private def dump : IO Unit := do
+  let prior : ReplaySnapshot := ⟨savedRows, ⟨0, 0⟩⟩
+  for deposit in snapshotDeposits 13 (cellAt (certificateRectangle false) 17) prior do
+    match deposit with
+    | .finished earned => IO.println s!"finished\t{earned.side}\t{earned.corner}"
+    | .live key ways earned lanes =>
+      let fields := lanes.map fun (i, s) => s!"{i},{s.side},{s.corner}"
+      IO.println s!"live\t{key}\t{ways}\t{earned.side}\t{earned.corner}\t{String.intercalate ";" fields}"
+
+#eval dump

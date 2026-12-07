@@ -1,0 +1,379 @@
+FrontierStage17RouteGroup00
+'MO463658.FrontierCounter.Twenty.stage17RouteSource00' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+FrontierStage17RouteGroup05
+'MO463658.FrontierCounter.Twenty.stage17RouteSource05' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+FrontierStage17RouteGroup10
+'MO463658.FrontierCounter.Twenty.stage17RouteSource10' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+FrontierStage17RouteGroup15
+'MO463658.FrontierCounter.Twenty.stage17RouteSource15' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+FrontierStage17RouteGroup20
+'MO463658.FrontierCounter.Twenty.stage17RouteSource20' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+FrontierStage17RouteGroup25
+'MO463658.FrontierCounter.Twenty.stage17RouteSource25' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+FrontierStage17RouteGroup30
+'MO463658.FrontierCounter.Twenty.stage17RouteSource30' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+FrontierStage17RouteGroup35
+'MO463658.FrontierCounter.Twenty.stage17RouteSource35' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+FrontierStage17RouteGroup40
+'MO463658.FrontierCounter.Twenty.stage17RouteSource40' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+FrontierStage17RouteGroup45
+'MO463658.FrontierCounter.Twenty.stage17RouteSource45' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+FrontierStage17RouteGroup50
+'MO463658.FrontierCounter.Twenty.stage17RouteSource50' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+FrontierStage17RouteGroup55
+'MO463658.FrontierCounter.Twenty.stage17RouteSource55' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+FrontierStage17RouteGroup60
+'MO463658.FrontierCounter.Twenty.stage17RouteSource60' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+FrontierStage17RouteGroup65
+'MO463658.FrontierCounter.Twenty.stage17RouteSource65' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+FrontierStage17RouteGroup70
+'MO463658.FrontierCounter.Twenty.stage17RouteSource70' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+FrontierStage17RouteGroup75
+'MO463658.FrontierCounter.Twenty.stage17RouteSource75' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+FrontierStage17RouteGroup80
+'MO463658.FrontierCounter.Twenty.stage17RouteSource80' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+FrontierStage17RouteGroup85
+'MO463658.FrontierCounter.Twenty.stage17RouteSource85' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+FrontierStage17RouteGroup90
+'MO463658.FrontierCounter.Twenty.stage17RouteSource90' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+FrontierStage17RouteGroup95
+'MO463658.FrontierCounter.Twenty.stage17RouteSource95' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+FrontierStage17SavedBinLink00
+'MO463658.FrontierCounter.Twenty.stage17RouteBins00' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+FrontierStage17SavedBinLink05
+'MO463658.FrontierCounter.Twenty.stage17RouteBins05' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+FrontierStage17SavedBinLink10
+'MO463658.FrontierCounter.Twenty.stage17RouteBins10' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+FrontierStage17SavedBinLink15
+'MO463658.FrontierCounter.Twenty.stage17RouteBins15' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+FrontierStage17SavedBinLink20
+'MO463658.FrontierCounter.Twenty.stage17RouteBins20' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+FrontierStage17SavedBinLink25
+'MO463658.FrontierCounter.Twenty.stage17RouteBins25' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+FrontierStage17SavedBinLink30
+'MO463658.FrontierCounter.Twenty.stage17RouteBins30' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+FrontierStage17SavedBinLink35
+'MO463658.FrontierCounter.Twenty.stage17RouteBins35' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+FrontierStage17SavedBinLink40
+'MO463658.FrontierCounter.Twenty.stage17RouteBins40' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+FrontierStage17SavedBinLink45
+'MO463658.FrontierCounter.Twenty.stage17RouteBins45' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+FrontierStage17SavedBinLink50
+'MO463658.FrontierCounter.Twenty.stage17RouteBins50' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+FrontierStage17SavedBinLink55
+'MO463658.FrontierCounter.Twenty.stage17RouteBins55' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+FrontierStage17SavedBinLink60
+'MO463658.FrontierCounter.Twenty.stage17RouteBins60' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+FrontierStage17SavedBinLink65
+'MO463658.FrontierCounter.Twenty.stage17RouteBins65' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+FrontierStage17SavedBinLink70
+'MO463658.FrontierCounter.Twenty.stage17RouteBins70' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+FrontierStage17SavedBinLink75
+'MO463658.FrontierCounter.Twenty.stage17RouteBins75' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+FrontierStage17SavedBinLink80
+'MO463658.FrontierCounter.Twenty.stage17RouteBins80' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+FrontierStage17SavedBinLink85
+'MO463658.FrontierCounter.Twenty.stage17RouteBins85' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+FrontierStage17SavedBinLink90
+'MO463658.FrontierCounter.Twenty.stage17RouteBins90' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+FrontierStage17SavedBinLink95
+'MO463658.FrontierCounter.Twenty.stage17RouteBins95' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+FrontierStage18PilotPacket00
+'MO463658.FrontierCounter.Twenty.stage18PilotPacket00' depends on axioms: [propext]
+
+FrontierStage18PilotPacket01
+'MO463658.FrontierCounter.Twenty.stage18PilotPacket01' depends on axioms: [propext]
+
+FrontierStage18PilotPacket02
+'MO463658.FrontierCounter.Twenty.stage18PilotPacket02' depends on axioms: [propext]
+
+FrontierStage18PilotPacket03
+'MO463658.FrontierCounter.Twenty.stage18PilotPacket03' depends on axioms: [propext]
+
+FrontierStage17SnapshotRows09
+'MO463658.FrontierCounter.Twenty.stage17SnapshotRows09' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+FrontierStage17SnapshotRows109
+FrontierStage17SnapshotRows109.lean:51:200: warning: This simp argument is unused:
+  StagePrefix.empty
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [stage17VerifiedThrough109, advanceRows100, advanceRows101, advanceRows102, advanceRows103,
+    advanceRows104, advanceRows105, advanceRows106, advanceRows107, advanceRows108, advanceRows109, List.nil_append,
+    List.append_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+FrontierStage17SnapshotRows109.lean:51:219: warning: This simp argument is unused:
+  List.nil_append
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [stage17VerifiedThrough109, advanceRows100, advanceRows101, advanceRows102, advanceRows103,
+    advanceRows104, advanceRows105, advanceRows106, advanceRows107, advanceRows108, advanceRows109, StagePrefix.empty,
+    List.append_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'MO463658.FrontierCounter.Twenty.stage17SnapshotRows109' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+FrontierStage17SnapshotRows117
+FrontierStage17SnapshotRows117.lean:43:168: warning: This simp argument is unused:
+  StagePrefix.empty
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [stage17VerifiedThrough117, advanceRows110, advanceRows111, advanceRows112, advanceRows113,
+    advanceRows114, advanceRows115, advanceRows116, advanceRows117, List.nil_append, List.append_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+FrontierStage17SnapshotRows117.lean:43:187: warning: This simp argument is unused:
+  List.nil_append
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [stage17VerifiedThrough117, advanceRows110, advanceRows111, advanceRows112, advanceRows113,
+    advanceRows114, advanceRows115, advanceRows116, advanceRows117, StagePrefix.empty, List.append_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'MO463658.FrontierCounter.Twenty.stage17SnapshotRows117' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+FrontierStage17SnapshotRows19
+FrontierStage17SnapshotRows19.lean:51:189: warning: This simp argument is unused:
+  StagePrefix.empty
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [stage17VerifiedThrough19, advanceRows10, advanceRows11, advanceRows12, advanceRows13,
+    advanceRows14, advanceRows15, advanceRows16, advanceRows17, advanceRows18, advanceRows19, List.nil_append,
+    List.append_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+FrontierStage17SnapshotRows19.lean:51:208: warning: This simp argument is unused:
+  List.nil_append
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [stage17VerifiedThrough19, advanceRows10, advanceRows11, advanceRows12, advanceRows13,
+    advanceRows14, advanceRows15, advanceRows16, advanceRows17, advanceRows18, advanceRows19, StagePrefix.empty,
+    List.append_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'MO463658.FrontierCounter.Twenty.stage17SnapshotRows19' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+FrontierStage17SnapshotRows29
+FrontierStage17SnapshotRows29.lean:51:189: warning: This simp argument is unused:
+  StagePrefix.empty
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [stage17VerifiedThrough29, advanceRows20, advanceRows21, advanceRows22, advanceRows23,
+    advanceRows24, advanceRows25, advanceRows26, advanceRows27, advanceRows28, advanceRows29, List.nil_append,
+    List.append_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+FrontierStage17SnapshotRows29.lean:51:208: warning: This simp argument is unused:
+  List.nil_append
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [stage17VerifiedThrough29, advanceRows20, advanceRows21, advanceRows22, advanceRows23,
+    advanceRows24, advanceRows25, advanceRows26, advanceRows27, advanceRows28, advanceRows29, StagePrefix.empty,
+    List.append_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'MO463658.FrontierCounter.Twenty.stage17SnapshotRows29' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+FrontierStage17SnapshotRows39
+FrontierStage17SnapshotRows39.lean:51:189: warning: This simp argument is unused:
+  StagePrefix.empty
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [stage17VerifiedThrough39, advanceRows30, advanceRows31, advanceRows32, advanceRows33,
+    advanceRows34, advanceRows35, advanceRows36, advanceRows37, advanceRows38, advanceRows39, List.nil_append,
+    List.append_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+FrontierStage17SnapshotRows39.lean:51:208: warning: This simp argument is unused:
+  List.nil_append
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [stage17VerifiedThrough39, advanceRows30, advanceRows31, advanceRows32, advanceRows33,
+    advanceRows34, advanceRows35, advanceRows36, advanceRows37, advanceRows38, advanceRows39, StagePrefix.empty,
+    List.append_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'MO463658.FrontierCounter.Twenty.stage17SnapshotRows39' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+FrontierStage17SnapshotRows49
+FrontierStage17SnapshotRows49.lean:51:189: warning: This simp argument is unused:
+  StagePrefix.empty
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [stage17VerifiedThrough49, advanceRows40, advanceRows41, advanceRows42, advanceRows43,
+    advanceRows44, advanceRows45, advanceRows46, advanceRows47, advanceRows48, advanceRows49, List.nil_append,
+    List.append_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+FrontierStage17SnapshotRows49.lean:51:208: warning: This simp argument is unused:
+  List.nil_append
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [stage17VerifiedThrough49, advanceRows40, advanceRows41, advanceRows42, advanceRows43,
+    advanceRows44, advanceRows45, advanceRows46, advanceRows47, advanceRows48, advanceRows49, StagePrefix.empty,
+    List.append_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'MO463658.FrontierCounter.Twenty.stage17SnapshotRows49' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+FrontierStage17SnapshotRows59
+FrontierStage17SnapshotRows59.lean:51:189: warning: This simp argument is unused:
+  StagePrefix.empty
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [stage17VerifiedThrough59, advanceRows50, advanceRows51, advanceRows52, advanceRows53,
+    advanceRows54, advanceRows55, advanceRows56, advanceRows57, advanceRows58, advanceRows59, List.nil_append,
+    List.append_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+FrontierStage17SnapshotRows59.lean:51:208: warning: This simp argument is unused:
+  List.nil_append
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [stage17VerifiedThrough59, advanceRows50, advanceRows51, advanceRows52, advanceRows53,
+    advanceRows54, advanceRows55, advanceRows56, advanceRows57, advanceRows58, advanceRows59, StagePrefix.empty,
+    List.append_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'MO463658.FrontierCounter.Twenty.stage17SnapshotRows59' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+FrontierStage17SnapshotRows69
+FrontierStage17SnapshotRows69.lean:51:189: warning: This simp argument is unused:
+  StagePrefix.empty
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [stage17VerifiedThrough69, advanceRows60, advanceRows61, advanceRows62, advanceRows63,
+    advanceRows64, advanceRows65, advanceRows66, advanceRows67, advanceRows68, advanceRows69, List.nil_append,
+    List.append_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+FrontierStage17SnapshotRows69.lean:51:208: warning: This simp argument is unused:
+  List.nil_append
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [stage17VerifiedThrough69, advanceRows60, advanceRows61, advanceRows62, advanceRows63,
+    advanceRows64, advanceRows65, advanceRows66, advanceRows67, advanceRows68, advanceRows69, StagePrefix.empty,
+    List.append_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'MO463658.FrontierCounter.Twenty.stage17SnapshotRows69' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+FrontierStage17SnapshotRows79
+FrontierStage17SnapshotRows79.lean:51:189: warning: This simp argument is unused:
+  StagePrefix.empty
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [stage17VerifiedThrough79, advanceRows70, advanceRows71, advanceRows72, advanceRows73,
+    advanceRows74, advanceRows75, advanceRows76, advanceRows77, advanceRows78, advanceRows79, List.nil_append,
+    List.append_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+FrontierStage17SnapshotRows79.lean:51:208: warning: This simp argument is unused:
+  List.nil_append
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [stage17VerifiedThrough79, advanceRows70, advanceRows71, advanceRows72, advanceRows73,
+    advanceRows74, advanceRows75, advanceRows76, advanceRows77, advanceRows78, advanceRows79, StagePrefix.empty,
+    List.append_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'MO463658.FrontierCounter.Twenty.stage17SnapshotRows79' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+FrontierStage17SnapshotRows89
+FrontierStage17SnapshotRows89.lean:51:189: warning: This simp argument is unused:
+  StagePrefix.empty
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [stage17VerifiedThrough89, advanceRows80, advanceRows81, advanceRows82, advanceRows83,
+    advanceRows84, advanceRows85, advanceRows86, advanceRows87, advanceRows88, advanceRows89, List.nil_append,
+    List.append_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+FrontierStage17SnapshotRows89.lean:51:208: warning: This simp argument is unused:
+  List.nil_append
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [stage17VerifiedThrough89, advanceRows80, advanceRows81, advanceRows82, advanceRows83,
+    advanceRows84, advanceRows85, advanceRows86, advanceRows87, advanceRows88, advanceRows89, StagePrefix.empty,
+    List.append_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'MO463658.FrontierCounter.Twenty.stage17SnapshotRows89' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+FrontierStage17SnapshotRows99
+FrontierStage17SnapshotRows99.lean:51:189: warning: This simp argument is unused:
+  StagePrefix.empty
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [stage17VerifiedThrough99, advanceRows90, advanceRows91, advanceRows92, advanceRows93,
+    advanceRows94, advanceRows95, advanceRows96, advanceRows97, advanceRows98, advanceRows99, List.nil_append,
+    List.append_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+FrontierStage17SnapshotRows99.lean:51:208: warning: This simp argument is unused:
+  List.nil_append
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [stage17VerifiedThrough99, advanceRows90, advanceRows91, advanceRows92, advanceRows93,
+    advanceRows94, advanceRows95, advanceRows96, advanceRows97, advanceRows98, advanceRows99, StagePrefix.empty,
+    List.append_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'MO463658.FrontierCounter.Twenty.stage17SnapshotRows99' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+FrontierStage17Bounds
+'MO463658.FrontierCounter.Twenty.stage17Upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO463658.FrontierCounter.Twenty.stage17Finished' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+FrontierStage17SavedBinBridge
+'MO463658.FrontierCounter.Twenty.stage17FullRoutes_selected' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+FrontierVerifiedSeventeen
+'MO463658.FrontierCounter.Twenty.stage17_correct_from_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+FrontierStage18InputConnect
+'MO463658.FrontierCounter.Twenty.stage18SavedInput_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+FrontierStage18PilotConnect
+'MO463658.FrontierCounter.Twenty.stage18Pilot_checked' depends on axioms: [propext, Classical.choice, Quot.sound]
