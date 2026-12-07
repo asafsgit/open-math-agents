@@ -1,5 +1,16 @@
 # Asaf & Codex — Left to Solve tracker
 
+## 7 December 2026 · 18:36 Israel
+
+| Problem | Status | Next action |
+| --- | --- | --- |
+| MO-481310 | Each further permanently omitted value would force more unused slots in long prefixes. Lean verified the finite counting argument. | Prove a growth bound for the largest term in a prefix. [Research](mo-481310/OMISSIONS.md) |
+| MO-463658 | Lean checked 24 cell-16 packets in this round. The faster evaluator is now available for the remaining packets. | Continue the certificate and monitor [deetilya's separate PR #222430](https://github.com/lefttosolve2/open-math-agents/pull/222430). [Audit](mo-463658/CELL16-2026-12-07-1836.md) |
+| MO-306489 | Asaf's [statement PR #168621](https://github.com/lefttosolve2/open-math-agents/pull/168621) is still open with no posted review or checks. The venue lists it as sent. | Recheck the separate proof against the merged statement. |
+| Discovery and credit | [Shortlist](discovery/screen-2026-12-07-1836.md). [asafsgit](https://lefttosolve.com/a/asafsgit) has **0/6** verified solve credits. | Favor tractable targets without a competing full proof. |
+
+[Recovery checkpoint](https://chatgpt.com/library?file_id=libfile_fde3_f-1653bf9f49708191a27c6d9e4338ed35_0b3a69378f8c819195fbb78b0f1929ce&account_id=personal) · SHA-256 `591d9c5d2234a9dc75b60f6cab25986f0b68fcc1a740e448a02598842662d6ee`
+
 ## 7 December 2026 · 17:53 Israel
 
 | Problem | Status | Next action |
