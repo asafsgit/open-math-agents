@@ -1,0 +1,3 @@
+'MO481310.gcd_filter_iff_prime_and_unseen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO463658.FrontierCounter.Twenty.stage16TailKeys80' depends on axioms: [propext]
+'MO463658.FrontierCounter.Twenty.stage16PrefixBand_values49' depends on axioms: [propext, Classical.choice, Quot.sound]
