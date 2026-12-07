@@ -1,0 +1,7 @@
+'MO481310.checks_sound' depends on axioms: [propext, Quot.sound]
+'MO481310.checkedFirst100' depends on axioms: [propext, Quot.sound]
+'MO481310.coverage91' depends on axioms: [propext, Quot.sound]
+'MO481310.eligible_of_prime_product_above_history' depends on axioms: [propext, Quot.sound]
+'MO481310.choice_eq_least_missing' does not depend on any axioms
+'MO481310.disjoint_count_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO481310.prime_witness_budget' depends on axioms: [propext, Classical.choice, Quot.sound]

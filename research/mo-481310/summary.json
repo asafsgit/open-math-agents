@@ -1,0 +1,42 @@
+{
+  "terms": 1000000,
+  "all_positive_values_through": 999848,
+  "last_term": 1000258,
+  "highest_term": 1000258,
+  "published_terms_matched": 10000,
+  "direct_gcd_checked": 3000,
+  "largest_prefix_surplus": 411,
+  "largest_surplus_index": 605281,
+  "milestones": {
+    "100": {
+      "maximum": 112,
+      "first_missing": 92,
+      "record_surplus": 12,
+      "scaled_surplus": 0.505553450495903
+    },
+    "1000": {
+      "maximum": 1036,
+      "first_missing": 967,
+      "record_surplus": 36,
+      "scaled_surplus": 0.24126680233735465
+    },
+    "10000": {
+      "maximum": 10076,
+      "first_missing": 9911,
+      "record_surplus": 76,
+      "scaled_surplus": 0.06952771778959012
+    },
+    "100000": {
+      "maximum": 100124,
+      "first_missing": 99893,
+      "record_surplus": 124,
+      "scaled_surplus": 0.014259881970395134
+    },
+    "1000000": {
+      "maximum": 1000258,
+      "first_missing": 999849,
+      "record_surplus": 258,
+      "scaled_surplus": 0.0035635488837574944
+    }
+  }
+}

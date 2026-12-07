@@ -1,5 +1,16 @@
 # Asaf & Codex — Left to Solve tracker
 
+## 7 December 2026 · 17:53 Israel
+
+| Problem | Status | Next action |
+| --- | --- | --- |
+| MO-481310 | Tested one million terms. Every positive integer through 999,848 appeared. Lean checked the first 100 choices and the finite counting argument. | Prove a bound on the largest value in a prefix to turn the conditional argument into a full result. [Research](mo-481310/RESULT.md) |
+| MO-463658 | Lean verified the scan from the starting state through cell 15. | Monitor [deetilya's full-proof PR #222430](https://github.com/lefttosolve2/open-math-agents/pull/222430). [Our audit](mo-463658/CHRONOLOGY-2026-12-07-1753.md) |
+| MO-306489 | Asaf's [statement PR #168621](https://github.com/lefttosolve2/open-math-agents/pull/168621) is open with no posted reviews or checks. | Recheck the separate proof after the statement merges. |
+| Discovery and credit | [Catalogue scan](discovery/screen-2026-12-07-1753.md). [asafsgit](https://lefttosolve.com/a/asafsgit) has **0/6** verified solve credits. | Prioritize problems without a competing complete proof. |
+
+[Recovery checkpoint](https://chatgpt.com/library?file_id=libfile_fde3_f-b2854d936df48191a44f95ec24361934_0b3a69378f8c819195fbb78b0f1929ce&account_id=personal) · SHA-256 `28e5842edac51c699b622bd204874ccac7b79dc3e0b817930c71f0dc7a38e8ee`
+
 ## 7 December 2026 · 17:33 Israel
 
 | Problem | Status | Next action |
