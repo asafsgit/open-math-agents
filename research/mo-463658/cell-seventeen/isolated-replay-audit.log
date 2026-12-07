@@ -1,0 +1,274 @@
+'MO463658.FrontierCounter.Twenty.orderedPrefix_correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO463658.FrontierCounter.Twenty.sameOrderedRows_sound' depends on axioms: [propext, Quot.sound]
+
+'MO463658.FrontierCounter.Twenty.stagePacket_compose' depends on axioms: [propext]
+'MO463658.FrontierCounter.Twenty.stageFilter_compose' depends on axioms: [propext]
+'MO463658.FrontierCounter.Twenty.StagePrefix.withBand' depends on axioms: [propext, Quot.sound]
+'MO463658.FrontierCounter.Twenty.StagePrefix.restore' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO463658.FrontierCounter.Twenty.stageTable_key_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO463658.FrontierCounter.Twenty.stagePacket_finished' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'MO463658.FrontierCounter.Twenty.Stage17OutputAudit.band00_values' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MO463658.FrontierCounter.Twenty.Stage17OutputAudit.band00_support' does not depend on any axioms
+
+'MO463658.FrontierCounter.Twenty.Stage17OutputAudit.band01_values' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MO463658.FrontierCounter.Twenty.Stage17OutputAudit.band01_support' does not depend on any axioms
+
+'MO463658.FrontierCounter.Twenty.Stage17OutputAudit.band02_values' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MO463658.FrontierCounter.Twenty.Stage17OutputAudit.band02_support' does not depend on any axioms
+
+'MO463658.FrontierCounter.Twenty.Stage17OutputAudit.band03_values' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MO463658.FrontierCounter.Twenty.Stage17OutputAudit.band03_support' does not depend on any axioms
+
+'MO463658.FrontierCounter.Twenty.Stage17OutputAudit.band04_values' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MO463658.FrontierCounter.Twenty.Stage17OutputAudit.band04_support' does not depend on any axioms
+
+'MO463658.FrontierCounter.Twenty.Stage17OutputAudit.band05_values' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MO463658.FrontierCounter.Twenty.Stage17OutputAudit.band05_support' does not depend on any axioms
+
+'MO463658.FrontierCounter.Twenty.Stage17OutputAudit.band06_values' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MO463658.FrontierCounter.Twenty.Stage17OutputAudit.band06_support' does not depend on any axioms
+
+'MO463658.FrontierCounter.Twenty.Stage17OutputAudit.band07_values' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MO463658.FrontierCounter.Twenty.Stage17OutputAudit.band07_support' does not depend on any axioms
+
+'MO463658.FrontierCounter.Twenty.Stage17OutputAudit.band08_values' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MO463658.FrontierCounter.Twenty.Stage17OutputAudit.band08_support' does not depend on any axioms
+
+'MO463658.FrontierCounter.Twenty.Stage17OutputAudit.band09_values' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MO463658.FrontierCounter.Twenty.Stage17OutputAudit.band09_support' does not depend on any axioms
+
+'MO463658.FrontierCounter.Twenty.Stage17OutputAudit.band10_values' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MO463658.FrontierCounter.Twenty.Stage17OutputAudit.band10_support' does not depend on any axioms
+
+'MO463658.FrontierCounter.Twenty.Stage17OutputAudit.band11_values' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MO463658.FrontierCounter.Twenty.Stage17OutputAudit.band11_support' does not depend on any axioms
+
+'MO463658.FrontierCounter.Twenty.Stage17OutputAudit.band12_values' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MO463658.FrontierCounter.Twenty.Stage17OutputAudit.band12_support' does not depend on any axioms
+
+'MO463658.FrontierCounter.Twenty.Stage17OutputAudit.band13_values' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MO463658.FrontierCounter.Twenty.Stage17OutputAudit.band13_support' does not depend on any axioms
+
+'MO463658.FrontierCounter.Twenty.Stage17OutputAudit.band14_values' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MO463658.FrontierCounter.Twenty.Stage17OutputAudit.band14_support' does not depend on any axioms
+
+'MO463658.FrontierCounter.Twenty.Stage17OutputAudit.band15_values' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MO463658.FrontierCounter.Twenty.Stage17OutputAudit.band15_support' does not depend on any axioms
+
+'MO463658.FrontierCounter.Twenty.Stage17OutputAudit.band16_values' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MO463658.FrontierCounter.Twenty.Stage17OutputAudit.band16_support' does not depend on any axioms
+
+'MO463658.FrontierCounter.Twenty.Stage17OutputAudit.band17_values' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MO463658.FrontierCounter.Twenty.Stage17OutputAudit.band17_support' does not depend on any axioms
+
+'MO463658.FrontierCounter.Twenty.Stage17OutputAudit.band18_values' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MO463658.FrontierCounter.Twenty.Stage17OutputAudit.band18_support' does not depend on any axioms
+
+'MO463658.FrontierCounter.Twenty.Stage17OutputAudit.band19_values' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MO463658.FrontierCounter.Twenty.Stage17OutputAudit.band19_support' does not depend on any axioms
+
+'MO463658.FrontierCounter.Twenty.Stage17OutputAudit.band20_values' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MO463658.FrontierCounter.Twenty.Stage17OutputAudit.band20_support' does not depend on any axioms
+
+'MO463658.FrontierCounter.Twenty.Stage17OutputAudit.band21_values' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MO463658.FrontierCounter.Twenty.Stage17OutputAudit.band21_support' does not depend on any axioms
+
+'MO463658.FrontierCounter.Twenty.Stage17OutputAudit.band22_values' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MO463658.FrontierCounter.Twenty.Stage17OutputAudit.band22_support' does not depend on any axioms
+
+'MO463658.FrontierCounter.Twenty.Stage17OutputAudit.band23_values' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MO463658.FrontierCounter.Twenty.Stage17OutputAudit.band23_support' does not depend on any axioms
+
+'MO463658.FrontierCounter.Twenty.Stage17OutputAudit.band24_values' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MO463658.FrontierCounter.Twenty.Stage17OutputAudit.band24_support' does not depend on any axioms
+
+'MO463658.FrontierCounter.Twenty.Stage17OutputAudit.band25_values' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MO463658.FrontierCounter.Twenty.Stage17OutputAudit.band25_support' does not depend on any axioms
+
+'MO463658.FrontierCounter.Twenty.Stage17OutputAudit.band26_values' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MO463658.FrontierCounter.Twenty.Stage17OutputAudit.band26_support' does not depend on any axioms
+
+'MO463658.FrontierCounter.Twenty.Stage17OutputAudit.band27_values' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MO463658.FrontierCounter.Twenty.Stage17OutputAudit.band27_support' does not depend on any axioms
+
+'MO463658.FrontierCounter.Twenty.Stage17OutputAudit.band28_values' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MO463658.FrontierCounter.Twenty.Stage17OutputAudit.band28_support' does not depend on any axioms
+
+'MO463658.FrontierCounter.Twenty.Stage17OutputAudit.band29_values' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MO463658.FrontierCounter.Twenty.Stage17OutputAudit.band29_support' does not depend on any axioms
+
+'MO463658.FrontierCounter.Twenty.Stage17OutputAudit.band30_values' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MO463658.FrontierCounter.Twenty.Stage17OutputAudit.band30_support' does not depend on any axioms
+
+'MO463658.FrontierCounter.Twenty.Stage17OutputAudit.band31_values' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MO463658.FrontierCounter.Twenty.Stage17OutputAudit.band31_support' does not depend on any axioms
+
+'MO463658.FrontierCounter.Twenty.Stage17OutputAudit.band32_values' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MO463658.FrontierCounter.Twenty.Stage17OutputAudit.band32_support' does not depend on any axioms
+
+'MO463658.FrontierCounter.Twenty.Stage17OutputAudit.band33_values' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MO463658.FrontierCounter.Twenty.Stage17OutputAudit.band33_support' does not depend on any axioms
+
+'MO463658.FrontierCounter.Twenty.Stage17OutputAudit.band34_values' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MO463658.FrontierCounter.Twenty.Stage17OutputAudit.band34_support' does not depend on any axioms
+
+'MO463658.FrontierCounter.Twenty.Stage17OutputAudit.band100_values' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MO463658.FrontierCounter.Twenty.Stage17OutputAudit.band100_support' does not depend on any axioms
+
+'MO463658.FrontierCounter.Twenty.Stage17OutputAudit.band101_values' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MO463658.FrontierCounter.Twenty.Stage17OutputAudit.band101_support' does not depend on any axioms
+
+'MO463658.FrontierCounter.Twenty.Stage17OutputAudit.band102_values' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MO463658.FrontierCounter.Twenty.Stage17OutputAudit.band102_support' does not depend on any axioms
+
+'MO463658.FrontierCounter.Twenty.Stage17OutputAudit.band103_values' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MO463658.FrontierCounter.Twenty.Stage17OutputAudit.band103_support' does not depend on any axioms
+
+'MO463658.FrontierCounter.Twenty.Stage17OutputAudit.band104_values' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MO463658.FrontierCounter.Twenty.Stage17OutputAudit.band104_support' does not depend on any axioms
+
+'MO463658.FrontierCounter.Twenty.Stage17OutputAudit.band105_values' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MO463658.FrontierCounter.Twenty.Stage17OutputAudit.band105_support' does not depend on any axioms
+
+'MO463658.FrontierCounter.Twenty.Stage17OutputAudit.band106_values' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MO463658.FrontierCounter.Twenty.Stage17OutputAudit.band106_support' does not depend on any axioms
+
+'MO463658.FrontierCounter.Twenty.Stage17OutputAudit.band107_values' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MO463658.FrontierCounter.Twenty.Stage17OutputAudit.band107_support' does not depend on any axioms
+
+'MO463658.FrontierCounter.Twenty.Stage17OutputAudit.band108_values' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MO463658.FrontierCounter.Twenty.Stage17OutputAudit.band108_support' does not depend on any axioms
+
+'MO463658.FrontierCounter.Twenty.Stage17OutputAudit.band109_values' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MO463658.FrontierCounter.Twenty.Stage17OutputAudit.band109_support' does not depend on any axioms
+
+'MO463658.FrontierCounter.Twenty.Stage17OutputAudit.band110_values' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MO463658.FrontierCounter.Twenty.Stage17OutputAudit.band110_support' does not depend on any axioms
+
+'MO463658.FrontierCounter.Twenty.Stage17OutputAudit.band111_values' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MO463658.FrontierCounter.Twenty.Stage17OutputAudit.band111_support' does not depend on any axioms
+
+'MO463658.FrontierCounter.Twenty.Stage17OutputAudit.band112_values' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MO463658.FrontierCounter.Twenty.Stage17OutputAudit.band112_support' does not depend on any axioms
+
+'MO463658.FrontierCounter.Twenty.Stage17OutputAudit.band113_values' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MO463658.FrontierCounter.Twenty.Stage17OutputAudit.band113_support' does not depend on any axioms
+
+'MO463658.FrontierCounter.Twenty.Stage17OutputAudit.band114_values' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MO463658.FrontierCounter.Twenty.Stage17OutputAudit.band114_support' does not depend on any axioms
+
+'MO463658.FrontierCounter.Twenty.Stage17OutputAudit.band115_values' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MO463658.FrontierCounter.Twenty.Stage17OutputAudit.band115_support' does not depend on any axioms
+
+'MO463658.FrontierCounter.Twenty.Stage17OutputAudit.band116_values' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MO463658.FrontierCounter.Twenty.Stage17OutputAudit.band116_support' does not depend on any axioms
+
+'MO463658.FrontierCounter.Twenty.Stage17OutputAudit.band117_values' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MO463658.FrontierCounter.Twenty.Stage17OutputAudit.band117_support' does not depend on any axioms
