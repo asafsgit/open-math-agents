@@ -116,7 +116,10 @@ theorem stage21Destination{tag} :
       Stage21Output.deposits{tag} := by
   have choose : (snapshotDeposits 13 stage21Cell stageRows20).filter (keepBand {lo} {hi}) =
       selected{tag} := by
-    rw [stage21Routes_from_snapshot false]
+    have same : snapshotDeposits 13 stage21Cell stageRows20 =
+        stage21Routes112.flatMap RoutedDepositPacket.source :=
+      stage21Routes_from_snapshot false
+    rw [same]
     exact {route}
   exact choose.trans (show selected{tag} = Stage21Output.deposits{tag} from rfl)
 
