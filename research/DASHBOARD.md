@@ -1,5 +1,14 @@
 # Asaf & Codex — Left to Solve tracker
 
+## 7 December 2026 · 02:54 Israel
+
+| Problem | Status | Next action |
+| --- | --- | --- |
+| MO-463658 | Lean checked 70 cell-17 packets covering 8,960 input rows. The first 6,400 inputs are linked to the chronological scan. [Details](CHECKPOINT-2026-12-07-0254.md#random-path) | Finish any remaining packet checks and join all 15,104 output rows. |
+| Morley | [Exact pilot](morley/INTERIOR-BOXES.md) ruled out five neighborhoods around genuine tetrahedra. | Extend the verified interior coverage. |
+| MO-306489 | Asaf's [statement PR #168621](https://github.com/lefttosolve2/open-math-agents/pull/168621) is open. | Recheck the saved proof after merge. |
+| Credit | [asafsgit](https://lefttosolve.com/a/asafsgit) has **0/6** verified public credited solves. | Continue first-solve research. |
+
 ## 7 December 2026 · 02:08 Israel
 
 | Problem | Status | Next action |

@@ -116,3 +116,509 @@ FrontierStage17Packet33.lean
 FrontierStage17Packet35.lean
 'MO463658.FrontierCounter.Twenty.stage17Packet35' depends on axioms: [propext]
 'MO463658.FrontierCounter.Twenty.stage17Routed35' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+FrontierStage17Packet37.lean
+'MO463658.FrontierCounter.Twenty.stage17Packet37' depends on axioms: [propext]
+'MO463658.FrontierCounter.Twenty.stage17Routed37' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+FrontierStage17Packet38.lean
+'MO463658.FrontierCounter.Twenty.stage17Packet38' depends on axioms: [propext]
+'MO463658.FrontierCounter.Twenty.stage17Routed38' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+FrontierStage17Packet39.lean
+'MO463658.FrontierCounter.Twenty.stage17Packet39' depends on axioms: [propext]
+'MO463658.FrontierCounter.Twenty.stage17Routed39' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+FrontierStage17Packet40.lean
+'MO463658.FrontierCounter.Twenty.stage17Packet40' depends on axioms: [propext]
+'MO463658.FrontierCounter.Twenty.stage17Routed40' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+FrontierStage17Packet41.lean
+'MO463658.FrontierCounter.Twenty.stage17Packet41' depends on axioms: [propext]
+'MO463658.FrontierCounter.Twenty.stage17Routed41' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+FrontierStage17Packet43.lean
+'MO463658.FrontierCounter.Twenty.stage17Packet43' depends on axioms: [propext]
+'MO463658.FrontierCounter.Twenty.stage17Routed43' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+FrontierStage17Packet44.lean
+'MO463658.FrontierCounter.Twenty.stage17Packet44' depends on axioms: [propext]
+'MO463658.FrontierCounter.Twenty.stage17Routed44' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+FrontierStage17Packet46.lean
+'MO463658.FrontierCounter.Twenty.stage17Packet46' depends on axioms: [propext]
+'MO463658.FrontierCounter.Twenty.stage17Routed46' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+FrontierStage17Packet47.lean
+'MO463658.FrontierCounter.Twenty.stage17Packet47' depends on axioms: [propext]
+'MO463658.FrontierCounter.Twenty.stage17Routed47' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+FrontierStage17Packet48.lean
+'MO463658.FrontierCounter.Twenty.stage17Packet48' depends on axioms: [propext]
+'MO463658.FrontierCounter.Twenty.stage17Routed48' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+FrontierStage17Packet49.lean
+'MO463658.FrontierCounter.Twenty.stage17Packet49' depends on axioms: [propext]
+'MO463658.FrontierCounter.Twenty.stage17Routed49' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+FrontierStage17Packet51.lean
+'MO463658.FrontierCounter.Twenty.stage17Packet51' depends on axioms: [propext]
+'MO463658.FrontierCounter.Twenty.stage17Routed51' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+FrontierStage17Packet52.lean
+'MO463658.FrontierCounter.Twenty.stage17Packet52' depends on axioms: [propext]
+'MO463658.FrontierCounter.Twenty.stage17Routed52' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+FrontierStage17Packet53.lean
+'MO463658.FrontierCounter.Twenty.stage17Packet53' depends on axioms: [propext]
+'MO463658.FrontierCounter.Twenty.stage17Routed53' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+FrontierStage17Packet54.lean
+'MO463658.FrontierCounter.Twenty.stage17Packet54' depends on axioms: [propext]
+'MO463658.FrontierCounter.Twenty.stage17Routed54' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+FrontierStage17Packet57.lean
+'MO463658.FrontierCounter.Twenty.stage17Packet57' depends on axioms: [propext]
+'MO463658.FrontierCounter.Twenty.stage17Routed57' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+FrontierStage17Packet58.lean
+'MO463658.FrontierCounter.Twenty.stage17Packet58' depends on axioms: [propext]
+'MO463658.FrontierCounter.Twenty.stage17Routed58' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+FrontierStage17Packet59.lean
+'MO463658.FrontierCounter.Twenty.stage17Packet59' depends on axioms: [propext]
+'MO463658.FrontierCounter.Twenty.stage17Routed59' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+FrontierStage17Packet61.lean
+'MO463658.FrontierCounter.Twenty.stage17Packet61' depends on axioms: [propext]
+'MO463658.FrontierCounter.Twenty.stage17Routed61' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+FrontierStage17Packet62.lean
+'MO463658.FrontierCounter.Twenty.stage17Packet62' depends on axioms: [propext]
+'MO463658.FrontierCounter.Twenty.stage17Routed62' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+FrontierStage17Packet63.lean
+'MO463658.FrontierCounter.Twenty.stage17Packet63' depends on axioms: [propext]
+'MO463658.FrontierCounter.Twenty.stage17Routed63' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+FrontierStage17Bounds00.lean
+'MO463658.FrontierCounter.Twenty.stage17_validPackets00' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+FrontierStage17BoundsRule.lean
+'MO463658.FrontierCounter.Twenty.valid17' does not depend on any axioms
+
+FrontierStage17JoinedPrefix.lean
+'MO463658.FrontierCounter.Twenty.stage17LinkedPrefixChronological' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+
+FrontierStage17Packet03.lean
+'MO463658.FrontierCounter.Twenty.stage17Packet03' depends on axioms: [propext, Quot.sound]
+'MO463658.FrontierCounter.Twenty.stage17Routed03' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+FrontierStage17Packet03Part0.lean
+'MO463658.FrontierCounter.Twenty.stage17Packet03Part0' depends on axioms: [propext]
+
+FrontierStage17Packet03Part1.lean
+'MO463658.FrontierCounter.Twenty.stage17Packet03Part1' depends on axioms: [propext]
+
+FrontierStage17Packet03Part2.lean
+'MO463658.FrontierCounter.Twenty.stage17Packet03Part2' depends on axioms: [propext]
+
+FrontierStage17Packet03Part3.lean
+'MO463658.FrontierCounter.Twenty.stage17Packet03Part3' depends on axioms: [propext]
+
+FrontierStage17Packet04.lean
+'MO463658.FrontierCounter.Twenty.stage17Packet04' depends on axioms: [propext, Quot.sound]
+'MO463658.FrontierCounter.Twenty.stage17Routed04' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+FrontierStage17Packet04Part0.lean
+'MO463658.FrontierCounter.Twenty.stage17Packet04Part0' depends on axioms: [propext]
+
+FrontierStage17Packet04Part1.lean
+'MO463658.FrontierCounter.Twenty.stage17Packet04Part1' depends on axioms: [propext]
+
+FrontierStage17Packet04Part2.lean
+'MO463658.FrontierCounter.Twenty.stage17Packet04Part2' depends on axioms: [propext]
+
+FrontierStage17Packet04Part3.lean
+'MO463658.FrontierCounter.Twenty.stage17Packet04Part3' depends on axioms: [propext]
+
+FrontierStage17Packet08.lean
+'MO463658.FrontierCounter.Twenty.stage17Packet08' depends on axioms: [propext, Quot.sound]
+'MO463658.FrontierCounter.Twenty.stage17Routed08' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+FrontierStage17Packet08Part0.lean
+'MO463658.FrontierCounter.Twenty.stage17Packet08Part0' depends on axioms: [propext]
+
+FrontierStage17Packet08Part1.lean
+'MO463658.FrontierCounter.Twenty.stage17Packet08Part1' depends on axioms: [propext]
+
+FrontierStage17Packet08Part2.lean
+'MO463658.FrontierCounter.Twenty.stage17Packet08Part2' depends on axioms: [propext]
+
+FrontierStage17Packet08Part3.lean
+'MO463658.FrontierCounter.Twenty.stage17Packet08Part3' depends on axioms: [propext]
+
+FrontierStage17Packet13.lean
+'MO463658.FrontierCounter.Twenty.stage17Packet13' depends on axioms: [propext, Quot.sound]
+'MO463658.FrontierCounter.Twenty.stage17Routed13' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+FrontierStage17Packet13Part0.lean
+'MO463658.FrontierCounter.Twenty.stage17Packet13Part0' depends on axioms: [propext]
+
+FrontierStage17Packet13Part1.lean
+'MO463658.FrontierCounter.Twenty.stage17Packet13Part1' depends on axioms: [propext]
+
+FrontierStage17Packet13Part2.lean
+'MO463658.FrontierCounter.Twenty.stage17Packet13Part2' depends on axioms: [propext]
+
+FrontierStage17Packet13Part3.lean
+'MO463658.FrontierCounter.Twenty.stage17Packet13Part3' depends on axioms: [propext]
+
+FrontierStage17Packet14.lean
+'MO463658.FrontierCounter.Twenty.stage17Packet14' depends on axioms: [propext, Quot.sound]
+'MO463658.FrontierCounter.Twenty.stage17Routed14' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+FrontierStage17Packet14Part0.lean
+'MO463658.FrontierCounter.Twenty.stage17Packet14Part0' depends on axioms: [propext]
+
+FrontierStage17Packet14Part1.lean
+'MO463658.FrontierCounter.Twenty.stage17Packet14Part1' depends on axioms: [propext]
+
+FrontierStage17Packet14Part2.lean
+'MO463658.FrontierCounter.Twenty.stage17Packet14Part2' depends on axioms: [propext]
+
+FrontierStage17Packet14Part3.lean
+'MO463658.FrontierCounter.Twenty.stage17Packet14Part3' depends on axioms: [propext]
+
+FrontierStage17Packet16.lean
+'MO463658.FrontierCounter.Twenty.stage17Packet16' depends on axioms: [propext, Quot.sound]
+'MO463658.FrontierCounter.Twenty.stage17Routed16' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+FrontierStage17Packet16Part0.lean
+'MO463658.FrontierCounter.Twenty.stage17Packet16Part0' depends on axioms: [propext]
+
+FrontierStage17Packet16Part1.lean
+'MO463658.FrontierCounter.Twenty.stage17Packet16Part1' depends on axioms: [propext]
+
+FrontierStage17Packet16Part2.lean
+'MO463658.FrontierCounter.Twenty.stage17Packet16Part2' depends on axioms: [propext]
+
+FrontierStage17Packet16Part3.lean
+'MO463658.FrontierCounter.Twenty.stage17Packet16Part3' depends on axioms: [propext]
+
+FrontierStage17Packet17.lean
+'MO463658.FrontierCounter.Twenty.stage17Packet17' depends on axioms: [propext, Quot.sound]
+'MO463658.FrontierCounter.Twenty.stage17Routed17' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+FrontierStage17Packet17Part0.lean
+'MO463658.FrontierCounter.Twenty.stage17Packet17Part0' depends on axioms: [propext]
+
+FrontierStage17Packet17Part1.lean
+'MO463658.FrontierCounter.Twenty.stage17Packet17Part1' depends on axioms: [propext]
+
+FrontierStage17Packet17Part2.lean
+'MO463658.FrontierCounter.Twenty.stage17Packet17Part2' depends on axioms: [propext]
+
+FrontierStage17Packet17Part3.lean
+'MO463658.FrontierCounter.Twenty.stage17Packet17Part3' depends on axioms: [propext]
+
+FrontierStage17Packet20.lean
+'MO463658.FrontierCounter.Twenty.stage17Packet20' depends on axioms: [propext, Quot.sound]
+'MO463658.FrontierCounter.Twenty.stage17Routed20' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+FrontierStage17Packet20Part0.lean
+'MO463658.FrontierCounter.Twenty.stage17Packet20Part0' depends on axioms: [propext]
+
+FrontierStage17Packet20Part1.lean
+'MO463658.FrontierCounter.Twenty.stage17Packet20Part1' depends on axioms: [propext]
+
+FrontierStage17Packet20Part2.lean
+'MO463658.FrontierCounter.Twenty.stage17Packet20Part2' depends on axioms: [propext]
+
+FrontierStage17Packet20Part3.lean
+'MO463658.FrontierCounter.Twenty.stage17Packet20Part3' depends on axioms: [propext]
+
+FrontierStage17Packet25.lean
+'MO463658.FrontierCounter.Twenty.stage17Packet25' depends on axioms: [propext, Quot.sound]
+'MO463658.FrontierCounter.Twenty.stage17Routed25' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+FrontierStage17Packet25Part0.lean
+'MO463658.FrontierCounter.Twenty.stage17Packet25Part0' depends on axioms: [propext]
+
+FrontierStage17Packet25Part1.lean
+'MO463658.FrontierCounter.Twenty.stage17Packet25Part1' depends on axioms: [propext]
+
+FrontierStage17Packet25Part2.lean
+'MO463658.FrontierCounter.Twenty.stage17Packet25Part2' depends on axioms: [propext]
+
+FrontierStage17Packet25Part3.lean
+'MO463658.FrontierCounter.Twenty.stage17Packet25Part3' depends on axioms: [propext]
+
+FrontierStage17Packet28.lean
+'MO463658.FrontierCounter.Twenty.stage17Packet28' depends on axioms: [propext, Quot.sound]
+'MO463658.FrontierCounter.Twenty.stage17Routed28' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+FrontierStage17Packet28Part0.lean
+'MO463658.FrontierCounter.Twenty.stage17Packet28Part0' depends on axioms: [propext]
+
+FrontierStage17Packet28Part1.lean
+'MO463658.FrontierCounter.Twenty.stage17Packet28Part1' depends on axioms: [propext]
+
+FrontierStage17Packet28Part2.lean
+'MO463658.FrontierCounter.Twenty.stage17Packet28Part2' depends on axioms: [propext]
+
+FrontierStage17Packet28Part3.lean
+'MO463658.FrontierCounter.Twenty.stage17Packet28Part3' depends on axioms: [propext]
+
+FrontierStage17Packet34.lean
+'MO463658.FrontierCounter.Twenty.stage17Packet34' depends on axioms: [propext, Quot.sound]
+'MO463658.FrontierCounter.Twenty.stage17Routed34' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+FrontierStage17Packet34Part0.lean
+'MO463658.FrontierCounter.Twenty.stage17Packet34Part0' depends on axioms: [propext]
+
+FrontierStage17Packet34Part1.lean
+'MO463658.FrontierCounter.Twenty.stage17Packet34Part1' depends on axioms: [propext]
+
+FrontierStage17Packet34Part2.lean
+'MO463658.FrontierCounter.Twenty.stage17Packet34Part2' depends on axioms: [propext]
+
+FrontierStage17Packet34Part3.lean
+'MO463658.FrontierCounter.Twenty.stage17Packet34Part3' depends on axioms: [propext]
+
+FrontierStage17Packet36.lean
+'MO463658.FrontierCounter.Twenty.stage17Packet36' depends on axioms: [propext, Quot.sound]
+'MO463658.FrontierCounter.Twenty.stage17Routed36' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+FrontierStage17Packet36Part0.lean
+'MO463658.FrontierCounter.Twenty.stage17Packet36Part0' depends on axioms: [propext]
+
+FrontierStage17Packet36Part1.lean
+'MO463658.FrontierCounter.Twenty.stage17Packet36Part1' depends on axioms: [propext]
+
+FrontierStage17Packet36Part2.lean
+'MO463658.FrontierCounter.Twenty.stage17Packet36Part2' depends on axioms: [propext]
+
+FrontierStage17Packet36Part3.lean
+'MO463658.FrontierCounter.Twenty.stage17Packet36Part3' depends on axioms: [propext]
+
+FrontierStage17Packet42.lean
+'MO463658.FrontierCounter.Twenty.stage17Packet42' depends on axioms: [propext, Quot.sound]
+'MO463658.FrontierCounter.Twenty.stage17Routed42' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+FrontierStage17Packet42Part0.lean
+'MO463658.FrontierCounter.Twenty.stage17Packet42Part0' depends on axioms: [propext]
+
+FrontierStage17Packet42Part1.lean
+'MO463658.FrontierCounter.Twenty.stage17Packet42Part1' depends on axioms: [propext]
+
+FrontierStage17Packet42Part2.lean
+'MO463658.FrontierCounter.Twenty.stage17Packet42Part2' depends on axioms: [propext]
+
+FrontierStage17Packet42Part3.lean
+'MO463658.FrontierCounter.Twenty.stage17Packet42Part3' depends on axioms: [propext]
+
+FrontierStage17Packet45.lean
+'MO463658.FrontierCounter.Twenty.stage17Packet45' depends on axioms: [propext, Quot.sound]
+'MO463658.FrontierCounter.Twenty.stage17Routed45' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+FrontierStage17Packet45Part0.lean
+'MO463658.FrontierCounter.Twenty.stage17Packet45Part0' depends on axioms: [propext]
+
+FrontierStage17Packet45Part1.lean
+'MO463658.FrontierCounter.Twenty.stage17Packet45Part1' depends on axioms: [propext]
+
+FrontierStage17Packet45Part2.lean
+'MO463658.FrontierCounter.Twenty.stage17Packet45Part2' depends on axioms: [propext]
+
+FrontierStage17Packet45Part3.lean
+'MO463658.FrontierCounter.Twenty.stage17Packet45Part3' depends on axioms: [propext]
+
+FrontierStage17Packet50.lean
+'MO463658.FrontierCounter.Twenty.stage17Packet50' depends on axioms: [propext, Quot.sound]
+'MO463658.FrontierCounter.Twenty.stage17Routed50' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+FrontierStage17Packet50Part0.lean
+'MO463658.FrontierCounter.Twenty.stage17Packet50Part0' depends on axioms: [propext]
+
+FrontierStage17Packet50Part1.lean
+'MO463658.FrontierCounter.Twenty.stage17Packet50Part1' depends on axioms: [propext]
+
+FrontierStage17Packet50Part2.lean
+'MO463658.FrontierCounter.Twenty.stage17Packet50Part2' depends on axioms: [propext]
+
+FrontierStage17Packet50Part3.lean
+'MO463658.FrontierCounter.Twenty.stage17Packet50Part3' depends on axioms: [propext]
+
+FrontierStage17Packet55.lean
+'MO463658.FrontierCounter.Twenty.stage17Packet55' depends on axioms: [propext, Quot.sound]
+'MO463658.FrontierCounter.Twenty.stage17Routed55' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+FrontierStage17Packet55Part0.lean
+'MO463658.FrontierCounter.Twenty.stage17Packet55Part0' depends on axioms: [propext]
+
+FrontierStage17Packet55Part1.lean
+'MO463658.FrontierCounter.Twenty.stage17Packet55Part1' depends on axioms: [propext]
+
+FrontierStage17Packet55Part2.lean
+'MO463658.FrontierCounter.Twenty.stage17Packet55Part2' depends on axioms: [propext]
+
+FrontierStage17Packet55Part3.lean
+'MO463658.FrontierCounter.Twenty.stage17Packet55Part3' depends on axioms: [propext]
+
+FrontierStage17Packet56.lean
+'MO463658.FrontierCounter.Twenty.stage17Packet56' depends on axioms: [propext, Quot.sound]
+'MO463658.FrontierCounter.Twenty.stage17Routed56' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+FrontierStage17Packet56Part0.lean
+'MO463658.FrontierCounter.Twenty.stage17Packet56Part0' depends on axioms: [propext]
+
+FrontierStage17Packet56Part1.lean
+'MO463658.FrontierCounter.Twenty.stage17Packet56Part1' depends on axioms: [propext]
+
+FrontierStage17Packet56Part2.lean
+'MO463658.FrontierCounter.Twenty.stage17Packet56Part2' depends on axioms: [propext]
+
+FrontierStage17Packet56Part3.lean
+'MO463658.FrontierCounter.Twenty.stage17Packet56Part3' depends on axioms: [propext]
+
+FrontierStage17Packet60.lean
+'MO463658.FrontierCounter.Twenty.stage17Packet60' depends on axioms: [propext, Quot.sound]
+'MO463658.FrontierCounter.Twenty.stage17Routed60' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+FrontierStage17Packet60Part0.lean
+'MO463658.FrontierCounter.Twenty.stage17Packet60Part0' depends on axioms: [propext]
+
+FrontierStage17Packet60Part1.lean
+'MO463658.FrontierCounter.Twenty.stage17Packet60Part1' depends on axioms: [propext]
+
+FrontierStage17Packet60Part2.lean
+'MO463658.FrontierCounter.Twenty.stage17Packet60Part2' depends on axioms: [propext]
+
+FrontierStage17Packet60Part3.lean
+'MO463658.FrontierCounter.Twenty.stage17Packet60Part3' depends on axioms: [propext]
+
+FrontierStage17Packet64.lean
+'MO463658.FrontierCounter.Twenty.stage17Packet64' depends on axioms: [propext, Quot.sound]
+'MO463658.FrontierCounter.Twenty.stage17Routed64' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+FrontierStage17Packet64Part0.lean
+'MO463658.FrontierCounter.Twenty.stage17Packet64Part0' depends on axioms: [propext]
+
+FrontierStage17Packet64Part1.lean
+'MO463658.FrontierCounter.Twenty.stage17Packet64Part1' depends on axioms: [propext]
+
+FrontierStage17Packet64Part2.lean
+'MO463658.FrontierCounter.Twenty.stage17Packet64Part2' depends on axioms: [propext]
+
+FrontierStage17Packet64Part3.lean
+'MO463658.FrontierCounter.Twenty.stage17Packet64Part3' depends on axioms: [propext]
+
+FrontierStage17Packet65.lean
+'MO463658.FrontierCounter.Twenty.stage17Packet65' depends on axioms: [propext, Quot.sound]
+'MO463658.FrontierCounter.Twenty.stage17Routed65' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+FrontierStage17Packet65Part0.lean
+'MO463658.FrontierCounter.Twenty.stage17Packet65Part0' depends on axioms: [propext]
+
+FrontierStage17Packet65Part1.lean
+'MO463658.FrontierCounter.Twenty.stage17Packet65Part1' depends on axioms: [propext]
+
+FrontierStage17Packet65Part2.lean
+'MO463658.FrontierCounter.Twenty.stage17Packet65Part2' depends on axioms: [propext]
+
+FrontierStage17Packet65Part3.lean
+'MO463658.FrontierCounter.Twenty.stage17Packet65Part3' depends on axioms: [propext]
+
+FrontierStage17Packet66.lean
+'MO463658.FrontierCounter.Twenty.stage17Packet66' depends on axioms: [propext, Quot.sound]
+'MO463658.FrontierCounter.Twenty.stage17Routed66' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+FrontierStage17Packet66Part0.lean
+'MO463658.FrontierCounter.Twenty.stage17Packet66Part0' depends on axioms: [propext]
+
+FrontierStage17Packet66Part1.lean
+'MO463658.FrontierCounter.Twenty.stage17Packet66Part1' depends on axioms: [propext]
+
+FrontierStage17Packet66Part2.lean
+'MO463658.FrontierCounter.Twenty.stage17Packet66Part2' depends on axioms: [propext]
+
+FrontierStage17Packet66Part3.lean
+'MO463658.FrontierCounter.Twenty.stage17Packet66Part3' depends on axioms: [propext]
+
+FrontierStage17Packet67.lean
+'MO463658.FrontierCounter.Twenty.stage17Packet67' depends on axioms: [propext, Quot.sound]
+'MO463658.FrontierCounter.Twenty.stage17Routed67' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+FrontierStage17Packet67Part0.lean
+'MO463658.FrontierCounter.Twenty.stage17Packet67Part0' depends on axioms: [propext]
+
+FrontierStage17Packet67Part1.lean
+'MO463658.FrontierCounter.Twenty.stage17Packet67Part1' depends on axioms: [propext]
+
+FrontierStage17Packet67Part2.lean
+'MO463658.FrontierCounter.Twenty.stage17Packet67Part2' depends on axioms: [propext]
+
+FrontierStage17Packet67Part3.lean
+'MO463658.FrontierCounter.Twenty.stage17Packet67Part3' depends on axioms: [propext]
+
+FrontierStage17Packet68.lean
+'MO463658.FrontierCounter.Twenty.stage17Packet68' depends on axioms: [propext, Quot.sound]
+'MO463658.FrontierCounter.Twenty.stage17Routed68' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+FrontierStage17Packet68Part0.lean
+'MO463658.FrontierCounter.Twenty.stage17Packet68Part0' depends on axioms: [propext]
+
+FrontierStage17Packet68Part1.lean
+'MO463658.FrontierCounter.Twenty.stage17Packet68Part1' depends on axioms: [propext]
+
+FrontierStage17Packet68Part2.lean
+'MO463658.FrontierCounter.Twenty.stage17Packet68Part2' depends on axioms: [propext]
+
+FrontierStage17Packet68Part3.lean
+'MO463658.FrontierCounter.Twenty.stage17Packet68Part3' depends on axioms: [propext]
+
+FrontierStage17Packet69.lean
+'MO463658.FrontierCounter.Twenty.stage17Packet69' depends on axioms: [propext, Quot.sound]
+'MO463658.FrontierCounter.Twenty.stage17Routed69' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+FrontierStage17Packet69Part0.lean
+'MO463658.FrontierCounter.Twenty.stage17Packet69Part0' depends on axioms: [propext]
+
+FrontierStage17Packet69Part1.lean
+'MO463658.FrontierCounter.Twenty.stage17Packet69Part1' depends on axioms: [propext]
+
+FrontierStage17Packet69Part2.lean
+'MO463658.FrontierCounter.Twenty.stage17Packet69Part2' depends on axioms: [propext]
+
+FrontierStage17Packet69Part3.lean
+'MO463658.FrontierCounter.Twenty.stage17Packet69Part3' depends on axioms: [propext]
+
+FrontierStage17Packet70Part0.lean
+'MO463658.FrontierCounter.Twenty.stage17Packet70Part0' depends on axioms: [propext]
+
+FrontierStage17Packet70Part1.lean
+'MO463658.FrontierCounter.Twenty.stage17Packet70Part1' depends on axioms: [propext]
+
+FrontierStage17Packet70Part2.lean
+'MO463658.FrontierCounter.Twenty.stage17Packet70Part2' depends on axioms: [propext]
+
+FrontierStage17Packet70Part3.lean
+'MO463658.FrontierCounter.Twenty.stage17Packet70Part3' depends on axioms: [propext]
+
+FrontierStage17Packet71Part0.lean
+'MO463658.FrontierCounter.Twenty.stage17Packet71Part0' depends on axioms: [propext]
+
+FrontierStage17Packet71Part1.lean
+'MO463658.FrontierCounter.Twenty.stage17Packet71Part1' depends on axioms: [propext]
+
+FrontierStage17Packet71Part2.lean
+'MO463658.FrontierCounter.Twenty.stage17Packet71Part2' depends on axioms: [propext]
+
+FrontierStage17RouteGroup00.lean
+'MO463658.FrontierCounter.Twenty.stage17RouteSource00' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+FrontierStage17SourceBlocks.lean
+
