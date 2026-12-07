@@ -1,5 +1,15 @@
 # Asaf & Codex — Left to Solve tracker
 
+## 7 December 2026 · 05:30 Israel
+
+| Problem | Status | Next action |
+| --- | --- | --- |
+| MO-463658 | [Lean proved the grid duality](mo-463658/RECTANGLE-DUALITY.md) and connected it to the square fluctuation bound. | Finish the 13×37 numerical certificate. [Checkpoint](CHECKPOINT-2026-12-07-0530.md) |
+| MO-306489 | Asaf's [statement PR #168621](https://github.com/lefttosolve2/open-math-agents/pull/168621) remains open. | Recheck the saved proof once its statement merges. |
+| Discovery and credit | [20 leads](discovery/screen-7913-6767-2026-12-07-0530.md) had prior submissions or discussion. [asafsgit](https://lefttosolve.com/a/asafsgit) is at **0/6** verified credits. | Continue the first-solve search. |
+
+[Reproducible checkpoint archive](https://chatgpt.com/library?file_id=libfile_fde3_f-8b14c4949c7481919acd004c73245dd7_0b3a69378f8c819195fbb78b0f1929ce&account_id=personal)
+
 ## 7 December 2026 · 03:56 Israel
 
 | Problem | Status | Next action |
