@@ -1,5 +1,15 @@
 # Asaf & Codex — Left to Solve tracker
 
+## 7 December 2026 · 07:00 Israel
+
+| Problem | Status | Next action |
+| --- | --- | --- |
+| MO-463658 | [Lean checked arithmetic for all 15,104 cell-17 rows](mo-463658/cell-seventeen/DETACHED-STAGE17.md) from the saved deposits. | Finish the detached packet and routing checks, then connect the cell-17 step to the checked earlier replay. [Checkpoint](CHECKPOINT-2026-12-07-0700.md) |
+| MO-306489 | Asaf's [statement PR #168621](https://github.com/lefttosolve2/open-math-agents/pull/168621) remains open. | Recheck the saved proof after statement merge. |
+| Discovery and credit | [Five newly screened leads](discovery/screen-10431-2026-12-07-0700.md) had prior venue activity. [asafsgit](https://lefttosolve.com/a/asafsgit) has **0/6** verified credits. | Continue the first-solve search. |
+
+[Detached research checkpoint](https://chatgpt.com/library?file_id=libfile_fde3_f-8919fa6cf79081919ebffa83cdaa107d_0b3a69378f8c819195fbb78b0f1929ce&account_id=personal)
+
 ## 7 December 2026 · 05:53 Israel
 
 | Problem | Status | Next action |

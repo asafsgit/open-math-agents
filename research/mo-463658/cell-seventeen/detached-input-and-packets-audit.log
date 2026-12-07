@@ -1,0 +1,18 @@
+'MO463658.FrontierCounter.Twenty.stage17Detached_input_keys' depends on axioms: [propext, Quot.sound]
+
+'MO463658.FrontierCounter.Twenty.stage17Packet00' depends on axioms: [propext, Quot.sound]
+'MO463658.FrontierCounter.Twenty.stage17Routed00' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'MO463658.FrontierCounter.Twenty.stage17Packet01' depends on axioms: [propext]
+'MO463658.FrontierCounter.Twenty.stage17Routed01' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'MO463658.FrontierCounter.Twenty.stage17Packet02' depends on axioms: [propext]
+'MO463658.FrontierCounter.Twenty.stage17Routed02' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'MO463658.FrontierCounter.Twenty.stage17Packet03' depends on axioms: [propext, Quot.sound]
+'MO463658.FrontierCounter.Twenty.stage17Routed03' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'MO463658.FrontierCounter.Twenty.stage17Packet04' depends on axioms: [propext, Quot.sound]
+'MO463658.FrontierCounter.Twenty.stage17Routed04' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+'MO463658.FrontierCounter.Twenty.stage17RouteSource00' depends on axioms: [propext, Classical.choice, Quot.sound]
