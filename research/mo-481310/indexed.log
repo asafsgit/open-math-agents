@@ -1,0 +1,4 @@
+'MO481310.Indexed.eligible_iff' depends on axioms: [propext, Quot.sound]
+'MO481310.Indexed.indexed_prefix' depends on axioms: [propext, Quot.sound]
+'MO481310.Indexed.indexed_coverage91' depends on axioms: [propext, Quot.sound]
+'MO481310.Indexed.eligible_above_sum' depends on axioms: [propext, Quot.sound]

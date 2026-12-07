@@ -92,4 +92,62 @@ theorem gcd_filter_iff_prime_and_unseen {history : List Nat} {n cutoff : Nat}
 
 #print axioms gcd_filter_iff_prime_and_unseen
 
+/-- Below the cube of a covered-prime cutoff, an accepted product is prime
+    or the product of two primes at or above the cutoff. -/
+theorem prime_or_semiprime_below_cube {history : List Nat} {n cutoff : Nat}
+    (large : 1 < n) (below : n < cutoff * cutoff * cutoff)
+    (covered : ∀ p, 1 < p → p < cutoff → PrimeDivisors p →
+      ∃ earlier ∈ history, p ∣ earlier)
+    (allowed : ∀ earlier ∈ history, Nat.gcd n earlier = 1) :
+    PrimeDivisors n ∨ ∃ p q, 1 < p ∧ 1 < q ∧ cutoff ≤ p ∧ cutoff ≤ q ∧
+      PrimeDivisors p ∧ PrimeDivisors q ∧ n = p*q := by
+  classical
+  have cutoff_of_factor {d : Nat} (ds : 1 < d) (divides : d ∣ n) : cutoff ≤ d := by
+    obtain ⟨p, ps, pd, prime⟩ := prime_factor ds
+    suffices cutoff ≤ p from Nat.le_trans this (Nat.le_of_dvd (by omega : 0 < d) pd)
+    apply Nat.le_of_not_gt
+    intro small
+    obtain ⟨earlier, member, pe⟩ := covered p ps small prime
+    have one := Nat.dvd_gcd (Nat.dvd_trans pd divides) pe
+    rw [allowed earlier member, Nat.dvd_one] at one
+    omega
+  have split {d : Nat} (ds : 1 < d) (composite : ¬ PrimeDivisors d) :
+      ∃ p q, 1 < p ∧ 1 < q ∧ d = p*q := by
+    simp only [PrimeDivisors, Classical.not_forall, not_or] at composite
+    obtain ⟨p, ⟨q, eq⟩, notOne, notWhole⟩ := composite
+    have ps : 1 < p := by
+      cases p with
+      | zero => simp at eq; omega
+      | succ p => omega
+    have qs : 1 < q := by
+      cases q with
+      | zero => simp at eq; omega
+      | succ q => cases q with
+        | zero => simp at eq; omega
+        | succ q => omega
+    exact ⟨p, q, ps, qs, eq⟩
+  by_cases prime : PrimeDivisors n
+  · exact .inl prime
+  · obtain ⟨p, q, ps, qs, eq⟩ := split large prime
+    have pd : p ∣ n := ⟨q, eq⟩
+    have qd : q ∣ n := ⟨p, eq.trans (Nat.mul_comm p q)⟩
+    have pc := cutoff_of_factor ps pd
+    have qc := cutoff_of_factor qs qd
+    have eachPrime {d e : Nat} (ds : 1 < d) (ec : cutoff ≤ e) (product : n = d*e) :
+        PrimeDivisors d := by
+      apply Classical.byContradiction
+      intro composite
+      obtain ⟨f, g, fs, gs, factors⟩ := split ds composite
+      have dn : d ∣ n := ⟨e, product⟩
+      have fc := cutoff_of_factor fs (Nat.dvd_trans (show f ∣ d from ⟨g, factors⟩) dn)
+      have gc := cutoff_of_factor gs (Nat.dvd_trans
+        (show g ∣ d from ⟨f, factors.trans (Nat.mul_comm f g)⟩) dn)
+      have lower := Nat.mul_le_mul (Nat.mul_le_mul fc gc) ec
+      rw [← factors, ← product] at lower
+      exact (Nat.not_le_of_gt below) lower
+    exact .inr ⟨p, q, ps, qs, pc, qc, eachPrime ps qc eq,
+      eachPrime qs pc (eq.trans (Nat.mul_comm p q)), eq⟩
+
+#print axioms prime_or_semiprime_below_cube
+
 end MO481310

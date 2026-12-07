@@ -1,0 +1,13 @@
+{
+  "transitions": 4999999,
+  "below_square": 26,
+  "between_square_and_cube": 4999973,
+  "accepted_composites": 27,
+  "semiprimes_below_cube": 27,
+  "composites_outside_cube": 0,
+  "tail_divisor_tests": 74237935,
+  "last_composite_index": 19610,
+  "verified_exceptions": 27,
+  "independent_prime_samples": 2496,
+  "prefix_sha256": "53c310efe4e147cf9a9dc8314297d1de2c36b7dd7559e5b3e64cedd9ff4e6b52"
+}

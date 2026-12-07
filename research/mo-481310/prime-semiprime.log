@@ -1,0 +1,2 @@
+'MO481310.gcd_filter_iff_prime_and_unseen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO481310.prime_or_semiprime_below_cube' depends on axioms: [propext, Classical.choice, Quot.sound]
