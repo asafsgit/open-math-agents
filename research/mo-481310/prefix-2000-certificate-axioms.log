@@ -1,0 +1,7 @@
+'MO481310.Indexed.testBit_usedMask' depends on axioms: [propext, Quot.sound]
+'MO481310.Indexed.coprime_prod_iff' depends on axioms: [propext, Quot.sound]
+'MO481310.Indexed.holesCheck_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO481310.Indexed.fastChecks_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO481310.Indexed.valid_append' depends on axioms: [propext]
+'MO481310.Indexed.certifiedChoices_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO481310.Indexed.certified_coverage' depends on axioms: [propext, Classical.choice, Quot.sound]
