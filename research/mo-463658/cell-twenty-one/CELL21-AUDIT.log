@@ -1,0 +1,4 @@
+26,144 input rows match the saved cell-20 table in all 112 bands.
+52,288 deposits independently aggregate to all 31,536 cell-21 output rows with retired scores [0, 0].
+The first 1,017 inputs and 2,034 deposits also match the earlier Lean pilot literals.
+Emitted packet checks for the next 48 input bands.

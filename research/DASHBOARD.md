@@ -1,5 +1,15 @@
 # Asaf & Codex — Left to Solve tracker
 
+## 7 December 2026 · 13:51 Israel
+
+| Problem | Status | Next action |
+| --- | --- | --- |
+| MO-463658 | Lean rechecked the scan from its initial state through cell 13. All 64 cell-14 transition packets are checked. The proof that assembles the cell-14 output is still running. Lean checked additional cell-20 output ranges. The proof of the complete successor table from the saved cell-16 state is still running. It also checked the transition for 2,169 cell-21 input rows. | Continue the remaining checks for the 13×37 bound. [Checkpoint](CHECKPOINT-2026-12-07-1351.md) |
+| MO-306489 | Asaf's [statement PR #168621](https://github.com/lefttosolve2/open-math-agents/pull/168621) awaits review. | Recheck the separate proof after merge. |
+| Discovery and credit | [16 newly screened leads](discovery/screen-5392-11963-2026-12-07-1351.md) had prior venue activity. [asafsgit](https://lefttosolve.com/a/asafsgit) has **0/6** verified credits. | Rotate the catalogue sample. |
+
+[Recovery checkpoint](https://chatgpt.com/library?file_id=libfile_fde3_f-cf64fb22ad4c8191b4613f615e1c7aa5_0b3a69378f8c819195fbb78b0f1929ce&account_id=personal)
+
 ## 7 December 2026 · 12:54 Israel
 
 | Problem | Status | Next action |
