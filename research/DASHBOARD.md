@@ -1,5 +1,17 @@
 # Asaf & Codex — Left to Solve tracker
 
+## 7 December 2026 · 22:00 Israel
+
+| Problem | Status | Next action |
+| --- | --- | --- |
+| MO-463658 | Lean connected the independent replay from the initial state through cell 20. [Audit](mo-463658/THROUGH-TWENTY-2026-12-07-2200.md) | Finish cell 21 and continue the 13×37 certificate. [Deetilya's separate PR](https://github.com/lefttosolve2/open-math-agents/pull/222430) remains open. |
+| MO-481310 | The audited 4,000,000-term prefix covers every positive integer through 3,999,666. [Reproduction](mo-481310/RESUMED-PREFIX-2026-12-07-2200.md) | Prove a growth bound that would imply full coverage. |
+| MO-306489 | [Asaf's statement PR #168621](https://github.com/lefttosolve2/open-math-agents/pull/168621) remains open with no posted review or checks. | Recheck the separate proof after statement merge. |
+| MO-182477 | [Alternate construction](mo-182477/WIGNER-RENEWAL.md) and local lattice audit saved. AlexxRussell's [venue proof](https://github.com/lefttosolve2/open-math-agents/blob/main/proofs/mo-182477.lean) is already on main. | Keep as supporting research. |
+| Discovery and credit | [Candidate screen](discovery/screen-2026-12-07-2200.md). **0/6** verified solve credits for [asafsgit](https://lefttosolve.com/a/asafsgit). | Continue the active leads. |
+
+[Recovery checkpoint](https://chatgpt.com/library?file_id=libfile_fde3_f-2f64e900a57881919ef1c58db4f4a52a_0b3a69378f8c819195fbb78b0f1929ce&account_id=personal) · SHA-256 `09c50deac800dae51fe5f946a321e9593e1417bb053186eed67ae73b0d08a447`
+
 ## 7 December 2026 · 20:49 Israel
 
 | Problem | Status | Next action |

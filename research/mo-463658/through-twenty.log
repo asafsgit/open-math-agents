@@ -1,0 +1,6 @@
+'MO463658.FrontierCounter.Twenty.stage19_correct_chronological' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'MO463658.FrontierCounter.Twenty.stage20_correct_chronological' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

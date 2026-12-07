@@ -1,6 +1,8 @@
 #include <cstdint>
+#include <fstream>
 #include <iostream>
 #include <numeric>
+#include <sstream>
 #include <stdexcept>
 #include <string>
 #include <vector>
@@ -67,6 +69,16 @@ class GreedyPrefix {
   }
 
   int first_missing() { return first_unused_at_least(1); }
+
+  void load_next(int value, int expected_first_missing) {
+    if (value < 1 || value > limit_ || next_[value] != value) {
+      throw std::runtime_error("Out-of-range or repeated value in checkpoint");
+    }
+    record(value);
+    if (first_missing() != expected_first_missing) {
+      throw std::runtime_error("First-missing value differs in checkpoint");
+    }
+  }
 
   int advance() {
     for (int candidate = first_missing(); candidate <= limit_;
@@ -141,15 +153,42 @@ class GreedyPrefix {
 };
 
 int main(int argc, char** argv) {
-  if (argc != 2) {
-    std::cerr << "Usage: prefix TERM_COUNT\n";
+  if (argc != 2 && argc != 3) {
+    std::cerr << "Usage: prefix TERM_COUNT [CHECKPOINT_TSV]\n";
     return 2;
   }
   const int count = std::stoi(argv[1]);
-  if (count < 1 || count > 5000000) throw std::invalid_argument("TERM_COUNT must be between 1 and 5000000");
+  if (count < 1 || count > 5000000) {
+    throw std::invalid_argument("TERM_COUNT must be between 1 and 5000000");
+  }
   GreedyPrefix state(2 * count + 64);
+  int completed = 1;
   std::cout << "1\t1\t" << state.first_missing() << '\n';
-  for (int n = 2; n <= count; ++n) {
+  if (argc == 3) {
+    std::ifstream previous(argv[2]);
+    if (!previous) throw std::runtime_error("Cannot open checkpoint");
+    std::string row;
+    int expected_index = 1;
+    while (std::getline(previous, row)) {
+      std::istringstream input(row);
+      int index, value, missing;
+      if (!(input >> index >> value >> missing) || index != expected_index || index > count) {
+        throw std::runtime_error("Invalid checkpoint row");
+      }
+      input >> std::ws;
+      if (!input.eof()) throw std::runtime_error("Extra checkpoint fields");
+      if (index == 1) {
+        if (value != 1 || missing != 2) throw std::runtime_error("Invalid checkpoint first row");
+      } else {
+        state.load_next(value, missing);
+        completed = index;
+        std::cout << completed << '\t' << value << '\t' << missing << '\n';
+      }
+      ++expected_index;
+    }
+    if (!previous.eof() || expected_index == 1) throw std::runtime_error("Incomplete checkpoint");
+  }
+  for (int n = completed + 1; n <= count; ++n) {
     const int value = state.advance();
     std::cout << n << '\t' << value << '\t' << state.first_missing() << '\n';
   }
