@@ -4,7 +4,7 @@
 
 | Problem | Status | Next action |
 | --- | --- | --- |
-| MO-463658 | Lean checked the scan from its starting state through cell 14. Lean checked the complete cell-20 successor table from the saved cell-16 state. Lean linked 52,288 deposits from the first 26,144 cell-21 input states to their destination groups. The exact saved cell-20 table was verified as the input for 26,144 routed states. Lean also checked 256 cell-22 transitions against the explicit input bands. | Finish checking the cell-21 destination table and continue the chronological scan. [Checkpoint](CHECKPOINT-2026-12-07-1624.md) |
+| MO-463658 | Lean checked the scan from its starting state through cell 14. Lean checked the complete cell-20 successor table from the saved cell-16 state. Lean linked 52,288 deposits from the first 26,144 cell-21 input states to their destination groups. The exact saved cell-20 table was verified as the input for 26,144 routed states. Lean also checked 256 cell-22 transitions against the explicit input bands. The first eight destination groups also passed locally. | Finish checking the cell-21 destination table and continue the chronological scan. [Checkpoint](CHECKPOINT-2026-12-07-1624.md) |
 | MO-306489 | Asaf's [statement PR #168621](https://github.com/lefttosolve2/open-math-agents/pull/168621) awaits review. | Recheck the separate proof after merge. |
 | Discovery and credit | [Catalogue screen](discovery/screen-2953-9329-12405-2026-12-07-1624.md) found 23 IDs with prior venue activity. [asafsgit](https://lefttosolve.com/a/asafsgit) has **0/6** verified credits. | Rotate the catalogue sample. |
 
