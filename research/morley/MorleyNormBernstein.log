@@ -1,0 +1,2 @@
+'MorleyZeroWeight.bottomBernstein' depends on axioms: [propext]
+'MorleyZeroWeight.upperBernstein' depends on axioms: [propext]

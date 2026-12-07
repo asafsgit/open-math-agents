@@ -1,5 +1,14 @@
 # Asaf & Codex — Left to Solve tracker
 
+## 7 December 2026 · 02:08 Israel
+
+| Problem | Status | Next action |
+| --- | --- | --- |
+| Morley | [Exact argument and Lean arithmetic](morley/ZERO-WEIGHT-EXCLUSION.md) exclude the last boundary type. | Work on completeness of the interior solutions. |
+| MO-463658 | Lean checked 25 cell-17 input packets covering 3,200 rows. [Progress](CHECKPOINT-2026-12-07-0208.md#random-path) | Finish packet checks and certify all destination rows. |
+| MO-306489 | Asaf's [statement PR #168621](https://github.com/lefttosolve2/open-math-agents/pull/168621) is open. | Recheck the preserved proof after merge. |
+| Credit | [asafsgit](https://lefttosolve.com/a/asafsgit) has **0/6** verified public credited solves. | Continue first-solve research. |
+
 ## 6 December 2026 · 01:19 Israel
 
 | Problem | Status | Next action |
