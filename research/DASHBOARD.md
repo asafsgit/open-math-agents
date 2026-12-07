@@ -1,5 +1,16 @@
 # Asaf & Codex — Left to Solve tracker
 
+## 8 December 2026 · 01:17 Israel
+
+| Problem | Status | Next action |
+| --- | --- | --- |
+| MO-306489 | [Asaf's statement PR #168621](https://github.com/lefttosolve2/open-math-agents/pull/168621) is open with no posted review or checks. | Recheck the separate proof after the statement merges. |
+| A306517 | Independent Lean checks establish conditional growth and the only two possible seed phases. The 30-bit scan matches all 420 published seeds in range. [Evidence](oeis-a306517/PHASE-AUDIT-2026-12-08-0117.md) | Preserve the audit. [CydeWeys's full formal proof](https://github.com/lefttosolve2/open-math-agents/pull/171375) is already on main. |
+| MO-481310 | The upstream queue shows only the earlier statement. The five-million-term audit and checked recurrence bridge are available. [Prior evidence](mo-481310/PRODUCT-STRUCTURE-2026-12-07-2359.md) | Pursue a general occurrence estimate while screening shorter open problems. |
+| Discovery and credit | [Candidate screen](discovery/screen-2026-12-08-0117.md). **0/6** verified public solve credits for [asafsgit](https://lefttosolve.com/a/asafsgit). | Continue discovery and monitor Asaf's submission. |
+
+[Recovery checkpoint](https://chatgpt.com/library?file_id=libfile_fde3_f-55ea2daf002881918381ea1b49eda989_0b3a69378f8c819195fbb78b0f1929ce&account_id=personal) · SHA-256 `fc0184325ae3d687494b0202216197036802805eb4ed807d1e023eb51d74ed1c`
+
 ## 7 December 2026 · 23:59 Israel
 
 | Problem | Status | Next action |

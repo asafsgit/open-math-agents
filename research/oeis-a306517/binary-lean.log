@@ -1,0 +1,10 @@
+'BinaryCycleGrowth.a_wrapped_values' depends on axioms: [propext, Quot.sound]
+'BinaryCycleGrowth.b_wrapped_values' depends on axioms: [propext, Quot.sound]
+'BinaryCycleGrowth.cycle_wrap' depends on axioms: [propext, Quot.sound]
+'BinaryCycleGrowth.seed84' does not depend on any axioms
+'BinaryCycleGrowth.a_not_palindrome' depends on axioms: [propext]
+'BinaryCycleGrowth.b_not_palindrome' depends on axioms: [propext]
+'BinaryCycleGrowth.phase_residues' depends on axioms: [propext, Quot.sound]
+'BinaryCycleGrowth.cycle_all_wrappers' depends on axioms: [propext, Quot.sound]
+'BinaryCycleGrowth.phaseWord_step' depends on axioms: [propext, Quot.sound]
+'BinaryCycleGrowth.seed_suffix_time' depends on axioms: [propext, Quot.sound]

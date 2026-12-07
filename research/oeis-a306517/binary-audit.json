@@ -1,0 +1,10 @@
+{
+  "max_width": 30,
+  "candidates": 134217727,
+  "valid_four_step_starts": 1719,
+  "starts_ending_100": 735,
+  "verified_extensions": 1719,
+  "published_seed_matches": 420,
+  "parent_checked": 6976,
+  "rounds_per_parent": 4
+}
