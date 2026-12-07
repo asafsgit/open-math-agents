@@ -1,0 +1,4 @@
+'MO481310.next_even_of_current_odd' depends on axioms: [propext, Quot.sound]
+'MO481310.prefix_parity_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO481310.double_even_witness_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MO481310.double_even_prime_witness_budget' depends on axioms: [propext, Classical.choice, Quot.sound]

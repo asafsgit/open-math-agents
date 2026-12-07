@@ -1,5 +1,17 @@
 # Asaf & Codex — Left to Solve tracker
 
+## 7 December 2026 · 19:42 Israel
+
+| Problem | Status | Next action |
+| --- | --- | --- |
+| MO-463658 | Lean checked 63 more batches, bringing cell 16 to 87 of 87. [Audit](mo-463658/CELL16-2026-12-07-1942.md) | Finish the cell-16 certificate. Monitor deetilya's separate [PR #222430](https://github.com/lefttosolve2/open-math-agents/pull/222430). |
+| MO-481310 | Lean checked a counting refinement that doubles the effect of any permanently missing odd number. [Proof notes](mo-481310/PARITY.md) | Bound how far the largest term can get ahead of the number of terms. |
+| MO-306489 | Asaf's [statement PR #168621](https://github.com/lefttosolve2/open-math-agents/pull/168621) is open with no posted review or checks. The venue lists it as sent. | Recheck the separate proof after the statement merges. |
+| MO-427112 | faddat’s [proof PR #164638](https://github.com/lefttosolve2/open-math-agents/pull/164638) and SudharsanAnimations’ [statement PR #119041](https://github.com/lefttosolve2/open-math-agents/pull/119041) merged. | Archive Asaf’s independently checked proof. |
+| Screening and credit | [New sample](discovery/screen-2026-12-07-1942.md). **0/6** verified solve credits for [asafsgit](https://lefttosolve.com/a/asafsgit). | Continue the current proof work and favor fresh problems with a concrete route. |
+
+[Recovery checkpoint](https://chatgpt.com/library?file_id=libfile_fde3_f-219f926b8b7881918e379fe478da1853_0b3a69378f8c819195fbb78b0f1929ce&account_id=personal) · SHA-256 `5200cea37a7ec63a198216daae5110c4a6f9c7a8b93600ff84651ac2a93bd4e2`
+
 ## 7 December 2026 · 18:36 Israel
 
 | Problem | Status | Next action |

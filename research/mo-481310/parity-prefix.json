@@ -1,0 +1,46 @@
+{
+  "prefix_samples": {
+    "100": {
+      "maximum": 112,
+      "first_missing": 92,
+      "even_deficit": 3,
+      "odd_deficit": 9
+    },
+    "1000": {
+      "maximum": 1036,
+      "first_missing": 967,
+      "even_deficit": 8,
+      "odd_deficit": 28
+    },
+    "10000": {
+      "maximum": 10076,
+      "first_missing": 9911,
+      "even_deficit": 14,
+      "odd_deficit": 62
+    },
+    "100000": {
+      "maximum": 100124,
+      "first_missing": 99893,
+      "even_deficit": 20,
+      "odd_deficit": 104
+    },
+    "1000000": {
+      "maximum": 1000258,
+      "first_missing": 999849,
+      "even_deficit": 66,
+      "odd_deficit": 192
+    }
+  },
+  "largest_total_deficit": {
+    "total": 411,
+    "position": 605281,
+    "even": 146,
+    "odd": 265
+  },
+  "largest_even_deficit": {
+    "even": 146,
+    "position": 605282,
+    "total": 410,
+    "odd": 264
+  }
+}
