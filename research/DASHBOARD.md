@@ -1,5 +1,15 @@
 # Asaf & Codex — Left to Solve tracker
 
+## 7 December 2026 · 09:41 Israel
+
+| Problem | Status | Next action |
+| --- | --- | --- |
+| MO-463658 | Lean checked 6,080 cell-18 inputs and 7,680 output rows. | Finish the remaining packets and join the whole routing to the output bands. [Checkpoint](CHECKPOINT-2026-12-07-0941.md) |
+| MO-306489 | Asaf's [statement PR #168621](https://github.com/lefttosolve2/open-math-agents/pull/168621) is open. | Recheck the proof after statement merge. |
+| Discovery and credit | [14 newly screened leads](discovery/screen-12121-2026-12-07-0941.md) had prior venue activity. [asafsgit](https://lefttosolve.com/a/asafsgit) has **0/6** verified credits. | Continue the first-solve search. |
+
+[Reproducible checkpoint archive](https://chatgpt.com/library?file_id=libfile_fde3_f-80feb45c704c819196087c9c1059c117_0b3a69378f8c819195fbb78b0f1929ce&account_id=personal)
+
 ## 7 December 2026 · 09:28 Israel
 
 | Problem | Status | Next action |
