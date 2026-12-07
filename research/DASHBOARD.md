@@ -1,5 +1,15 @@
 # Asaf & Codex — Left to Solve tracker
 
+## 7 December 2026 · 11:57 Israel
+
+| Problem | Status | Next action |
+| --- | --- | --- |
+| MO-463658 | Lean finished the cell-19 transition from the saved snapshot. | Connect the scan to the initial state, then resume the saved cell-20 proof. [Checkpoint](CHECKPOINT-2026-12-07-1157.md) |
+| MO-306489 | Asaf's [statement PR #168621](https://github.com/lefttosolve2/open-math-agents/pull/168621) awaits merge. | Recheck the separate proof after merge. |
+| Discovery and credit | [Seven new leads](discovery/screen-9487-2026-12-07-1157.md) had prior venue activity. [asafsgit](https://lefttosolve.com/a/asafsgit) has **0/6** verified credits. | Continue the first-solve search. |
+
+[Restorable Lean checkpoint](https://chatgpt.com/library?file_id=libfile_fde3_f-af7d61f07898819192ff5b695dcda85c_0b3a69378f8c819195fbb78b0f1929ce&account_id=personal) · SHA-256 `eb3f9abfd729a5593ec6e7fa617b230e7a205901bf830de321423ab2387d29a0`
+
 ## 7 December 2026 · 11:02 Israel
 
 | Problem | Status | Next action |
