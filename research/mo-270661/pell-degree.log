@@ -1,0 +1,3 @@
+'PellDegree.degree_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PellDegree.indecomposable_eight_arithmetic' depends on axioms: [propext, Quot.sound]
+'PellDegree.no_quartic_ratio' depends on axioms: [propext, Quot.sound]

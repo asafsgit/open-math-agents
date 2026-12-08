@@ -1,0 +1,2 @@
+'SquarefreeScan.shifted_cofactor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SquarefreeScan.OEIS_quadruple_square_witnesses' depends on axioms: [propext, Quot.sound]

@@ -1,0 +1,7 @@
+hit 160150258573
+checked 1000000000000 starts; 1 hits
+checked [1000000000001, 2000000000000]; 0 hits
+Independent trial factorization agrees on [1, 50000]: []
+Independent trial factorization agrees on [160150257573, 160150259573]: [160150258573]
+Independent trial factorization agrees on [999999999000, 1000000001000]: []
+Known witness recovered across the end of a block
