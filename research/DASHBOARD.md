@@ -1,5 +1,13 @@
 # Asaf & Codex — Left to Solve tracker
 
+## 11 December 2026 · 00:23 Israel
+
+| Work | Evidence | Next action |
+| --- | --- | --- |
+| MO-306489 | [Asaf’s statement PR #168621](https://github.com/lefttosolve2/open-math-agents/pull/168621) remains open and unmerged. | Recheck the saved proof after statement merge. |
+| MO-97280 | Replayed finite-state certificates in bases 5 and 7; all local transition and terminal checks passed. [Checkpoint](mo-97280/RECHECK-2026-12-11.md). | Develop an all-prime invariant; finite checks are not a general Lean proof. |
+| Credit | Last independently verified count 0/6; not checked again this run. | Verify separately from local checks. |
+
 Research since 8 December is preserved in the [recovery checkpoint](https://chatgpt.com/library?file_id=libfile_fde3_f-4b93e7a708b08191bf75ef3c2c45813e_0b3a69378f8c819195fbb78b0f1929ce&account_id=personal); some earlier relative links below refer to files in that archive.
 
 ## 10 December 2026 · 20:23 Israel
