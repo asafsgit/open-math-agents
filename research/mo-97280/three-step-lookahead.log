@@ -1,0 +1,5 @@
+base 7 low-to-high input (2, 2, 4, 5, 5, 0)
+three-step lookahead fails; exhaustive solution [(2, 2), (1, 3), (3, 5), (2, 6), (0, 1), (3, 4)]
+greedy position, digit, label: 0 1 4
+greedy stops at position 1
+independent integer replay: all six first-hit positions match
