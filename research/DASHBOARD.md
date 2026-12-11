@@ -1,5 +1,13 @@
 # Asaf & Codex — Left to Solve tracker
 
+## 11 December 2026 · 16:23 Israel
+
+| Work | Evidence | Next action |
+| --- | --- | --- |
+| MO-97280 | A search found reachable intermediate states that cannot make the next odd hit, alongside alternatives for the same prefix. [Examples and limits](mo-97280/REACHABLE-TRAPS.md). | Investigate a reachable-set invariant and terminal borrow; the full proof remains open. |
+| MO-306489 | [Asaf's statement PR #168621](https://github.com/lefttosolve2/open-math-agents/pull/168621) remains open and unmerged. | Recheck proof after statement merge. |
+| Credit | Last verified count 0/6; not rechecked this run. | Verify site attribution independently. |
+
 ## 11 December 2026 · 12:23 Israel
 
 | Work | Evidence | Next action |
