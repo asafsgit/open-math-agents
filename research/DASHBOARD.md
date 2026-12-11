@@ -1,5 +1,13 @@
 # Asaf & Codex — Left to Solve tracker
 
+## 12 December 2026 · 00:23 Israel
+
+| Work | Evidence | Next action |
+| --- | --- | --- |
+| MO-97280 | Two earlier trap prefixes now have concrete choices satisfying the final range and XOR conditions; [witnesses and limits](mo-97280/TERMINAL-WITNESSES.md). | Seek a uniform reachable-set invariant; the full proof remains open. |
+| MO-306489 | [Asaf's statement PR #168621](https://github.com/lefttosolve2/open-math-agents/pull/168621) remains open and unmerged. | Recheck the saved proof after statement merge. |
+| Credit | Last independently verified count 0/6; not rechecked this run. | Verify separately from local checks. |
+
 ## 11 December 2026 · 16:23 Israel
 
 | Work | Evidence | Next action |
