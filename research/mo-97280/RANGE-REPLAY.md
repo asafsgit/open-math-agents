@@ -1,0 +1,3 @@
+# MO-97280: replay with maximal-label borrow
+
+11 December 2026. Replayed the two prefixes in REACHABLE-TRAPS.md while retaining the borrow for label p-1 even after that label becomes inactive. For p=5 the reachable-state count is 10, with 9 offering the next requested odd hit and one trapped; for p=7 the counts are 20, 19 and one. This strengthens the intermediate-state check, but does not check the terminal bound or establish a complete original-problem witness. The active-state traps cannot alone settle the conjecture. Next: include terminal acceptance in the reachable-set argument and seek a uniform all-prime invariant. Python replay passed. No official Lean checker or axiom audit was run. Asaf Steier directed the research; OpenAI Codex implemented the check.
