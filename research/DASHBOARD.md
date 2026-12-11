@@ -1,5 +1,13 @@
 # Asaf & Codex — Left to Solve tracker
 
+## 11 December 2026 · 12:23 Israel
+
+| Work | Evidence | Next action |
+| --- | --- | --- |
+| MO-97280 | Proved that the all-active state always has zero borrows, excluding the previously identified example. [Invariant and checks](mo-97280/ALL-ACTIVE.md). | Investigate reachable even-sized subsets after earlier hits; the full proof is open. |
+| MO-306489 | [Asaf's statement PR #168621](https://github.com/lefttosolve2/open-math-agents/pull/168621) remains open and unmerged. | Recheck the proof after statement merge. |
+| Credit | Last verified count 0/6, not rechecked this run. | Verify site attribution separately. |
+
 ## 11 December 2026 · 08:23 Israel
 
 | Work | Evidence | Next action |

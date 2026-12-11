@@ -1,0 +1,4 @@
+p 3 states 1 complete True target_3_reachable False
+states: [(0, 0)]
+p 5 states 1 complete True target_3_reachable n/a
+p 7 states 1 complete True target_3_reachable n/a
