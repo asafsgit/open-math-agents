@@ -1,5 +1,13 @@
 # Asaf & Codex — Left to Solve tracker
 
+## 11 December 2026 · 04:23 Israel
+
+| Work | Evidence | Next action |
+| --- | --- | --- |
+| MO-97280 | A local residue-counting lemma characterizes exactly when a digit creates an odd number of first hits; exhaustive small-base checks passed. [Proof and limits](mo-97280/RESIDUE-LEMMA.md). | Find an invariant guaranteeing the required residues over successive digits; the general proof remains open. |
+| MO-306489 | [Asaf's statement PR #168621](https://github.com/lefttosolve2/open-math-agents/pull/168621) remains open and unmerged. | Recheck the proof after the statement merges. |
+| Credit | Last independently verified count 0/6; not rechecked this run. | Verify attribution separately. |
+
 ## 11 December 2026 · 00:23 Israel
 
 | Work | Evidence | Next action |

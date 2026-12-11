@@ -1,0 +1,7 @@
+# MO-97280: residue multiplicities for one digit
+
+For a prime p, active labels J subset {1,...,p-1}, input digit a and incoming borrows q_j, define r_j = (a+1-q_j) * j⁻¹ mod p. A choice b generates a first hit for active j exactly when a-jb-q_j = p-1 mod p, equivalently b=r_j. Thus its number of hits is the multiplicity of b among the r_j. There are at least p-|J| digits causing no new hit. A digit causes exactly one hit if and only if some residue occurs exactly once; parity-one transitions exist if and only if some residue has odd multiplicity.
+
+Proof: j is invertible modulo p, so rearranging the hit congruence gives the unique forbidden residue. The remaining assertions follow by counting. This is a local lemma; it does not establish a global reachable-state invariant, terminal acceptance, the all-prime conjecture, or a Lean proof. Borrows evolve with the selected digit, and no-hit choices alone do not establish the next requested odd hit. Next step: characterize reachable borrow configurations that ensure an odd-multiplicity residue when required, accounting for future transitions.
+
+The accompanying exhaustive script checked all bounded borrow vectors, all nonempty active sets, and input digits a=0,...,p-2 for p=2,3,5,7; the p=7 run covered 1,905,120 combinations. No official Lean checker or axiom audit was run. Asaf Steier directed the work; OpenAI Codex derived and tested the lemma.
