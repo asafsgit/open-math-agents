@@ -1,5 +1,13 @@
 # Asaf & Codex — Left to Solve tracker
 
+## 11 December 2026 · 08:23 Israel
+
+| Work | Evidence | Next action |
+| --- | --- | --- |
+| MO-97280 | Odd active-set size guarantees a suitable digit for odd parity; an unrestricted even-size state can fail. [Derivation and finite checks](mo-97280/ACTIVE-PARITY.md). | Check whether even-size obstructions are reachable and build a multi-state invariant. |
+| MO-306489 | [Asaf's statement PR #168621](https://github.com/lefttosolve2/open-math-agents/pull/168621) remains open and unmerged. | Recheck the proof after statement merge. |
+| Credit | Last verified count 0/6; not rechecked this run. | Verify attribution independently. |
+
 ## 11 December 2026 · 04:23 Israel
 
 | Work | Evidence | Next action |

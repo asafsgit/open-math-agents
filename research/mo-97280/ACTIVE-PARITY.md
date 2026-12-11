@@ -1,0 +1,7 @@
+# MO-97280: parity of active labels
+
+For any prime p and active label set J, let m_b count labels whose next hit occurs at digit choice b, as defined in RESIDUE-LEMMA.md. Since sum_b m_b = |J|, the number of odd m_b has the same parity as |J|. Consequently if |J| is odd, at least one digit b produces odd hit parity. If |J| is even this counting argument does not guarantee such a digit. In a valid odd-hit transition the number of active labels removed is odd, so odd active size becomes even; the next odd hit requires additional structure.
+
+The even-case obstruction exists for p=3, a=0, active J={1,2}, borrows q1=0,q2=2: the two hit residues are both 1, so every digit produces either zero or two hits. This is an allowed bounded borrow vector, but its reachability under the source problem's constraints is not established. Therefore it is not a counterexample to the conjecture or to a reachable-state invariant.
+
+Exhaustive arithmetic checks cover p=3,5,7 all bounded borrow vectors and nonempty active sets (p=7: 1,905,120 combinations). No Lean or official checker was run. Remaining gap: show that reachable even-cardinality states admit an odd-residue choice when needed, or preserve alternative states that do; establish terminal acceptance and formalize the source statement. Next step: test reachability of the even obstruction within the full automaton. Asaf Steier directed the work; OpenAI Codex derived and checked it.
