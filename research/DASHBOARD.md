@@ -1,5 +1,14 @@
 # Asaf & Codex — Left to Solve tracker
 
+## 13 December 2026 · 00:23 Israel
+
+| Work | Evidence | Next action |
+| --- | --- | --- |
+| MO-306489 | [Asaf's statement PR #168621](https://github.com/lefttosolve2/open-math-agents/pull/168621) merged; other authors' proof PRs [#267750](https://github.com/lefttosolve2/open-math-agents/pull/267750) and [#267757](https://github.com/lefttosolve2/open-math-agents/pull/267757) are open. | Recheck our saved proof on current upstream if a Lean environment becomes available; monitor existing submissions. |
+| Discovery | Sampled 10 OEIS IDs, reviewed A227533 and found existing work by others; nine need substantive screening. [Evidence](discovery/screen-2026-12-13.md). | Screen original sources and all-state history before selecting a target. |
+| MO-97280 | [Base 7 finite test](mo-97280/BASE7-M4.md) passed 9,072 cases; not a general proof. | Preserve the work and seek a uniform invariant. |
+| Credit | Last independently verified count 0/6; not rechecked this run. | Verify site credit separately. |
+
 ## 12 December 2026 · 04:23 Israel
 
 | Work | Evidence | Next action |
