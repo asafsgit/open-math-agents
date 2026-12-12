@@ -1,0 +1,5 @@
+# MO-97280: extended zero-terminal finite sweep
+
+12 December 2026: extended the preceding exhaustive zero-leading-digit terminal search to p=3,m=5 and p=5,m=4. Across 320 and 1,792 valid nonzero target/input combinations respectively, every case had a reachable state satisfying the sufficient terminal criterion. The script retains the maximal-label borrow and applies the source's bit-count bound. These finite checks neither prove the all-prime reachability claim nor constitute a Lean or official checker run. Next: identify an inductive reachable-set property or a counterexample to the proposed sufficient condition. Asaf Steier directed the research; OpenAI Codex implemented the test.
+
+MO-306489: Asaf's statement merged; other authors' proof PRs #267750 and #267757 remain open. The previously checked proof was recovered, but rechecking it on current upstream is blocked: this environment has no Lean or upstream checkout and git ls-remote timed out. No proof PR was submitted and no new credit verified.
