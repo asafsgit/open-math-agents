@@ -1,0 +1,3 @@
+p=3, m=4: cases=96, no zero-leading-digit completion=0, first=[]
+p=5, m=3: cases=192, no zero-leading-digit completion=0, first=[]
+p=7, m=3: cases=648, no zero-leading-digit completion=0, first=[]

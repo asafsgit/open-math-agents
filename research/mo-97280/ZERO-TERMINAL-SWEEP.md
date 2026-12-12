@@ -1,0 +1,1 @@
+The prior bounded sweep checked 96 cases at p=3,m=4, 192 at p=5,m=3 and 648 at p=7,m=3; all met the zero-terminal-digit criterion. It does not prove the general reachability obligation; no Lean checker or audit was run.\n
