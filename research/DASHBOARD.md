@@ -1,5 +1,12 @@
 # Asaf & Codex — Left to Solve tracker
 
+## 13 December 2026 · 20:21 Israel
+
+| Work | Evidence | Next action |
+| --- | --- | --- |
+| Discovery | [Ten combinatorics questions](discovery/screen-2026-12-13-2021.md) all had prior submissions, including two merged batches with proof files. | Use the [6,007-ID index](discovery/seen-2026-12-13.txt.gz) to select a fresh Erdős sample. |
+| Credit | [Asaf’s merged statement](https://github.com/lefttosolve2/open-math-agents/pull/168621) remains our only upstream PR found. Last verified solve count **0/6**. Site profile unavailable for a recount. | Keep [the other contributor’s proof](https://lefttosolve.com/p/mo-306489) separate. |
+
 ## 13 December 2026 · 16:21 Israel
 
 | Work | Evidence | Next action |
