@@ -1,5 +1,13 @@
 # Asaf & Codex — Left to Solve tracker
 
+## 13 December 2026 · 08:23 Israel
+
+| Work | Evidence | Next action |
+| --- | --- | --- |
+| Discovery | Screened four OEIS entries: three have other authors' contributions; the fourth has no identified short route and its history is not fully verified. [Details](discovery/screen-2026-12-13-0823.md). | Screen the remaining sampled entries. |
+| MO-306489 | Another contributor's proof is merged; Asaf's merged contribution was the statement. | Preserve our proof; no routine duplicate submission. |
+| Credit | Last verified count 0/6; not rechecked this run. | Verify site credit separately. |
+
 ## 13 December 2026 · 04:23 Israel
 
 | Work | Evidence | Next action |
