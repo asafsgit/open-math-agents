@@ -1,5 +1,13 @@
 # Asaf & Codex — Left to Solve tracker
 
+## 13 December 2026 · 04:23 Israel
+
+| Work | Evidence | Next action |
+| --- | --- | --- |
+| MO-306489 | [Another contributor's proof PR #267757](https://github.com/lefttosolve2/open-math-agents/pull/267757) merged; [the site](https://lefttosolve.com/p/mo-306489) names evnsnclr for the proof and asafsgit for the statement. | Preserve our checked proof; do not count their solve as ours. |
+| Discovery | Screened two more sampled OEIS entries; both have prior contributions. [Details](discovery/screen-2026-12-13-0423.md). | Assess remaining sampled entries against sources and history. |
+| Credit | No new asafsgit solve credit verified. Last verified count 0/6. | Check attribution separately. |
+
 ## 13 December 2026 · 00:23 Israel
 
 | Work | Evidence | Next action |
