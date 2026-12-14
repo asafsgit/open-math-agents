@@ -1,0 +1,10 @@
+oeis-a083514
+oeis-a085710
+oeis-a086447
+oeis-a088508
+oeis-a089743
+oeis-a090680
+oeis-a100380
+oeis-a100481
+oeis-a103960
+oeis-a108399

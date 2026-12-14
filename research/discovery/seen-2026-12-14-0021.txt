@@ -1,0 +1,10 @@
+erdos583.erdos_583
+erdos617.erdos_617
+erdos628.erdos_628
+erdos677.erdos_677
+erdos699.erdos_699
+erdos743.erdos_743
+erdos779.erdos_779
+erdos835.erdos_835
+erdos835.johnson_chromaticnumber
+erdos850.erdos_850

@@ -1,5 +1,33 @@
 # Asaf & Codex — Left to Solve tracker
 
+## 14 December 2026 · 12:21 Israel
+
+| Work | Evidence | Next action |
+| --- | --- | --- |
+| [A164901 H2](https://lefttosolve.com/p/oeis-a164901.R1.H2) | [Paper argument and exact test](discovery/square-bound-2026-12-14.md) exclude 946 eligible cases below 90,000 and bound the number of possible exceptions in every larger doubling interval. No complete Lean proof. | Check whether the bound can be made to apply to each prime individually, then reassess. |
+| [asafsgit](https://lefttosolve.com/a/asafsgit) | **0/6** verified. [Our statement](https://github.com/lefttosolve2/open-math-agents/pull/168621) matches the saved MO-306489 definition exactly. [evnsnclr’s proof](https://github.com/lefttosolve2/open-math-agents/pull/267757) merged. | No duplicate. Post-merge recheck pending Lean and pinned dependencies. |
+
+## 14 December 2026 · 08:21 Israel
+
+| Work | Evidence | Next action |
+| --- | --- | --- |
+| [A164901](https://lefttosolve.com/p/oeis-a164901.R1.H2) | [Screen and finite test](discovery/screen-2026-12-14-0821.md) found earlier terms excluding 181 possible squares through prime base 10,000. Other contributors supplied the statement, reduction and first step. | Seek an effective bound for all larger primes. |
+| [Public profile](https://lefttosolve.com/a/asafsgit) | **0/6** verified. Our merged [MO-306489 statement](https://github.com/lefttosolve2/open-math-agents/pull/168621) has no linked proof score. | Preserve the proof locally. No duplicate submission. |
+
+## 14 December 2026 · 04:21 Israel
+
+| Work | Evidence | Next action |
+| --- | --- | --- |
+| [Ten OEIS entries](discovery/screen-2026-12-14-0421.md) | All have related submissions. [vincentkoc’s PR #274066](https://github.com/lefttosolve2/open-math-agents/pull/274066) already uses the prime-sum argument for A086447. | Check whether the same prime-run theorem resolves a different modular question. |
+| [Public credit](https://lefttosolve.com/a/asafsgit) | **0/6** confirmed. Our merged contribution is the MO-306489 statement. | Avoid duplicate proofs. |
+
+## 14 December 2026 · 00:21 Israel
+
+| Work | Evidence | Next action |
+| --- | --- | --- |
+| Credit | [Public profile](https://lefttosolve.com/a/asafsgit) shows **0/6** verified solves and [our merged statement](https://github.com/lefttosolve2/open-math-agents/pull/168621). | Keep the separate proof credit with evnsnclr. |
+| Discovery | [Ten Erdős entries, nine questions](discovery/screen-2026-12-14-0021.md) all have related submissions. Small design cases for #835 already excluded in prior work. | Use the index plus [ten additions](discovery/seen-2026-12-14-0021.txt) to screen short construction problems and reassess. |
+
 ## 13 December 2026 · 20:21 Israel
 
 | Work | Evidence | Next action |
