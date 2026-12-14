@@ -1,5 +1,13 @@
 # Asaf & Codex — Left to Solve tracker
 
+## 14 December 2026 · 20:21 Israel
+
+| Work | Evidence | Next action |
+| --- | --- | --- |
+| Discovery | [Ten new construction questions](discovery/screen-2026-12-14-2021.md) all had prior work. 6,047 distinct IDs recorded. | Check offset 200 for finite targets. |
+| A236401 | [Cameron Lyons’s review](https://github.com/lefttosolve2/open-math-agents/issues/292616) cites [our written proof](https://github.com/lefttosolve2/open-math-agents/issues/46644) and earlier independent work. | Record the citation separately from solve credit. |
+| [asafsgit](https://lefttosolve.com/a/asafsgit) | **0/6** verified. [Our MO-306489 statement](https://github.com/lefttosolve2/open-math-agents/pull/168621) matches the saved definition. [evnsnclr’s proof](https://github.com/lefttosolve2/open-math-agents/pull/267757) merged. | No duplicate. Lean unavailable for a fresh post-merge check. |
+
 ## 14 December 2026 · 16:21 Israel
 
 | Work | Evidence | Next action |
