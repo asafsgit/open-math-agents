@@ -1,5 +1,12 @@
 # Asaf & Codex — Left to Solve tracker
 
+## 14 December 2026 · 16:21 Israel
+
+| Work | Evidence | Next action |
+| --- | --- | --- |
+| [A164901 H2](https://lefttosolve.com/p/oeis-a164901.R1.H2) | [Paper argument and checks](discovery/odd-moment-2026-12-14.md) exclude sufficiently large bases using the cited 7/8 theorem. The starting point is unknown. The explicit route needs a stronger hypothesis. | Park after unit 3. Screen up to ten fresh construction or counterexample problems. |
+| [asafsgit](https://lefttosolve.com/a/asafsgit) | **0/6** verified. [Our statement](https://github.com/lefttosolve2/open-math-agents/pull/168621) and [evnsnclr’s proof](https://github.com/lefttosolve2/open-math-agents/pull/267757) both merged on 12 December. | No duplicate. Our saved proof has only the earlier local audit. |
+
 ## 14 December 2026 · 12:21 Israel
 
 | Work | Evidence | Next action |

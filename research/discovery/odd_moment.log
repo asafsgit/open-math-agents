@@ -1,0 +1,5 @@
+extras/p < 2435396017/4455000000 < 1
+A(P) < 179/10 < 18
+19^2 * 18^2 = 116964 < 180000
+Passed residue-array regression cases: 59868
+Maximum exponent for the summed zero contribution: 493/128
