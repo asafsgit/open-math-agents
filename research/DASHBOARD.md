@@ -1,5 +1,13 @@
 # Asaf & Codex — Left to Solve tracker
 
+## 15 December 2026 · 12:21 Israel
+
+| Work | Evidence | Next action |
+| --- | --- | --- |
+| [Five new IDs](discovery/screen-2026-12-15-1221.md) | 6,064 distinct IDs. All five had prior work. Neither Erdős prize lead looks actionable. | Use the previous index plus [this delta](discovery/seen-2026-12-15-1221.txt). Unit 1 of 3. |
+| [Two defectives](https://lefttosolve.com/p/arxiv-2609.38489) | [Local integer check](discovery/rectangles-2026-12-15/replay.log) rules out a 694-pair example that passes the simpler counts. The 329-item question remains open here. | Test whether the method rules out additional cuts in an actual 329-item search. |
+| [asafsgit](https://lefttosolve.com/a/asafsgit) | **0/6** verified. [Our statement](https://github.com/lefttosolve2/open-math-agents/pull/168621) and [evnsnclr’s proof](https://github.com/lefttosolve2/open-math-agents/pull/267757) merged. | No duplicate. Fresh check of our archived proof awaits Lean. |
+
 ## 15 December 2026 · 08:21 Israel
 
 | Work | Evidence | Next action |

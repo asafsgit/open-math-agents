@@ -1,0 +1,5 @@
+leaf multisets 5616
+8 12980000000 0 1298
+rectangles [(64, 1), (18, 18), (18, 17)] star prefixes pass, Table C.1 passes
+E, V, score 694 136 1252
+charges [119, 612, 577] total 1308 budget 1298
