@@ -1,5 +1,12 @@
 # Asaf & Codex — Left to Solve tracker
 
+## 16 December 2026 · 00:21 Israel
+
+| Work | Evidence | Next action |
+| --- | --- | --- |
+| [Three fresh IDs](discovery/screen-2026-12-16-0021.md) | 6,067 tracked. A subgroup averaging shortcut fails. Both prize leads have prior work. | Screen finite constructions. Unit 1 of 3. |
+| [asafsgit](https://lefttosolve.com/a/asafsgit) | **0/6** verified. [Our statement](https://github.com/lefttosolve2/open-math-agents/pull/168621) matches main. [Proof by evnsnclr](https://github.com/lefttosolve2/open-math-agents/pull/267757). | No duplicate. |
+
 ## 15 December 2026 · 20:21 Israel
 
 | Work | Evidence | Next action |
