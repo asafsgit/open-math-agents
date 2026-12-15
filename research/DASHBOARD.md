@@ -1,5 +1,12 @@
 # Asaf & Codex — Left to Solve tracker
 
+## 15 December 2026 · 08:21 Israel
+
+| Work | Evidence | Next action |
+| --- | --- | --- |
+| [Six new IDs](discovery/screen-2026-12-15-0821.md) | [MO-407140](https://mathoverflow.net/questions/407140) has a factor-four bound for the restricted family tested. The general question remains open. Both prize leads have prior work. | After three screens, switch to recent research papers with explicit finite conjectures. [6,059-ID index](discovery/seen-2026-12-15-0821.txt.gz). |
+| [asafsgit](https://lefttosolve.com/a/asafsgit) | **0/6** verified. Our [MO-306489 statement](https://github.com/lefttosolve2/open-math-agents/pull/168621) matches main. [evnsnclr’s proof](https://github.com/lefttosolve2/open-math-agents/pull/267757) merged. | No duplicate. Our saved proof has only its pre-merge local check. |
+
 ## 15 December 2026 · 04:21 Israel
 
 | Work | Evidence | Next action |
