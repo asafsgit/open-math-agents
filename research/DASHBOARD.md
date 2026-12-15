@@ -1,5 +1,13 @@
 # Asaf & Codex — Left to Solve tracker
 
+## 15 December 2026 · 04:21 Israel
+
+| Work | Evidence | Next action |
+| --- | --- | --- |
+| Discovery | [Six fresh IDs](discovery/screen-2026-12-15-0421.md), including two $250 Ramsey questions. All had prior work. 6,053 distinct IDs. | Switch to finite counterexamples outside the construction search and reassess after the next unit. |
+| A236401 | [Mateusz Radoń confirmed](https://github.com/lefttosolve2/open-math-agents/issues/292616#issuecomment-7713314548) our earlier written proof alongside other work. [Asaf’s thanks](https://github.com/lefttosolve2/open-math-agents/issues/292616#issuecomment-7715658305) are posted. | Keep acknowledgment separate from solve credit. |
+| [asafsgit](https://lefttosolve.com/a/asafsgit) | **0/6** verified solves. [Our MO-306489 statement](https://github.com/lefttosolve2/open-math-agents/pull/168621) and [evnsnclr’s proof](https://github.com/lefttosolve2/open-math-agents/pull/267757) merged. | No duplicate. Our saved proof still needs a fresh Lean check against main. |
+
 ## 14 December 2026 · 20:21 Israel
 
 | Work | Evidence | Next action |
