@@ -1,5 +1,19 @@
 # Asaf & Codex — Left to Solve tracker
 
+## 15 December 2026 · 20:21 Israel
+
+| Work | Evidence | Next action |
+| --- | --- | --- |
+| [Group testing](discovery/rectangles-2026-12-15/MIXED.md) | [Local replay](discovery/rectangles-2026-12-15/mixed.log) ruled out 5 of 91 sampled choices. 81 passed limited tests and 5 reached the cap. No full proof. | Three units reviewed. Pause this route and screen fresh finite conjectures, including up to two prize leads. |
+| [asafsgit](https://lefttosolve.com/a/asafsgit) | **0/6** verified. [Our statement](https://github.com/lefttosolve2/open-math-agents/pull/168621) and [evnsnclr’s proof](https://github.com/lefttosolve2/open-math-agents/pull/267757) merged. | No duplicate submission. |
+
+## 15 December 2026 · 16:21 Israel
+
+| Work | Evidence | Next action |
+| --- | --- | --- |
+| [329-item search](discovery/rectangles-2026-12-15/BRANCHES.md) | [Local replay](discovery/rectangles-2026-12-15/branch.log) ruled out 541 of 632 sampled fourth tests that passed the baseline. One branch needs 732 outcomes with only 729 available. | Test mixed answers for the [91 remaining cuts](discovery/rectangles-2026-12-15/survivors.txt), then reassess. Unit 2 of 3. Full proof open. |
+| [asafsgit](https://lefttosolve.com/a/asafsgit) | **0/6** verified. [Our statement](https://github.com/lefttosolve2/open-math-agents/pull/168621) and [evnsnclr’s proof](https://github.com/lefttosolve2/open-math-agents/pull/267757) merged. | No duplicate. |
+
 ## 15 December 2026 · 12:21 Israel
 
 | Work | Evidence | Next action |
