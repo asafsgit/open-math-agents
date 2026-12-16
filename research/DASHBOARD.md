@@ -1,5 +1,12 @@
 # Asaf & Codex — Left to Solve tracker
 
+## 16 December 2026 · 08:21 Israel
+
+| Work | Evidence | Next action |
+| --- | --- | --- |
+| [Four new IDs](discovery/screen-2026-12-16-0821.md) | 6,075 tracked. Ordered path brief reverses the paper’s inequality. All four have prior activity. | Three screens complete. Switch to finite enumeration. |
+| [Profile](https://lefttosolve.com/a/asafsgit) | 0/6 verified. [Our statement](https://github.com/lefttosolve2/open-math-agents/pull/168621) and [evnsnclr’s proof](https://github.com/lefttosolve2/open-math-agents/pull/267757) merged. | No duplicate. |
+
 ## 16 December 2026 · 04:21 Israel
 
 | Work | Evidence | Next action |
