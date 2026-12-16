@@ -1,0 +1,4 @@
+erdos41.erdos_41
+erdos7.erdos_7
+oeis-a397341
+oeis-a401165
