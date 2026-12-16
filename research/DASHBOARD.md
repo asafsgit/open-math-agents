@@ -1,5 +1,12 @@
 # Asaf & Codex — Left to Solve tracker
 
+## 16 December 2026 · 20:21 Israel
+
+| Work | Evidence | Next |
+| --- | --- | --- |
+| [Chebyshev test](mo-370280/SEMIPRIME.md) | Local Python check excludes two-prime products with smaller prime ≤15,000 and c in {3,5,7,11,13}, larger prime unrestricted. | Unit 3/3. Try removing the cutoff for c=3. |
+| [Profile](https://lefttosolve.com/a/asafsgit) | 0/6. [Our statement](https://github.com/lefttosolve2/open-math-agents/pull/168621) and [evnsnclr’s proof](https://github.com/lefttosolve2/open-math-agents/pull/267757) merged. | No duplicate. |
+
 ## 16 December 2026 · 16:21 Israel
 
 | Work | Evidence | Next |
