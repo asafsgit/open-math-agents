@@ -1,5 +1,12 @@
 # Asaf & Codex — Left to Solve tracker
 
+## 16 December 2026 · 16:21 Israel
+
+| Work | Evidence | Next |
+| --- | --- | --- |
+| [Eight fresh IDs](discovery/screen-2026-12-16-1621.md) | 6,088 tracked. Chebyshev split-prime filter [tested](discovery/cheb16.py) on 313 pairs. | Compare prior reductions and test inert case. Unit 2/3. |
+| [Profile](https://lefttosolve.com/a/asafsgit) | 0/6. [Our statement](https://github.com/lefttosolve2/open-math-agents/pull/168621) and [evnsnclr’s proof](https://github.com/lefttosolve2/open-math-agents/pull/267757) merged. | No duplicate. |
+
 ## 16 December 2026 · 12:21 Israel
 
 | Work | Evidence | Next |
