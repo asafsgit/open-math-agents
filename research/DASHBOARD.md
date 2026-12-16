@@ -1,5 +1,12 @@
 # Asaf & Codex — Left to Solve tracker
 
+## 16 December 2026 · 12:21 Israel
+
+| Work | Evidence | Next |
+| --- | --- | --- |
+| [Five new IDs](discovery/screen-2026-12-16-1221.md) | 6,080 tracked. [Enumeration](discovery/contacts12.py) finds eight six-vertex maps. Upstream already has a proof of bounds. | Filter main proofs first. Unit 1/3. |
+| [Profile](https://lefttosolve.com/a/asafsgit) | 0/6. [Our statement](https://github.com/lefttosolve2/open-math-agents/pull/168621) and [evnsnclr’s proof](https://github.com/lefttosolve2/open-math-agents/pull/267757) merged. | No duplicate. |
+
 ## 16 December 2026 · 08:21 Israel
 
 | Work | Evidence | Next action |
