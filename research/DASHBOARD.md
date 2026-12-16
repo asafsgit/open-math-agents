@@ -1,5 +1,12 @@
 # Asaf & Codex — Left to Solve tracker
 
+## 17 December 2026 · 00:21 Israel
+
+| Work | Evidence | Next |
+| --- | --- | --- |
+| [Chebyshev test](mo-370280/SHORT.md) | For c=3 the two primes must differ by more than 511, regardless of size. [Local computation](mo-370280/short.py), no Lean check. | Test exceptional equal indices using both primes. Unit 1/3. |
+| [Profile](https://lefttosolve.com/a/asafsgit) | 0/6. [Our statement](https://github.com/lefttosolve2/open-math-agents/pull/168621) and [evnsnclr’s proof](https://github.com/lefttosolve2/open-math-agents/pull/267757) merged. | No duplicate. |
+
 ## 16 December 2026 · 20:21 Israel
 
 | Work | Evidence | Next |
