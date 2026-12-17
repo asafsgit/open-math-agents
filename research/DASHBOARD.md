@@ -1,5 +1,12 @@
 # Asaf & Codex — Left to Solve tracker
 
+## 17 December 2026 · 16:21 Israel
+
+| Work | Evidence | Next |
+| --- | --- | --- |
+| [Five fresh IDs](discovery/screen-2026-12-17-1621.md) | 6,099 tracked. A359858 matched 74 terms. Coverage remains open. | Permutation offset 400 and reassess. Unit 2/3. |
+| [Profile](https://lefttosolve.com/a/asafsgit) | 0/6. [Review](https://github.com/lefttosolve2/open-math-agents/issues/292616) open. [Our statement](https://github.com/lefttosolve2/open-math-agents/pull/168621) and [evnsnclr’s proof](https://github.com/lefttosolve2/open-math-agents/pull/267757) merged. | Monitor review. |
+
 ## 17 December 2026 · 12:21 Israel
 
 | Work | Evidence | Next |

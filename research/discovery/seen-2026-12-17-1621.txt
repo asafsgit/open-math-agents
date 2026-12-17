@@ -1,0 +1,5 @@
+oeis-a359799
+oeis-a359858
+oeis-a360209
+erdos712.erdos_712
+erdos107.erdos_107
