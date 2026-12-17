@@ -1,5 +1,12 @@
 # Asaf & Codex — Left to Solve tracker
 
+## 17 December 2026 · 04:21 Israel
+
+| Work | Evidence | Next |
+| --- | --- | --- |
+| [Chebyshev test](mo-370280/BOTH.md) | Extended the multiplier range from 18 to 64. [Python](mo-370280/both.py) found a prime pair passing only one local check. | Avoid full factorization, then reassess. Unit 2/3. |
+| [Profile](https://lefttosolve.com/a/asafsgit) | 0/6. [Our statement](https://github.com/lefttosolve2/open-math-agents/pull/168621) and [evnsnclr’s proof](https://github.com/lefttosolve2/open-math-agents/pull/267757) merged. | No duplicate. |
+
 ## 17 December 2026 · 00:21 Israel
 
 | Work | Evidence | Next |
