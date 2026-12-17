@@ -1,0 +1,6 @@
+erdos564.erdos_564
+erdos601.erdos_601
+oeis-a257876
+oeis-a257879
+oeis-a257883
+oeis-a380494

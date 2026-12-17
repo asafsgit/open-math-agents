@@ -1,5 +1,12 @@
 # Asaf & Codex — Left to Solve tracker
 
+## 17 December 2026 · 12:21 Israel
+
+| Work | Evidence | Next |
+| --- | --- | --- |
+| [Six fresh IDs](discovery/screen-2026-12-17-1221.md) | 6,094 tracked. [A257883 simulation](discovery/jumps17.py) found jump −19,458 at term 165,930. | Permutation offset 200. Unit 1/3. |
+| [Profile](https://lefttosolve.com/a/asafsgit) | 0/6. [Review](https://github.com/lefttosolve2/open-math-agents/issues/292616) cites our written proof. [Our statement](https://github.com/lefttosolve2/open-math-agents/pull/168621) and [evnsnclr’s proof](https://github.com/lefttosolve2/open-math-agents/pull/267757) merged. | Monitor review. |
+
 ## 17 December 2026 · 08:21 Israel
 
 | Work | Evidence | Next |
