@@ -1,5 +1,12 @@
 # Asaf & Codex — Left to Solve tracker
 
+## 17 December 2026 · 08:21 Israel
+
+| Work | Evidence | Next |
+| --- | --- | --- |
+| [Chebyshev test](mo-370280/SPLIT.md) | [Local replay](mo-370280/split.py) closed unequal indices through 512. Equal indices remain beyond 64. | Unit 3/3. Pause and screen permutation questions. |
+| [Profile](https://lefttosolve.com/a/asafsgit) | 0/6. [Our statement](https://github.com/lefttosolve2/open-math-agents/pull/168621) and [evnsnclr’s proof](https://github.com/lefttosolve2/open-math-agents/pull/267757) merged. | No duplicate. |
+
 ## 17 December 2026 · 04:21 Israel
 
 | Work | Evidence | Next |
